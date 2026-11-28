@@ -1,0 +1,58 @@
+# Mente Colmeia: busca as notícias todo dia e publica o app no GitHub Pages.
+name: Mente Colmeia diária
+
+on:
+  schedule:
+    - cron: "7 11 * * *"   # 11:07 UTC = 08:07 em Brasília
+  workflow_dispatch:        # botão "Run workflow" para rodar na mão
+  push:
+    branches: [main]        # se você mudar o app, ele republica
+
+permissions:
+  contents: write           # salvar as notícias de volta no repositório
+  pages: write              # publicar o site
+  id-token: write
+
+concurrency:
+  group: colmeia
+  cancel-in-progress: false
+
+jobs:
+  buscar-e-publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Buscar notícias
+        if: github.event_name != 'push'
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          EMAIL_PARA: ${{ secrets.EMAIL_PARA }}
+        run: python3 monitor.py
+
+      - name: Guardar as notícias no repositório
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "mente-colmeia-bot"
+          git config user.email "mente-colmeia-bot@users.noreply.github.com"
+          git add vistos.json docs/dados
+          git commit -m "Colmeia $(date +%F)" || echo "Nada novo"
+          git push
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+      - id: deploy
+        uses: actions/deploy-pages@v4
