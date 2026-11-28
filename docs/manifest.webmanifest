@@ -1,0 +1,16 @@
+{
+  "name": "Mente Colmeia",
+  "short_name": "Colmeia",
+  "description": "Notícias, shows e estreias dos seus favoritos, todo dia às 8h.",
+  "lang": "pt-BR",
+  "start_url": "./#app",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#2B1747",
+  "theme_color": "#2B1747",
+  "icons": [
+    { "src": "icones/icone-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icones/icone-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icones/icone-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

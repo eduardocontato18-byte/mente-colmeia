@@ -1,0 +1,27 @@
+{
+  "janela_horas": 24,
+  "max_por_famoso": 8,
+  "traduzir_titulos": true,
+
+  "edicoes": [
+    { "hl": "pt-BR", "gl": "BR", "ceid": "BR:pt-419" },
+    { "hl": "en-US", "gl": "US", "ceid": "US:en" }
+  ],
+
+  "famosos": [
+    { "nome": "Harry Styles",         "busca": "\"Harry Styles\"" },
+    { "nome": "Jonas Brothers",       "busca": "\"Jonas Brothers\"" },
+    { "nome": "Kevin Jonas",          "busca": "\"Kevin Jonas\"" },
+    { "nome": "Joe Jonas",            "busca": "\"Joe Jonas\"" },
+    { "nome": "Nick Jonas",           "busca": "\"Nick Jonas\"" },
+    { "nome": "Joseph Quinn",         "busca": "\"Joseph Quinn\" (actor OR ator OR \"Stranger Things\" OR \"Fantastic Four\")" },
+    { "nome": "Jamie Campbell Bower", "busca": "\"Jamie Campbell Bower\"" }
+  ],
+
+  "palavras_evento": [
+    "show", "shows", "turnê", "turne", "tour", "concert", "concerto",
+    "festival", "ingresso", "ingressos", "tickets", "estreia", "premiere",
+    "lançamento", "release", "álbum", "album", "single", "filme", "série",
+    "premiação", "awards", "red carpet", "tapete vermelho", "data", "dates"
+  ]
+}

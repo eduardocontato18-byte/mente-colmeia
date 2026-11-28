@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mente Colmeia</title>
+<meta name="description" content="Notícias, shows e estreias dos seus favoritos, reunidas todo dia de manhã.">
+<meta name="theme-color" content="#2B1747">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icones/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icones/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Colmeia">
+<link rel="preload" href="fontes/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  /* Fonte Bricolage Grotesque (licença OFL), guardada no próprio site */
+  @font-face {
+    font-family: "Bricolage Grotesque"; font-style: normal; font-display: swap;
+    font-weight: 200 800; font-stretch: 75% 100%;
+    src: url(fontes/bricolage.woff2) format("woff2-variations");
+    unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+  }
+  @font-face {
+    font-family: "Bricolage Grotesque"; font-style: normal; font-display: swap;
+    font-weight: 200 800; font-stretch: 75% 100%;
+    src: url(fontes/bricolage-ext.woff2) format("woff2-variations");
+    unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+2C60-2C7F, U+A720-A7FF;
+  }
+  :root {
+    /* O tema inteiro sai de 2 cores. Os Ajustes trocam só estas duas. */
+    --tinta:   #2B1747;   /* base escura: fundo da landing e texto */
+    --mel:     #F5A70F;   /* destaque: tem novidade */
+
+    /* o resto é misturado a partir delas */
+    --lavanda: color-mix(in oklab, var(--tinta) 9%, white);   /* fundo do app */
+    --cera:    color-mix(in oklab, var(--mel) 7%, white);     /* superfícies */
+    --polen:   color-mix(in oklab, var(--tinta) 70%, white);
+    --apagado: color-mix(in oklab, var(--tinta) 24%, white);  /* hexágono sem novidade */
+    --linha:   color-mix(in oklab, var(--tinta) 15%, white);
+    --suave:   color-mix(in oklab, var(--tinta) 72%, white);  /* texto secundário no claro */
+    --suave-escuro: color-mix(in oklab, var(--tinta) 22%, white); /* texto secundário no escuro */
+    --hex-off: color-mix(in oklab, var(--tinta) 86%, white);  /* hexágono apagado no escuro */
+    --hex-off-txt: color-mix(in oklab, var(--tinta) 38%, white);
+    --contorno: color-mix(in oklab, var(--tinta) 60%, white);
+    --mel-hover: color-mix(in oklab, var(--mel) 82%, white);
+
+    --fonte: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+    --hex-w: 92px;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--lavanda); color: var(--tinta);
+    font-family: var(--fonte); font-size: 17px; line-height: 1.5;
+    font-variation-settings: "opsz" 16;
+  }
+  a { color: inherit; }
+  button { font: inherit; color: inherit; }
+  :focus-visible { outline: 3px solid var(--mel); outline-offset: 3px; border-radius: 4px; }
+  [hidden] { display: none !important; }
+
+  /* ---------- hexágonos ---------- */
+  .favo { display: flex; flex-direction: column; align-items: flex-start; }
+  .favo-linha { display: flex; gap: 6px; }
+  .favo-linha + .favo-linha { margin-top: calc(var(--hex-w) * -0.235); margin-left: calc(var(--hex-w) / 2 + 3px); }
+  .hex {
+    width: var(--hex-w); height: calc(var(--hex-w) * 1.1547);
+    clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
+    background: var(--apagado); border: 0; padding: 0; cursor: pointer;
+    display: grid; place-content: center; text-align: center;
+    position: relative; transition: background .25s, transform .25s;
+  }
+  .hex .ini { font-weight: 800; font-size: calc(var(--hex-w) * .26); line-height: 1; font-variation-settings: "opsz" 96, "wdth" 80; letter-spacing: -.02em; }
+  .hex .qtd { font-size: calc(var(--hex-w) * .15); font-weight: 500; margin-top: 3px; opacity: .8; }
+  .hex.tem { background: var(--mel); }
+  .hex.ativo { background: var(--tinta); color: var(--cera); }
+  .hex.ativo.tem .qtd { color: var(--mel); opacity: 1; }
+  .hex:hover { transform: scale(1.04); }
+  .hex:focus-visible { outline: none; background: var(--polen); color: var(--cera); }
+
+  /* ---------- landing ---------- */
+  .landing {
+    min-height: 100svh; background: var(--tinta); color: var(--cera);
+    display: grid; grid-template-rows: auto 1fr auto; padding: 24px clamp(20px, 5vw, 64px) 32px;
+    overflow: hidden;
+  }
+  .marca { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 18px; }
+  .marca svg { width: 26px; height: 30px; }
+  .hero { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; gap: 48px; max-width: 1180px; width: 100%; margin: 0 auto; }
+  .hero h1 {
+    margin: 0; font-weight: 800; line-height: .9;
+    font-size: clamp(64px, 11vw, 156px); letter-spacing: -.015em;
+    font-variation-settings: "opsz" 96, "wdth" 75;
+  }
+  .hero h1 span { display: block; color: var(--mel); }
+  .hero p { max-width: 34ch; font-size: clamp(18px, 2vw, 21px); margin: 28px 0 32px; color: var(--suave-escuro); }
+  .acoes { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; border: 0; cursor: pointer; text-decoration: none;
+    padding: 14px 22px; border-radius: 999px; font-weight: 700; font-size: 17px;
+  }
+  .btn-mel { background: var(--mel); color: var(--tinta); }
+  .btn-mel:hover { background: var(--mel-hover); }
+  .btn-contorno { background: transparent; color: var(--cera); box-shadow: inset 0 0 0 2px var(--contorno); }
+  .btn-contorno:hover { box-shadow: inset 0 0 0 2px var(--cera); }
+  .dica-ios { margin-top: 14px; font-size: 15px; color: var(--suave-escuro); max-width: 40ch; }
+
+  .hero-favo { --hex-w: clamp(78px, 9.5vw, 132px); justify-self: center; }
+  .hero-favo .hex { background: var(--hex-off); color: var(--hex-off-txt); cursor: default; }
+  .hero-favo .hex.tem { background: var(--mel); color: var(--tinta); }
+  .hero-favo .hex:hover { transform: none; }
+  @media (prefers-reduced-motion: no-preference) {
+    .hero-favo .hex.tem { animation: acender .6s backwards cubic-bezier(.2,.8,.3,1); animation-delay: calc(var(--i) * 90ms + 250ms); }
+    @keyframes acender { from { background: var(--hex-off); color: var(--hex-off-txt); } }
+  }
+  .rodape-hero { max-width: 1180px; width: 100%; margin: 0 auto; display: flex; justify-content: space-between; align-items: flex-end; gap: 16px 32px; flex-wrap: wrap; }
+  .dedicatoria { margin: 0; text-align: right; }
+  .dedicatoria .frase { display: block; color: var(--mel); font-weight: 800; font-size: clamp(22px, 2.6vw, 30px); letter-spacing: -.01em; line-height: 1.1; font-variation-settings: "opsz" 96, "wdth" 85; }
+  .dedicatoria .pra { font-size: 15px; color: var(--suave-escuro); }
+  .dedicatoria a { color: var(--cera); font-weight: 600; text-underline-offset: 3px; }
+  @media (max-width: 820px) { .dedicatoria { text-align: left; } .rodape-hero { margin-top: 40px; } }
+  .resumo-hoje { color: var(--suave-escuro); font-size: 15px; display: flex; gap: 20px; flex-wrap: wrap; }
+  .resumo-hoje b { color: var(--cera); font-weight: 700; }
+  .legenda { display: inline-flex; align-items: center; gap: 8px; }
+  .mini-hex { width: 12px; height: 14px; clip-path: polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%); background: var(--mel); display: inline-block; }
+
+  @media (max-width: 820px) {
+    .hero { grid-template-columns: 1fr; gap: 36px; padding-top: 28px; }
+    .hero-favo { order: -1; justify-self: start; --hex-w: min(calc((100vw - 64px) / 4.6), 92px); }
+    .hero p { margin: 20px 0 24px; }
+  }
+
+  /* ---------- app ---------- */
+  .app { max-width: 760px; margin: 0 auto; padding: 0 20px 80px; }
+  .topo {
+    position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--lavanda) 92%, transparent);
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    padding: calc(14px + env(safe-area-inset-top)) 0 14px; margin-bottom: 8px;
+  }
+  .topo .marca { color: var(--tinta); text-decoration: none; }
+  .dias { display: flex; gap: 6px; align-items: center; }
+  .dia {
+    border: 0; background: transparent; padding: 8px 14px; border-radius: 999px; cursor: pointer; font-weight: 600; font-size: 15px;
+  }
+  .dia[aria-pressed="true"] { background: var(--tinta); color: var(--cera); }
+  .dia-select { appearance: none; border: 0; background: var(--cera); padding: 8px 14px; border-radius: 999px; font: inherit; font-weight: 600; font-size: 15px; color: var(--tinta); cursor: pointer; }
+
+  .cabeca-dia h2 { margin: 18px 0 4px; font-weight: 800; font-size: clamp(34px, 7vw, 52px); line-height: 1; letter-spacing: -.03em; font-variation-settings: "opsz" 96, "wdth" 85; }
+  .cabeca-dia p { margin: 0 0 22px; color: var(--suave); }
+
+  .filtro { --hex-w: min(calc((100vw - 64px) / 4.6), 84px); margin-bottom: 18px; }
+  .so-eventos { display: inline-flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 600; margin: 4px 0 8px; }
+  .so-eventos input { width: 20px; height: 20px; accent-color: var(--tinta); }
+
+  .grupo { margin-top: 30px; }
+  .grupo h3 { display: flex; align-items: baseline; gap: 10px; margin: 0 0 6px; font-size: 22px; font-weight: 750; letter-spacing: -.01em; }
+  .grupo h3 small { font-size: 15px; font-weight: 500; color: var(--suave); }
+  .noticias { list-style: none; margin: 0; padding: 0; }
+  .noticia { border-top: 1px solid var(--linha); }
+  .noticia a { display: block; padding: 14px 4px; text-decoration: none; }
+  .noticia a:hover .titulo { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  .titulo { font-size: 18px; font-weight: 550; line-height: 1.35; display: block; max-width: 62ch; }
+  .meta { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; margin-top: 4px; font-size: 14px; color: var(--suave); }
+  .selo { white-space: nowrap; background: var(--mel); color: var(--tinta); font-weight: 700; font-size: 13px; padding: 2px 9px; border-radius: 999px; }
+
+  /* notícia de show ou estreia vira ingresso */
+  .noticia.ingresso { border-top: 0; margin: 12px 0; }
+  .ingresso a {
+    display: grid; grid-template-columns: 64px 1fr; padding: 0; background: var(--cera); border-radius: 14px;
+    /* os dois "furinhos" do picote */
+    -webkit-mask: radial-gradient(circle 9px at 64px 0, #0000 98%, #000) top/100% 51% no-repeat,
+                  radial-gradient(circle 9px at 64px 100%, #0000 98%, #000) bottom/100% 51% no-repeat;
+            mask: radial-gradient(circle 9px at 64px 0, #0000 98%, #000) top/100% 51% no-repeat,
+                  radial-gradient(circle 9px at 64px 100%, #0000 98%, #000) bottom/100% 51% no-repeat;
+  }
+  .canhoto {
+    background: var(--mel); display: grid; place-items: center; font-size: 26px;
+    border-right: 2px dashed var(--tinta);
+  }
+  .ingresso .corpo { padding: 14px 16px 14px 18px; }
+  .ingresso .selo { background: var(--tinta); color: var(--mel); }
+  .topo-dir { display: flex; align-items: center; gap: 6px; }
+  .btn-ajustes { border: 0; background: transparent; cursor: pointer; width: 40px; height: 40px; border-radius: 999px; display: grid; place-items: center; }
+  .btn-ajustes:hover { background: var(--linha); }
+  .btn-ajustes svg { width: 22px; height: 22px; }
+  @media (max-width: 440px) { .topo .marca .nome { display: none; } }
+
+  .traduzido { font-style: italic; }
+
+  dialog.ajustes {
+    border: 0; padding: 0; border-radius: 22px; width: min(440px, calc(100vw - 24px)); max-height: calc(100svh - 24px);
+    background: var(--cera); color: var(--tinta); box-shadow: 0 20px 60px color-mix(in oklab, var(--tinta) 45%, transparent);
+  }
+  dialog.ajustes::backdrop { background: color-mix(in oklab, var(--tinta) 55%, transparent); }
+  .ajustes form { padding: 24px; }
+  .ajustes h2 { margin: 0 0 18px; font-size: 30px; font-weight: 800; letter-spacing: -.02em; font-variation-settings: "opsz" 96, "wdth" 85; }
+  .ajustes fieldset { border: 0; margin: 0 0 22px; padding: 0; }
+  .ajustes legend { font-weight: 700; font-size: 18px; margin-bottom: 10px; padding: 0; }
+  .temas { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 10px; }
+  .tema { border: 0; background: transparent; cursor: pointer; padding: 8px 4px; border-radius: 14px; display: grid; justify-items: center; gap: 6px; font-size: 14px; font-weight: 600; }
+  .tema[aria-pressed="true"] { background: var(--lavanda); box-shadow: inset 0 0 0 2px var(--tinta); }
+  .tema .amostra { width: 46px; height: 53px; clip-path: polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%); display: grid; place-items: center; }
+  .tema .amostra i { width: 22px; height: 25px; clip-path: polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%); display: block; }
+  .minhas { display: flex; gap: 16px; flex-wrap: wrap; }
+  .minhas label { display: flex; align-items: center; gap: 10px; font-weight: 600; cursor: pointer; }
+  .minhas input[type=color] { width: 44px; height: 44px; border: 0; padding: 0; background: none; cursor: pointer; border-radius: 12px; }
+  .aviso-cor { font-size: 14px; color: var(--suave); margin: 10px 0 0; }
+  .ajustes .linha-check { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; font-weight: 600; }
+  .ajustes .linha-check input { width: 20px; height: 20px; margin-top: 3px; accent-color: var(--tinta); }
+  .ajustes .linha-check small { display: block; font-weight: 400; color: var(--suave); font-size: 14px; }
+  .ajustes .botoes { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .btn-texto { border: 0; background: transparent; cursor: pointer; font-weight: 600; padding: 14px 4px; text-decoration: underline; text-underline-offset: 3px; }
+  .vazio { background: var(--cera); border-radius: 18px; padding: 28px; margin-top: 24px; }
+  .vazio h3 { margin: 0 0 6px; font-size: 22px; }
+  .vazio p { margin: 0 0 16px; color: var(--suave); }
+  .btn-tinta { background: var(--tinta); color: var(--cera); }
+  .rodape { margin-top: 56px; font-size: 14px; color: var(--suave); }
+</style>
+</head>
+<body>
+
+<!-- ===================== LANDING ===================== -->
+<section class="landing" id="tela-inicio">
+  <div class="marca">
+    <svg viewBox="0 0 26 30" aria-hidden="true"><polygon points="13,0 26,7.5 26,22.5 13,30 0,22.5 0,7.5" style="fill: var(--mel)"/></svg>
+    Mente Colmeia
+  </div>
+
+  <div class="hero">
+    <div>
+      <h1>Mente <span>Colmeia</span></h1>
+      <p id="saudacao-hero">Oi, Paty. Notícias, shows e estreias do Harry, dos Jonas, do Joseph e do Jamie, separadas todo dia às 8h pra quem é cronicamente online.</p>
+      <div class="acoes">
+        <a class="btn btn-mel" href="#app">Ver as notícias de hoje</a>
+        <button class="btn btn-contorno" id="btn-instalar" type="button">Instalar no celular</button>
+      </div>
+      <p class="dica-ios" id="dica-ios" hidden>No iPhone: toque em <b>Compartilhar</b> no Safari e depois em <b>Adicionar à Tela de Início</b>.</p>
+    </div>
+    <div class="favo hero-favo" id="favo-hero" aria-hidden="true"></div>
+  </div>
+
+  <div class="rodape-hero">
+    <div class="resumo-hoje" id="resumo-hoje">
+      <span class="legenda"><i class="mini-hex"></i> aceso = tem novidade hoje</span>
+    </div>
+    <p class="dedicatoria" id="dedicatoria"></p>
+  </div>
+</section>
+
+<!-- ===================== APP ===================== -->
+<main class="app" id="tela-app" hidden>
+  <header class="topo">
+    <a class="marca" href="#">
+      <svg viewBox="0 0 26 30" aria-hidden="true"><polygon points="13,0 26,7.5 26,22.5 13,30 0,22.5 0,7.5" style="fill: var(--mel)"/></svg>
+      <span class="nome">Mente Colmeia</span>
+    </a>
+    <div class="topo-dir">
+      <nav class="dias" id="dias" aria-label="Escolher dia"></nav>
+      <button class="btn-ajustes" id="abrir-ajustes" type="button" aria-label="Ajustes" title="Ajustes">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="cabeca-dia">
+    <h2 id="titulo-dia">Hoje</h2>
+    <p id="sub-dia">Carregando…</p>
+  </div>
+
+  <div class="favo filtro" id="favo-filtro" role="group" aria-label="Filtrar por famoso"></div>
+
+  <label class="so-eventos"><input type="checkbox" id="so-eventos"> Só shows, estreias e lançamentos</label>
+
+  <div id="lista"></div>
+
+  <p class="rodape" id="rodape"></p>
+</main>
+
+<dialog class="ajustes" id="ajustes" aria-labelledby="titulo-ajustes">
+  <form method="dialog">
+    <h2 id="titulo-ajustes">Ajustes</h2>
+
+    <fieldset>
+      <legend>Cores</legend>
+      <div class="temas" id="temas"></div>
+    </fieldset>
+
+    <fieldset>
+      <legend>Minhas cores</legend>
+      <div class="minhas">
+        <label><input type="color" id="cor-base"> Fundo</label>
+        <label><input type="color" id="cor-destaque"> Destaque</label>
+      </div>
+      <p class="aviso-cor" id="aviso-cor" hidden></p>
+    </fieldset>
+
+    <fieldset>
+      <legend>Títulos</legend>
+      <label class="linha-check"><input type="checkbox" id="traduzir">
+        <span>Mostrar em português<small>Títulos em inglês aparecem traduzidos. Desligue para ver o original.</small></span>
+      </label>
+    </fieldset>
+
+    <div class="botoes">
+      <button class="btn-texto" type="button" id="restaurar">Voltar ao padrão</button>
+      <button class="btn btn-tinta" value="ok">Pronto</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+/* =============================================================
+   Mente Colmeia — lê os arquivos em dados/ que o robô gera todo dia
+   ============================================================= */
+/* ---------- personalize aqui ---------- */
+const PARA = "Paty";
+const DEDICATORIA = "We'll be Alright";
+const PERFIL = "paty.archive";   // @ do Instagram dela
+
+const INICIAIS = {
+  "Harry Styles": "HS", "Jonas Brothers": "JB", "Kevin Jonas": "KJ", "Joe Jonas": "JJ",
+  "Nick Jonas": "NJ", "Joseph Quinn": "JQ", "Jamie Campbell Bower": "JCB",
+};
+const iniciais = n => INICIAIS[n] || n.split(" ").map(p => p[0]).join("").slice(0, 3);
+const primeiroNome = n => n === "Jonas Brothers" ? "Jonas Brothers" : n.split(" ")[0];
+
+const estado = { indice: null, dia: null, dados: null, filtro: "Todos", soEventos: false };
+const $ = id => document.getElementById(id);
+
+async function pegarJSON(url) {
+  const r = await fetch(url, { cache: "no-cache" });
+  if (!r.ok) throw new Error(r.status);
+  return r.json();
+}
+
+/* ---------- datas em português ---------- */
+function nomeDoDia(iso) {
+  const hoje = new Date(); hoje.setHours(0,0,0,0);
+  const d = new Date(iso + "T00:00:00");
+  const dif = Math.round((hoje - d) / 864e5);
+  if (dif === 0) return "Hoje";
+  if (dif === 1) return "Ontem";
+  return d.toLocaleDateString("pt-BR", { weekday: "short", day: "numeric", month: "short" }).replace(".", "");
+}
+function saudacao() {
+  const h = new Date().getHours();
+  return h < 5 ? "Boa madrugada" : h < 12 ? "Bom dia" : h < 18 ? "Boa tarde" : "Boa noite";
+}
+function dataLonga(iso) {
+  return new Date(iso + "T00:00:00").toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long" });
+}
+function haQuanto(iso) {
+  if (!iso) return "";
+  const min = Math.round((Date.now() - new Date(iso)) / 6e4);
+  if (min < 60) return `há ${Math.max(min, 1)} min`;
+  const h = Math.round(min / 60);
+  if (h < 24) return `há ${h} h`;
+  return new Date(iso).toLocaleDateString("pt-BR", { day: "numeric", month: "short" });
+}
+
+/* ---------- favo de hexágonos ---------- */
+function montarFavo(el, celulas, { clicavel }) {
+  // 4 em cima, o resto embaixo, encaixados como favo
+  const linhas = [celulas.slice(0, 4), celulas.slice(4)];
+  el.innerHTML = "";
+  let i = 0;
+  for (const linha of linhas) {
+    const div = document.createElement("div");
+    div.className = "favo-linha";
+    for (const c of linha) {
+      const b = document.createElement(clicavel ? "button" : "div");
+      b.className = "hex" + (c.qtd ? " tem" : "") + (c.ativo ? " ativo" : "");
+      b.style.setProperty("--i", i++);
+      b.innerHTML = `<span class="ini">${c.rotulo}</span>${c.qtd != null ? `<span class="qtd">${c.qtd}</span>` : ""}`;
+      if (clicavel) {
+        b.type = "button";
+        b.setAttribute("aria-pressed", c.ativo ? "true" : "false");
+        b.setAttribute("aria-label", `${c.nome}: ${c.qtd || 0} notícias`);
+        b.title = c.nome;
+        b.onclick = () => { estado.filtro = c.nome; desenharApp(); };
+      }
+      div.appendChild(b);
+    }
+    el.appendChild(div);
+  }
+}
+
+/* ---------- landing ---------- */
+function desenharLanding() {
+  const fams = estado.dados?.famosos || Object.keys(INICIAIS).map(nome => ({ nome, itens: [] }));
+  montarFavo($("favo-hero"), [
+    { nome: "Todos", rotulo: "🧿", qtd: null },
+    ...fams.map(f => ({ nome: f.nome, rotulo: iniciais(f.nome), qtd: f.itens.length || 0 })),
+  ].map(c => ({ ...c, qtd: c.nome === "Todos" ? null : c.qtd })), { clicavel: false });
+  // a célula "Todos" do hero acende se houver qualquer novidade
+  const total = fams.reduce((s, f) => s + f.itens.length, 0);
+  if (total) $("favo-hero").querySelector(".hex").classList.add("tem");
+
+  const eventos = fams.reduce((s, f) => s + f.itens.filter(i => i.evento).length, 0);
+  const quem = fams.filter(f => f.itens.length).length;
+  const r = $("resumo-hoje");
+  r.innerHTML = `<span class="legenda"><i class="mini-hex"></i> aceso = tem novidade hoje</span>`;
+  if (estado.dados && nomeDoDia(estado.dados.data) === "Hoje") {
+    r.innerHTML += `<span>Hoje: <b>${total} notícias</b>, <b>${eventos} sobre shows e estreias</b>, de ${quem} dos ${fams.length}.</span>`;
+  }
+}
+
+/* ---------- app ---------- */
+function desenharDias() {
+  const nav = $("dias"); nav.innerHTML = "";
+  const datas = estado.indice?.datas || [];
+  datas.slice(0, 2).forEach(d => {
+    const b = document.createElement("button");
+    b.className = "dia"; b.type = "button"; b.textContent = nomeDoDia(d);
+    b.setAttribute("aria-pressed", d === estado.dia);
+    b.onclick = () => abrirDia(d);
+    nav.appendChild(b);
+  });
+  if (datas.length > 2) {
+    const s = document.createElement("select");
+    s.className = "dia-select"; s.setAttribute("aria-label", "Dias anteriores");
+    s.innerHTML = `<option value="">Antes</option>` +
+      datas.slice(2).map(d => `<option value="${d}" ${d === estado.dia ? "selected" : ""}>${nomeDoDia(d)}</option>`).join("");
+    s.onchange = () => s.value && abrirDia(s.value);
+    nav.appendChild(s);
+  }
+}
+
+function desenharApp() {
+  const fams = estado.dados?.famosos || [];
+  const total = fams.reduce((s, f) => s + f.itens.length, 0);
+
+  $("titulo-dia").textContent = estado.dia ? nomeDoDia(estado.dia) : "Hoje";
+  $("sub-dia").textContent = estado.dia
+    ? `${saudacao()}, ${PARA}. ${dataLonga(estado.dia).replace(/^./, c => c.toUpperCase())}, ${total} ${total === 1 ? "notícia" : "notícias"}.`
+    : "";
+
+  montarFavo($("favo-filtro"), [
+    { nome: "Todos", rotulo: "Todos", qtd: total, ativo: estado.filtro === "Todos" },
+    ...fams.map(f => ({ nome: f.nome, rotulo: iniciais(f.nome), qtd: f.itens.length, ativo: estado.filtro === f.nome })),
+  ], { clicavel: true });
+  $("favo-filtro").querySelector(".hex .ini").style.fontSize = "calc(var(--hex-w) * .19)";
+
+  const lista = $("lista"); lista.innerHTML = "";
+  const visiveis = fams
+    .filter(f => estado.filtro === "Todos" || f.nome === estado.filtro)
+    .map(f => ({ ...f, itens: f.itens.filter(i => !estado.soEventos || i.evento) }))
+    .filter(f => f.itens.length);
+
+  if (!visiveis.length) {
+    const nomeFiltro = estado.filtro === "Todos" ? "" : ` sobre ${primeiroNome(estado.filtro)}`;
+    const ontem = estado.indice?.datas?.[estado.indice.datas.indexOf(estado.dia) + 1];
+    lista.innerHTML = `<div class="vazio">
+        <h3>Nada novo${nomeFiltro} ${estado.soEventos ? "em shows e estreias " : ""}neste dia</h3>
+        <p>Dia calmo na colmeia. A próxima busca é amanhã às 8h.</p>
+        ${ontem ? `<button class="btn btn-tinta" type="button" id="ver-anterior">Ver ${nomeDoDia(ontem).toLowerCase()}</button>` : ""}
+      </div>`;
+    if (ontem) $("ver-anterior").onclick = () => abrirDia(ontem);
+    return;
+  }
+
+  for (const f of visiveis) {
+    const sec = document.createElement("section");
+    sec.className = "grupo";
+    sec.innerHTML = `<h3>${f.nome} <small>${f.itens.length}</small></h3>`;
+    const ul = document.createElement("ul"); ul.className = "noticias";
+    for (const it of f.itens) {
+      const li = document.createElement("li"); li.className = "noticia" + (it.evento ? " ingresso" : "");
+      const a = document.createElement("a");
+      a.href = it.link; a.target = "_blank"; a.rel = "noopener";
+      const corpo = `<span class="titulo"></span><span class="meta">${it.evento ? '<span class="selo">Show ou estreia</span>' : ""}<span class="fonte"></span></span>`;
+      a.innerHTML = it.evento ? `<span class="canhoto" aria-hidden="true">🎫</span><span class="corpo">${corpo}</span>` : corpo;
+      const usarOriginal = !ajustes.traduzir && it.original;
+      a.querySelector(".titulo").textContent = usarOriginal ? it.original : it.titulo;   // textContent = seguro contra HTML malicioso
+      a.querySelector(".fonte").textContent = [it.fonte, haQuanto(it.quando)].filter(Boolean).join(", ");
+      if (it.original && !usarOriginal) {
+        const t = document.createElement("span"); t.className = "traduzido"; t.textContent = "traduzido";
+        a.querySelector(".meta").appendChild(t);
+      }
+      li.appendChild(a); ul.appendChild(li);
+    }
+    sec.appendChild(ul); lista.appendChild(sec);
+  }
+
+  if (estado.indice?.atualizado) {
+    const at = new Date(estado.indice.atualizado);
+    $("rodape").textContent = `Última busca: ${at.toLocaleString("pt-BR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })}. ${DEDICATORIA}, @${PERFIL} 🤍`;
+  }
+}
+
+async function abrirDia(dia) {
+  estado.dia = dia;
+  try { estado.dados = await pegarJSON(`dados/${dia}.json`); }
+  catch { estado.dados = { data: dia, famosos: [] }; }
+  desenharDias(); desenharApp();
+  window.scrollTo({ top: 0 });
+}
+
+/* ---------- navegação: # = início, #app = notícias ---------- */
+function rota() {
+  const noApp = location.hash === "#app";
+  $("tela-inicio").hidden = noApp;
+  $("tela-app").hidden = !noApp;
+  if (noApp) { desenharDias(); desenharApp(); }
+  window.scrollTo({ top: 0 });
+}
+window.addEventListener("hashchange", rota);
+$("so-eventos").onchange = e => { estado.soEventos = e.target.checked; desenharApp(); };
+
+/* ---------- instalar como app ---------- */
+let pedidoInstalar = null;
+window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); pedidoInstalar = e; });
+const ehIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+const jaInstalado = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+if (jaInstalado) $("btn-instalar").hidden = true;
+$("btn-instalar").onclick = async () => {
+  if (pedidoInstalar) { pedidoInstalar.prompt(); pedidoInstalar = null; }
+  else $("dica-ios").hidden = false,
+       $("dica-ios").innerHTML = ehIOS
+         ? "No iPhone: toque em <b>Compartilhar</b> no Safari e depois em <b>Adicionar à Tela de Início</b>."
+         : "No menu do navegador (⋮), toque em <b>Instalar app</b> ou <b>Adicionar à tela inicial</b>.";
+};
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+
+// dedicatória: frase + @ dela com link para o perfil
+(() => {
+  const el = $("dedicatoria");
+  el.innerHTML = `<span class="frase"></span> <span class="pra">pra <a target="_blank" rel="noopener"></a> 🤍</span>`;
+  el.querySelector(".frase").textContent = DEDICATORIA;
+  const a = el.querySelector("a");
+  a.textContent = "@" + PERFIL;
+  a.href = "https://www.instagram.com/" + PERFIL + "/";
+})();
+
+/* =============================================================
+   Ajustes: cores e tradução (ficam salvos no próprio celular)
+   ============================================================= */
+const TEMAS = [
+  { nome: "Colmeia",       base: "#2B1747", destaque: "#F5A70F" },
+  { nome: "Olho grego",    base: "#0B2A6B", destaque: "#5EC8F2" },
+  { nome: "Noite de show", base: "#16182E", destaque: "#FF5CA8" },
+  { nome: "Cereja",        base: "#4A0E1F", destaque: "#FF8FA3" },
+  { nome: "Menta",         base: "#0E3B34", destaque: "#7EE0B5" },
+];
+const PADRAO = { base: TEMAS[0].base, destaque: TEMAS[0].destaque, traduzir: true };
+
+function lerAjustes() {
+  try { return { ...PADRAO, ...JSON.parse(localStorage.getItem("colmeia-ajustes") || "{}") }; }
+  catch { return { ...PADRAO }; }
+}
+function guardarAjustes() {
+  try { localStorage.setItem("colmeia-ajustes", JSON.stringify(ajustes)); } catch {}
+}
+let ajustes = lerAjustes();
+
+/* --- contas de contraste (regra WCAG) para nenhuma combinação ficar ilegível --- */
+const hexParaRgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+const rgbParaHex = c => "#" + c.map(v => Math.round(v).toString(16).padStart(2, "0")).join("");
+function luminancia(rgb) {
+  const [r, g, b] = rgb.map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; });
+  return .2126 * r + .7152 * g + .0722 * b;
+}
+function contraste(a, b) {
+  const [l1, l2] = [luminancia(a), luminancia(b)].sort((x, y) => y - x);
+  return (l1 + .05) / (l2 + .05);
+}
+/* o fundo precisa ser escuro (texto claro em cima); o destaque precisa aparecer sobre o fundo */
+/* escurece/clareia mexendo só na luminosidade (HSL), assim o rosa continua rosa */
+function rgbParaHsl([r, g, b]) {
+  r /= 255; g /= 255; b /= 255;
+  const max = Math.max(r, g, b), min = Math.min(r, g, b), l = (max + min) / 2, d = max - min;
+  if (!d) return [0, 0, l];
+  const s = l > .5 ? d / (2 - max - min) : d / (max + min);
+  const h = max === r ? ((g - b) / d + (g < b ? 6 : 0)) : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
+  return [h / 6, s, l];
+}
+function hslParaRgb([h, s, l]) {
+  const f = n => { const k = (n + h * 12) % 12, a = s * Math.min(l, 1 - l);
+    return 255 * (l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1))); };
+  return [f(0), f(8), f(4)];
+}
+function ajustarLuz(rgb, passo) { const [h, s, l] = rgbParaHsl(rgb); return hslParaRgb([h, s, Math.min(1, Math.max(0, l + passo))]); }
+
+function corrigirCores(baseHex, destaqueHex) {
+  let base = hexParaRgb(baseHex), dest = hexParaRgb(destaqueHex), mudou = false;
+  for (let i = 0; i < 40 && contraste(base, [255, 255, 255]) < 9; i++) { base = ajustarLuz(base, -.03); mudou = true; }
+  for (let i = 0; i < 40 && contraste(dest, base) < 4.5; i++) { dest = ajustarLuz(dest, +.03); mudou = true; }
+  return { base: rgbParaHex(base), destaque: rgbParaHex(dest), mudou };
+}
+
+function aplicarCores() {
+  const { base, destaque, mudou } = corrigirCores(ajustes.base, ajustes.destaque);
+  document.documentElement.style.setProperty("--tinta", base);
+  document.documentElement.style.setProperty("--mel", destaque);
+  document.querySelector('meta[name="theme-color"]').content = base;
+  const aviso = $("aviso-cor");
+  aviso.hidden = !mudou;
+  aviso.textContent = "Ajustei um pouco o tom para o texto continuar legível.";
+}
+
+function desenharTemas() {
+  const box = $("temas"); box.innerHTML = "";
+  for (const t of TEMAS) {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "tema";
+    const ativo = t.base.toLowerCase() === ajustes.base.toLowerCase() && t.destaque.toLowerCase() === ajustes.destaque.toLowerCase();
+    b.setAttribute("aria-pressed", ativo);
+    b.innerHTML = `<span class="amostra" style="background:${t.base}"><i style="background:${t.destaque}"></i></span>${t.nome}`;
+    b.onclick = () => { ajustes.base = t.base; ajustes.destaque = t.destaque; mudarAjustes(); };
+    box.appendChild(b);
+  }
+  $("cor-base").value = ajustes.base;
+  $("cor-destaque").value = ajustes.destaque;
+  $("traduzir").checked = ajustes.traduzir;
+}
+
+function mudarAjustes() {
+  guardarAjustes(); aplicarCores(); desenharTemas();
+  if (!$("tela-app").hidden) desenharApp();
+}
+
+$("abrir-ajustes").onclick = () => { desenharTemas(); $("ajustes").showModal(); };
+$("cor-base").oninput = e => { ajustes.base = e.target.value; mudarAjustes(); };
+$("cor-destaque").oninput = e => { ajustes.destaque = e.target.value; mudarAjustes(); };
+$("traduzir").onchange = e => { ajustes.traduzir = e.target.checked; mudarAjustes(); };
+$("restaurar").onclick = () => { ajustes = { ...PADRAO }; mudarAjustes(); };
+aplicarCores();
+
+/* ---------- início ---------- */
+(async () => {
+  try {
+    estado.indice = await pegarJSON("dados/indice.json");
+    if (estado.indice.datas?.length) {
+      estado.dia = estado.indice.datas[0];
+      estado.dados = await pegarJSON(`dados/${estado.dia}.json`);
+    }
+  } catch {
+    estado.indice = { datas: [] };
+  }
+  if (!estado.dia) $("sub-dia").textContent = "A primeira busca ainda não rodou. Ela acontece todo dia às 8h.";
+  desenharLanding();
+  rota();
+})();
+</script>
+</body>
+</html>
