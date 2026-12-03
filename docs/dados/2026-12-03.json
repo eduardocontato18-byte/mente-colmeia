@@ -1,0 +1,488 @@
+{
+  "data": "2026-12-03",
+  "famosos": [
+    {
+      "nome": "Harry Styles",
+      "itens": [
+        {
+          "titulo": "Line-up do Glastonbury 2027: Harry Styles, Billie Eilish, Sam Fender e Cher",
+          "original": "Glastonbury 2027 lineup: Harry Styles, Billie Eilish, Sam Fender & Cher",
+          "fonte": "The Concert Chronicles",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxONEthTmQ4TlZRY09haFZsYTVVN253V3QyLUE3SHZqSk1QVVV2a1hLNjlVTEplYy1QdkhRNWk5MnJhR014cjZSME05NGlNMTNHLVh4NmtlWTRxN1YxT3pmMTR0aDVESTg2YUZ2ZnpnV2lSRm9XVDhyUjBhRVpXSTBrc1plU09ybVdycExzRjBfQ0J6UU8tMmFSWmkwNEF3SHlzWjhQUl9pdzNkaHN4ZGlRUWdKR2tYV3VJV21WYzhxT0xIUWhvXzNmYndlM2ZmXzgtUDJKVlBSaUtHaEQxWUh4TEFqODEwMG1JbUpvQnNXeWJGdw?oc=5",
+          "quando": "2026-12-03T13:00:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Mulher hospitalizada após cair de uma varanda depois do show de Harry Styles em Melbourne",
+          "original": "Woman hospitalized in balcony fall after Harry Styles’ Melbourne concert",
+          "fonte": "Digg",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5uV0IxXy13NThuUHNhT2U3Qnk3VTJqY2ItZGhnTHM0UjBxcjZqOEs3N3ZBZHZibmFnVnBpOFQ0VFdoZnZnaS1fYWJtNDVDem9k?oc=5",
+          "quando": "2026-12-03T10:43:48+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Fã de Harry Styles cai da arquibancada superior no local do show do cantor",
+          "original": "Harry Styles fan falls from second-tier balcony at singer's concert venue",
+          "fonte": "The Star",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONlh3ZldjMWtfMEVlOHhWTDhPOXQ4em5LWGtpYUExWmVZRVNJMERubFdodG5TZzBEbUVIV0FwRUNtZmFyVzRMdGZKWDBCT0YyR2hxNlFVWlFGSWNKUWI3M0RpYjNxVmQ2V3B4dWxYd0tqYjRFZzR0bF94eUlpa1hibjlCZXdrdHFOalVqTXlmTVgtTHg1cTdXQ0NESnpMckplRVlrb3kzN3ZUZGJLZmdDZUsxbWpjTFU2SGk3OU1iTmFmclZmNTNDT01ReDFqRVhZMGJV?oc=5",
+          "quando": "2026-12-03T06:05:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Os fãs de Harry Styles estão levando os looks caseiros para shows a um nível totalmente novo: veja como você pode criar o seu",
+          "original": "Harry Styles fans are taking DIY concert fits to a whole new level: Here’s how you can make yours",
+          "fonte": "7NEWS",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQY21ueUJRTFJoY0dXVWpCRnl2aDAwdzVZelhiUThfaTR3aGpPa1lpazFqNEFUajRzX2NNalZQaDlxdFJqUXNNa21fRWUxbDZOR1pXUElSM1h3THh2cTJiaVdKcWpEU0lyU29VNHlsWTRBd0ZpaW9QbV90QnVvamkyWXUtcjg0Y1R6VWxRUTFOdkNHXzBueFJZdk9Qd1JNTk9oTzZ2Zkt1RnpESWNsQmR6bG9WeFdZTmJBQnpSbU1wRThFdnVQWE43c0FCVEl0WHlMcC1R0gHYAUFVX3lxTE8wSWh0MUR3M2dST0l4R2swa3dJNmN1ZzVMVm5KelVzYllKR0w5aXJrblBWdE5yTC0waW9NUXpQMDdIX21YZkFVZDBsQ2ZpZzNZOGJqRjMwT3BmVGtqVFBYZERULWw1eTlLWUpYZlhKaDhhYUZIVTNOT1Y2c25EcXRFOThuR1BnbW5yMVFaVkVEcGs3NDVDX0xPX1huN2NxT3QtTGhxVWVTeXZ6bmtHSW5pdUdmNVVscHZIOFhBd29WaTl0bEpuRjlPVE94RVJfMm1yb1RCTzl6UA?oc=5",
+          "quando": "2026-12-03T04:18:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Zendaya e Timothée Chalamet chegam à pré-estreia de Duna 3",
+          "original": "Zendaya, Timothée Chalamet arrive at Dune 3 premiere",
+          "fonte": "Nine.com.au",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaUNBUGFTTUZDLU43REhOR21ISE45YXdkS3pxM2twMmk0VVdmT1dET25vYUYyRW1wNjhfNW96cGdRbVpibnZwQzBsOU44alhkYlUzeEg3YTd6My1uZXBhZkVzNmlEdFFydGRieVo2aWRWZWpwN19ZMGFOa2wxRVdrejZpQzJheWdHS1NTS2lVNWRZVEdnZ21UalRWTzY3RXI5SzBWaVhqWUFUQ2djOVRRRVdzczVTN2hSSjJXU3Zxaw?oc=5",
+          "quando": "2026-12-03T04:10:44+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Demi Lovato reflete sobre diminuição de público em seus shows",
+          "original": null,
+          "fonte": "alfinetei.com.br",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOR19RMUxINHQtRmt4SG9Sb0t3X21ERG1lV1ZqMmF6RnhHaE1JQi14cmxLTW9faW9wX2NUS1VOa1NjaTFsYzk4Y3dVNE1IMGc3QkZxZk5qRzM3eE0yTWd4ZDBhTFE5WHBMdTRNZFZua3Q1WmpBUEFfZDRENTJqaUFhbnU4SmYzZE5zdUVmVVFYZ21EcS1uOU5OQnJB?oc=5",
+          "quando": "2026-12-03T02:49:13+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Harry Styles exibe bandeira aborígene em show em Melbourne",
+          "original": "Harry Styles Parades Aboriginal Flag at Melbourne Concert",
+          "fonte": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnBnWlBwSHU2ZGF5aHRXRzlrOTg5UUxobU1qWFN6ZEZGUjRKcmE4cE5LMG9HZmVRMWYwOW41MzdTM3ZDOU5NcFprem5BUEF6VFdJR2VOeDFfaFVhT3U0VmRHNmZXT0JSQzdVTm9jWS14UGM1bXlNWnByOUNfNVJEREZNZTdxZGxTS1ROV2lR?oc=5",
+          "quando": "2026-12-03T02:47:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Fousheé como artista de abertura da turnê australiana de Harry Styles",
+          "original": "Fousheé on Supporting Harry Styles' Australian Tour",
+          "fonte": "Rolling Stone Australia",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeFlMdGQ3clpZY09UNThPQmJzVExEZkVGbHQwbXJKTzdiT0EtQ21fbnkxMzkzalVDdktMbGgtNzBpNlNGUnN2MUh0S3VpZVNweFFZSXg1ckR3WmJHcm1zRkNBS0JuUU9GY3RCOHBBOUpTQUFjREVPRXEyYVhaZUJZaHFGUWdleUs3Wnd6d0VCWklSeW9oM2YtSUtyUTgyVTM5LUlnbklR?oc=5",
+          "quando": "2026-12-03T02:07:51+00:00",
+          "evento": true
+        }
+      ]
+    },
+    {
+      "nome": "Jonas Brothers",
+      "itens": [
+        {
+          "titulo": "A Disney Cruise Line anuncia o JonasCon no mar com show dos Jonas Brothers em julho de 2027",
+          "original": "Disney Cruise Line Announces JonasCon at Sea With Jonas Brothers Concert in July 2027",
+          "fonte": "wdwmagic",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdzR5bTdUNEhYUnJHVkNGQmRKQzh4cEltZDBra01Wb1ZZdXM0OXdOZndEVW1nT193YlBSNVJNWnpCR2RJcmMzc0hLdDdvWFpNVXpfQUk2dDloZnNLa0JnRFlCM3VZdDV6VVNiMzFHeWFUdS01MDY2NUJ6eTRLR25YZDVib0ZYOEtKemNFSTFvNWpmcDRhTE1ZSGpkSWVZWGU0RHVLb01zZGc2STltZTB0bkE2V2ZLNmo5SkdkRjRvS3ZIRE9xVWZfazhuRE1zUjhJeFZzYnlObGVHUUxYd0p5T2Z4aWs?oc=5",
+          "quando": "2026-12-03T12:24:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Nick Jonas compartilha momento carinhoso com a filha durante a ausência de Priyanka Chopra",
+          "original": "Nick Jonas Shares Tender Moment With Daughter Amid Priyanka Chopra’s Absence",
+          "fonte": "TV Shows Ace",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNenZ5ZzJZM1hyZDNDYUdGVFMwV3JsRVZwLTVlYzdHWER3bkduTzcyY3B5SWFJdnZSTmdjX3N1d3dLbDJzRFNYNm1qTl81d19PYy1xalhuNzFEcWF3eEJRZkNhcWVZYm9CYkRTTFhsOW14dldSM1JqSzFoaHRzRWs2VVVBNmlBc2xWMi1LQXlTb0lyeHRtMFdhbEw4ckp0c1ZWYWlHRlZxMjNzc01qOTFJ?oc=5",
+          "quando": "2026-12-02T19:55:04+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Acabou de ser anunciado: os Jonas Brothers serão os headliners do evento da Disney Cruise Line em 2027",
+          "original": "Just Announced: Jonas Brothers Headline Disney Cruise Line Event in 2027",
+          "fonte": "Inside the Magic",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWlNFYUluajdEeW5RRDNSbmtoR0huZ05BUkZFUjVCTUZDYjBsX2RyRFJPRG1jTG9QLUtIRnFpeTJCb0hqUnRFMnBNRVBTSy1QUFJuY2xDdlJ3Q21UYUdsTTE2OFhuVVJlRXFaVUtjNXdDSEtTLTlRX2xGTjFGaUM0U1AzQmJUbXdDODhmWkdhc1NGQ3VYR1FiZE9NQmlKVHZEa1hXR2pvOHFlSmpiN0JYQQ?oc=5",
+          "quando": "2026-12-03T13:06:47+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Os Jonas Brothers farão shows ao vivo em 2 cruzeiros da Disney que partirão da Flórida em 2027",
+          "original": "Jonas Brothers to perform live on 2 Disney cruises departing from Florida in 2027",
+          "fonte": "WESH",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLTJrbjNCaXJFM3RCMUM3YURmYVpOc3prNVQ0MW5oN3IyTWZzYVBhVl83ZW4xNFVZZ0locTRKOGNsdXlnVU1YRXZ1UVM0X3pMX1lCYWpGMldiZVVTeXdwTEZCa09QbWE4aHEwbVd0NjRhWkhlb3dMS05USVotME1td1poVkpNdw?oc=5",
+          "quando": "2026-12-03T12:59:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Os Jonas Brothers levam o JonasCon At Sea para a Disney Cruise Line",
+          "original": "Jonas Brothers Bring JonasCon At Sea To Disney Cruise Line",
+          "fonte": "World Of Walt",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX1lZdVVoMm9FWG9xenlVT1pmWDQwR0dZekdhYllneDN0QjZrVFJSd3hKcW1wRHB1Y1FCNVdBLWctMGk1VG5LQzUtRUljazZYYUxUMEs5Z3hXRjFEMmd5SDhGdGthNFRhYmdWTEdUaXp3b3NkdTRIOVJNU1JVOGo4MmlEc0tvOF9WUW04dnR3SVM?oc=5",
+          "quando": "2026-12-03T12:47:48+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A DISNEY CRUISE LINE RECEBE OS JONAS BROTHERS EM DOIS CRUZEIROS ESPECIAIS DO JONASCON NO MAR",
+          "original": "DISNEY CRUISE LINE WELCOMES JONAS BROTHERS FOR TWO SPECIAL JONASCON AT SEA SAILINGS",
+          "fonte": "Morningstar",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPTlNmSzlJbkVqQnRaNDZiQmlUbWM2SVFfVF9TM1Z1ODFRbHNOS0N0SE1fNUFGeGNsd2E4U29GRWxoRmRlTzlicTRPUnRZNjZZZy16RXB3NkhDSVdScVVYM2owbnJBU2lOQi1xeV9uaUpHZzlBNUUzSkJDWG1BSk05VDdKVWhnY2tMX0VhemN2RnlaSWJjQmc4OGhfYjN1SlBfZWxCOEhfZ1BDRHZETkRnVXhmUUpmRk9NTTN1ZDdKRnJfT1ZLLWhISEc0S05pdG1hc1pSVGpLT2QzY0Nk?oc=5",
+          "quando": "2026-12-03T12:43:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A Disney Cruise Line anuncia o JonasCon no mar com os Jonas Brothers nos navios Fantasy e Destiny",
+          "original": "Disney Cruise Line Announces JonasCon at Sea With the Jonas Brothers on Fantasy and Destiny",
+          "fonte": "Fantasy Land News",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaExiVU4yd09FTUZWTXMwbEJENzNVTVpNZC1UOEFWaVF4eGI0Rnc3ZnI1NVdOY05rS0ozZEhZWHhRV0hJbjBhcVdGQmhWdmNXeWtsQ1lLeGs2aTJucHdNRTdjak5tTmMtUjUzUVdKaHRuTnFqRnN4QnZudWRKNnF3OXBxN1JvMFVaWTNZQXd3S0lfQ2tWdjZJRjlyb2VPUnM?oc=5",
+          "quando": "2026-12-03T12:34:51+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A Disney Cruise Line e os Jonas Brothers levam o JonasCon ao mar nos cruzeiros do verão de 2027",
+          "original": "Disney Cruise Line and Jonas Brothers Bring JonasCon at Sea to Summer 2027 Sailings",
+          "fonte": "Disney Parks Blog",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ3IwR3JiY3ZvYXY4ZWtRNDhhUk8tNFpJOXlVazJkTGl2VlNaME9YRnZ5MGF3MFFOeTV5OUFMaEloT0ZIMVhLZXVsNDJlSjJtM2FDLW5HTmh0THJreWRpVGhxMzE3ZmJDdENIT1ZBZjZBRTZYX19Dd3FUWEJTUml1OFNSM094YWR4VmkzUE5oN0c3ekFDQ3l0eHJQeU1Gdw?oc=5",
+          "quando": "2026-12-03T12:29:45+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Kevin Jonas",
+      "itens": [
+        {
+          "titulo": "Tudo sobre a filha de Nick Jonas e Priyanka Chopra Jonas, Malti",
+          "original": "All About Nick Jonas and Priyanka Chopra Jonas’ Daughter, Malti",
+          "fonte": "People.com",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVmZzc0ZLRTJBUTNlYXhpNUNaWDFmWnlBN3JySHJpRElYVXd3ZzJfcmIyN1F4YmRfSjlJNVRHeDNRcFF6SS1mMWpVd0lEZGdTb0lHa1RPRk05OUQ5TC1MUTdkYks4d29MOFQ4UVRNSzVPRG9nQjctRVVrOGJ4NmlNMzlYZktJUzY1b2FnVE1VZnNnZw?oc=5",
+          "quando": "2026-12-02T21:45:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "53 ideias de presentes de Natal de luxo dignos de 5 estrelas para homens que têm tudo",
+          "original": "53 star-worthy luxury Christmas gift ideas for men who have it all",
+          "fonte": "Page Six",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xckY5ZURPRGJFWUJmX1d5QlBKVm1CNktSalJGYUlXSFhDR3M2ZzZ4UlpCelJvLTJEU0hDWmV6YkFoY01vUXZjV0szbDZHX1FuamhrUVotTFZ1R2l5TWEyN0FLN2NBbzZZQUZNX0ZHS010Y1ZfQU1zR3hB?oc=5",
+          "quando": "2026-12-02T20:55:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Dizem que vazou uma foto íntima de Kevin Jonas",
+          "original": "Kevin Jonas’ private photo reportedly leaked",
+          "fonte": "Minute Mirror",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSzRiMkpFQUF4M3VSUkd0blpjQTNhVVBpM210LVozSl9lY2xHdlF2UWhFa016WmFWOExwWkxXbURrVVNrU2VKaW5CeFZRZDJJcl9HbGR0VzZSUTh4QWFza2IwZVB1UVlkdXpsejBvTWNYT0pHWS1tQUE1TnBzS0FSdmY1UzBjZw?oc=5",
+          "quando": "2026-12-02T19:27:20+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Os Jonas Brothers enfrentam uma grande controvérsia após ESTA atitude de Kevin",
+          "original": "Jonas Brothers face major controversy after Kevin's THIS move",
+          "fonte": "The News International",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPal9hX3phYlE1cFJCTDlCRWN5VmNxYk5qQS1uSXZkYVo5eDZpc3l0U1EyeDhlVm1XWDh4bjhoNXU3RktFUVdfRXV0eWFfTWgzNlBTYkxTZ0ZEYk1ndXF0UUR1M29uamRHYXBkb25iS3NVdU84XzJDMG5vT1p4QjluQWc0Q2JBTm1GNUphWHpFaUhZWlVzZHhNb3FnRExkYXR6V2M3aA?oc=5",
+          "quando": "2026-12-02T18:52:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Lena Dunham compartilha comentários raros sobre sua filha bebê e chama a maternidade de \"revelação\"",
+          "original": "Lena Dunham Shares Rare Comments About Baby Daughter as She Calls Motherhood a ‘Revelation’",
+          "fonte": "People.com",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUU9VUktJeXZ3M2FvMVVnaDFmN3VOUmItUC1OY2U2NjIzRmExazh5dmx4S2k1MEZFelE4c01wTHlna3F3NEI3R2FycEpFczNfU2pyM0h3QXF3aG16ZkpiUnpRSng2UU9RdXc1NjE1RW5KaVlGcTF1WUt2TmZUMG9wRVhqMkdPbTRBVEZBR1VTQmZjRFl2UzNkS1pxY2tiZDZJSkd3?oc=5",
+          "quando": "2026-12-02T18:01:11+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Nick Jonas compartilha fotos inéditas do primeiro encontro com Priyanka Chopra, sua primeira selfie com o grande anel de noivado de diamante",
+          "original": "Nick Jonas Shares Unseen Pics From First Date With Priyanka Chopra, Her First Selfie With Big Diamond Engagement Ring",
+          "fonte": "menafn",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdWEwVzZWY3kzZF9yQUYxbDRISWxkci1ielFyRlBJZHY2dERBM0dHaEIxYzB0dUJqaklCRmxhYXJKdUxwWl8yTVBna3h2UDVxS1pRdDk4RndkQVV1ZE1LZU1lc0tKOURTWVBleGpKUXNRdXNyeS1PbkpLRFRybDFWVV9qWV9QaGJlS1BkOHFHc25pOEY1Y0JneFJRb3NTQi1qQzVhQVJoLXpMbFNCQU9qVDkxSWhPRS1SZjFORUE1dHNDYjNGVlBiZHJNb3VOX0dFempIaGx1NVBtbndGRDUw?oc=5",
+          "quando": "2026-12-02T17:00:29+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A Disney Cruise Line está dando indícios de um cruzeiro dos Jonas Brothers? Os fãs acham que descobriram algumas pistas importantes!",
+          "original": "Is Disney Cruise Line Teasing a Jonas Brothers Cruise? Fans Think They’ve Uncovered Some Major Clues!",
+          "fonte": "The Kingdom Insider",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd2hkeUxCQUVtT1g1MmNuNzNObVhrcnJSZzFfMkdDNEdXYzdQYmtMdy04WmJhX3hObDRPbWk3dDJxVS1xUzJ4akJZWmdDdXBXZWl6ZjBlMmRWQ0lQbk1wdXRfZmlZNHJTbDVnUjdzb2k3a05PLWFMUnRlY0ZCWHNzMl81TjV0YlQ0YVQ0NWNqSWRvUTRLcnhfbElMb0tzalhMTllQR1F0MkE5Mkw1elEzZ1k3V2lJRkkxUE1uN0pkd3lpVVlrQWl0UzFXbktDQdIBzgFBVV95cUxQd2hkeUxCQUVtT1g1MmNuNzNObVhrcnJSZzFfMkdDNEdXYzdQYmtMdy04WmJhX3hObDRPbWk3dDJxVS1xUzJ4akJZWmdDdXBXZWl6ZjBlMmRWQ0lQbk1wdXRfZmlZNHJTbDVnUjdzb2k3a05PLWFMUnRlY0ZCWHNzMl81TjV0YlQ0YVQ0NWNqSWRvUTRLcnhfbElMb0tzalhMTllQR1F0MkE5Mkw1elEzZ1k3V2lJRkkxUE1uN0pkd3lpVVlrQWl0UzFXbktDQQ?oc=5",
+          "quando": "2026-12-02T16:59:27+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "O guia de presentes definitivo para cada subcultura de nicho da Internet",
+          "original": "The Ultimate Gift Guide for Every Niche Internet Subculture",
+          "fonte": "Byrdie",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1kNlhlRzdrVlZCMnhGenZ2bk9oZU9rcllOQnBiRDVpei1LNFhLRHM3V01WMVhPUUcyYTd4Z0tHMEJ3MUtOWEltMU5IQmI4aUpRbEYzWnk5Szg3ckRnemlydWZzanRDZw?oc=5",
+          "quando": "2026-12-02T15:00:00+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Joe Jonas",
+      "itens": [
+        {
+          "titulo": "Filme Split Rock: horários, crítica, músicas, trailer, pôsteres, notícias e vídeos | eTimes",
+          "original": "Split Rock Movie: Showtimes, Review, Songs, Trailer, Posters, News & Videos | eTimes",
+          "fonte": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb01hX1hKaU5aVFM0a2g0VFZaNTNLNEV3c2FxMnpzcUxEUE8yNmNFWENTZEZIaUNvYkt4clFLLWwzSFlfVzdnbHVTeFBzWExwbjhwUlIydmY4ME43SHZHUWIwTlNfYWkwUHE0bGcxNlVzU3BOd1NLel81Z1RRTURVc3hYVnhGMDlMaWJiQURWa0pCSFg3dUpMaTJzaDZCUEMxd1NCaVJnazJCcHlxZW5z?oc=5",
+          "quando": "2026-12-03T08:56:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "\"Gotta Find You\" (para cantar junto) | Videoclipe de Camp Rock",
+          "original": "\"Gotta Find You\" (Sing-Along) | Camp Rock Music Video",
+          "fonte": "Disney Plus",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNzdEN3JFS1MyS2V3emsxdm5iWlMyY1ZTdWpGSHVYbERPVXBkUlNRaVg4cDNUN09mRDZDTFY3bko4dHEyVjhNV3hDak0tcnZmdVA4U1Y5dHJPR01vSExWNkpncEdRcldEUFBjeHJJcno0Y2JJVnFYRDlidmJDUmpGZXhmVEI0WmVIcl93?oc=5",
+          "quando": "2026-12-03T05:54:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A foto privada de Kevin Jonas teria vazado",
+          "original": "Kevin Jonas’ private photo reportedly leaked",
+          "fonte": "Minute Mirror",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSzRiMkpFQUF4M3VSUkd0blpjQTNhVVBpM210LVozSl9lY2xHdlF2UWhFa016WmFWOExwWkxXbURrVVNrU2VKaW5CeFZRZDJJcl9HbGR0VzZSUTh4QWFza2IwZVB1UVlkdXpsejBvTWNYT0pHWS1tQUE1TnBzS0FSdmY1UzBjZw?oc=5",
+          "quando": "2026-12-02T19:27:20+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Os Jonas Brothers enfrentam uma grande controvérsia após ESTA atitude de Kevin",
+          "original": "Jonas Brothers face major controversy after Kevin's THIS move",
+          "fonte": "The News International",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPal9hX3phYlE1cFJCTDlCRWN5VmNxYk5qQS1uSXZkYVo5eDZpc3l0U1EyeDhlVm1XWDh4bjhoNXU3RktFUVdfRXV0eWFfTWgzNlBTYkxTZ0ZEYk1ndXF0UUR1M29uamRHYXBkb25iS3NVdU84XzJDMG5vT1p4QjluQWc0Q2JBTm1GNUphWHpFaUhZWlVzZHhNb3FnRExkYXR6V2M3aA?oc=5",
+          "quando": "2026-12-02T18:52:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A Disney Cruise Line está dando pistas sobre um cruzeiro dos Jonas Brothers? Os fãs acham que descobriram algumas pistas importantes!",
+          "original": "Is Disney Cruise Line Teasing a Jonas Brothers Cruise? Fans Think They’ve Uncovered Some Major Clues!",
+          "fonte": "The Kingdom Insider",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQd2hkeUxCQUVtT1g1MmNuNzNObVhrcnJSZzFfMkdDNEdXYzdQYmtMdy04WmJhX3hObDRPbWk3dDJxVS1xUzJ4akJZWmdDdXBXZWl6ZjBlMmRWQ0lQbk1wdXRfZmlZNHJTbDVnUjdzb2k3a05PLWFMUnRlY0ZCWHNzMl81TjV0YlQ0YVQ0NWNqSWRvUTRLcnhfbElMb0tzalhMTllQR1F0MkE5Mkw1elEzZ1k3V2lJRkkxUE1uN0pkd3lpVVlrQWl0UzFXbktDQdIBzgFBVV95cUxQd2hkeUxCQUVtT1g1MmNuNzNObVhrcnJSZzFfMkdDNEdXYzdQYmtMdy04WmJhX3hObDRPbWk3dDJxVS1xUzJ4akJZWmdDdXBXZWl6ZjBlMmRWQ0lQbk1wdXRfZmlZNHJTbDVnUjdzb2k3a05PLWFMUnRlY0ZCWHNzMl81TjV0YlQ0YVQ0NWNqSWRvUTRLcnhfbElMb0tzalhMTllQR1F0MkE5Mkw1elEzZ1k3V2lJRkkxUE1uN0pkd3lpVVlrQWl0UzFXbktDQQ?oc=5",
+          "quando": "2026-12-02T16:59:27+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "O maior no YouTube? Raj Shamani, e não Joe Rogan, é o podcaster com mais inscritos",
+          "original": "Biggest on YouTube? Raj Shamani, not Joe Rogan, is the most-subscribed podcaster",
+          "fonte": "IndulgExpress",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQnc2eGJZc25DcnNGN3FGU2ktbzl2QjBsMWF5ZWhPVmRJNVFUX3YyZHZ4ajMtWDA2VEVLRDdzZ0xTcHcwN3huR0h4NWRBVGFRSmotdkVRdjVtNHRWeUp0WnliQURKWHFBaDQxZUdPVkR2OEdkMEh5MmE4Y0dMU0pYNmdKX1pTekc5cllieEo2OTBuSHBnS0thZzI0WENSampEQ2xrSFpfd281Z3p3cWJzelVUUDVUc0FWQ2F4VktfNXNkeDM1bkg1MTlFMG81ZE5QMUozekdtTdIB5AFBVV95cUxQMkFhQjlNY2R3MzJGekVURG5ESTdaYURwd0RuVFpkRktUZEJaRXd0V0pmVXdrdVR1TnlWbDFPUGtjTF82bWIxTndOcExBcHZpQm1zMnh5SEphTTBIR05vc2RaazgyRUZ6WVlzc2ZSX3Z6RXRrM19oZ0E1U1VjbEFmSWY3SnNLWDRyYV9nLV9Yb1pRYThmRXcyX1hrTGN6OGdZamhyMXVGUXBPNVY4MGZSQThMWkJPdERjN0djT0hybG85ZFVOOHhKOG5Rb0ZLS0sxNDNraktvdjNWRll3S2FMQ0Q3NTI?oc=5",
+          "quando": "2026-12-02T15:59:03+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A Disney Cruise Line faz um teaser dos Jonas Brothers navegando com um vídeo cheio de ovos de Páscoa",
+          "original": "Disney Cruise Line Teases Jonas Brothers Sailing with Easter Egg-Filled Video",
+          "fonte": "WDW News Today",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbk54R0gtMTNBdTJyb2pHSm1wb3NHaUo5ZTN3b2lqUHRyTFVBaTJJdllMNFRXUUg3Uy05ekNXUTdlNlZ4WmwyT2FpQnoyQmdQMkFIdkxoa3cxZFJ5NEZ2Y05DaUhNeTB4alhod1V3RmEybFd6dnNDUmRWSVJVRm41aGxPbnVfal9lYko5eThqSkdzNTl3TVB5TTQ2a25Kc3dlZVlmdmdjQQ?oc=5",
+          "quando": "2026-12-02T15:24:20+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Nick Jonas compartilha fotos fofas do dia do casamento, incluindo mais fotos com sua esposa, Priyanka Chopra, no 8º aniversário de casamento",
+          "original": "Nick Jonas Shares Sweet Photos From Wedding Day, More With Wife Priyanka Chopra On 8th Anniversary",
+          "fonte": "iHeart",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONldFcTFBM1RQTnZLQlFHaHQwSXNZLW85OUd3MWRSLXdBX1BtdS1ZY2JPV0lPcFNHc0F1ZC1VbjJ1TnV6WjI1TXJDT3FnWnhvSkw4OXpNM1ljVE54Q05Hd2xzUzNWdEV3LXNVTEJRX0pnTWY5MnlhRUhwYVhib05fLUVlWUREOFg1RUxGTUx1UzA0WVEwMzdTQkJMTnJ5S1lraTFDX094dUNwdXZ3MXVaX0tFQzl3NG1pX2xiTkVkUUFDdFMzWmUtUm1qaTY2ZXhfX2xEZXBBWnA?oc=5",
+          "quando": "2026-12-02T15:12:00+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Nick Jonas",
+      "itens": [
+        {
+          "titulo": "Os Jonas Brothers levam o JonasCon At Sea para a Disney Cruise Line",
+          "original": "Jonas Brothers Bring JonasCon At Sea To Disney Cruise Line",
+          "fonte": "World Of Walt",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX1lZdVVoMm9FWG9xenlVT1pmWDQwR0dZekdhYllneDN0QjZrVFJSd3hKcW1wRHB1Y1FCNVdBLWctMGk1VG5LQzUtRUljazZYYUxUMEs5Z3hXRjFEMmd5SDhGdGthNFRhYmdWTEdUaXp3b3NkdTRIOVJNU1JVOGo4MmlEc0tvOF9WUW04dnR3SVM?oc=5",
+          "quando": "2026-12-03T12:47:48+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Nick Jonas comemora 8 anos com Priyanka Chopra em nova publicação - https://www.businesstimes-bd.com/",
+          "original": "Nick Jonas Marks 8 Years With Priyanka Chopra in New Post - https://www.businesstimes-bd.com/",
+          "fonte": "https://www.businesstimes-bd.com/",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wdm5uTmo0bmMtWEtTT2RwRmg0MDNlU0NEWV82clVZNTlVU3hPa3c0Z2lyaTdpQkZKSlNkV3ZvLVM4dHgtck44MUhwS2RsNmVhcFpucjVjY0ZfR2lnNDctaEsycHJxZ3hMSXc1eFlvUQ?oc=5",
+          "quando": "2026-12-03T11:26:11+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Nick Jonas, Reba McEntire, Tim McGraw e outros se apresentarão no \"Disney Celebrates America: Nashville's Star-Spangled Bash\" — ABC News",
+          "original": "Nick Jonas, Reba McEntire, Tim McGraw and more to perform at 'Disney Celebrates America: Nashville's Star-Spangled Bash' - ABC News",
+          "fonte": "ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOemJaYTVkZmstQmNGU2xBNDI1QjdkdmhrUFh5bmc4OUJ2bHh5TWo0Zkpual9aQlRuTlBSdUlZcVNNZktHODdBZnVfX0xBQ080UVlmZGNqd1BnV3QxVVRWWlVTQ0J3eS14Rk1BOFN5bGZYYVNaVGRKQnhodnN6N3hBcThSNHVKVXRGcmZMbE1EODFpVVp1SEptZGEzQzlkLWMydE1N0gGoAUFVX3lxTE5GZFFqX0MxR1hpWTRoaWNrQ2dFWTQ1VVBoZUpmZkVxUXhiRHpqOHJRX0ZuTWM1TlF6dElVNXFHSzdkVTJPTW9mdTFFdW93Nk5hVl9EcWh1em1Ub3N2QTlBMGFwQThNVldZTGp3ekk3R0ViU0FNYlNhVmt2Mnp1YjU4WnBUaFpaWmx0akdDdEUyZy1rNUpaYWxYOGxZWXJ3T25MNDl4d3Q2cA?oc=5",
+          "quando": "2026-12-03T11:20:32+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Os fãs de #Jumanji tiveram uma surpresa daquelas! No México, nesta quarta-feira (2), Dwayne Johnson, Kevin Hart, Jack Black e Karen Gillan surpreenderam o público durante uma visita a um parque aquático. Os astros aproveitaram o momento para intera",
+          "original": null,
+          "fonte": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBDRHlOc1ZEb2xOUUNDeG0zLUFDVTZYRzV4S0UwdW1ZNUpfckVPQmJLLWp1MVB2enUxUkVHT2diY3h5TTZKQTJra0xoT2dOdDR0N25fT2d3?oc=5",
+          "quando": "2026-12-03T09:58:41+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Priyanka Chopra e Nick Jonas estão adoráveis em suas fotos mais recentes",
+          "original": "Priyanka Chopra and Nick Jonas Look Adorable in Their Latest Pics",
+          "fonte": "Sakshi Post",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWWdwQXVZcEpEbUdhRE5HQWpIendTZExmbmM4U1ZrVEN2Z05YZHdOWDhhY21zQjRuZGRsakxRWHUzZGNYSE5zaE45WGdKWml2dEZ0TF9maDdoMWJGNlp0NE4ybS1tT3Z4SWh1MTJnQUVtNVBQMWVTSURnNF9sa2FyaHA1Z3R0bFlzZVdsUU1NbkRicmdoeXg0MFBTYmtScGc1SndITC1GRDdkYU5rYkJ3?oc=5",
+          "quando": "2026-12-03T07:45:02+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Os Jonas Brothers enfrentam controvérsia depois que fãs se oferecem para comprar a foto acidental de Kevin",
+          "original": "Jonas Brothers face controversy after fans offer to buy Kevin’s accidental photo",
+          "fonte": "ARYnews.tv",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUDM4Szh6YmVXYWl3NmVqQ2xHUC1xeWFmbnJrY2NHb09RTmdzeHIzY0tDX3ZCUV9IOTJnT0hEaHlZSV9oNld2TkJ0T3RsVy1Jdjd4UmNORWtSNDVfTDBjRzV3aG1ScjRZb3c5Q09KZkNrWEtKekFOM1llTlVsTTRwb2pzMTVYRmdWc1BkcHByeWo2WXNHQkFZN0ZEVWNHUGs?oc=5",
+          "quando": "2026-12-03T07:14:34+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Priyanka Chopra e Nick Jonas, que se casaram em 1º de dezembro de 2018, estão atualmente comemorando seu...",
+          "original": "Priyanka Chopra and Nick Jonas, who tied the knot on December 1, 2018, are currently celebrating their...",
+          "fonte": "The Hans India",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQektWUURaSDNza1J4NTFDVHBoMEFGSkY3TDBScDF2c1NodHMyTWlPY18yMXI2Y3FYTVNWVmdqN25PRlRQRDVZTFVTbmhNS04xSjMyZEdpTko3RUc3ZHpsYW1RcVBGMnE1UVY0QnI5WDEtZktuSEFiWm9QZF9adnhtMUktWXFpSGh5TVRIenQ3NDJ4ek4xdHdsRnE0RTdZUDZDU0sxdW9SWkJERDR5el9ncGZRdjJvbW05WllGY1VyVDNOZjhucVlOQnhSQ2lxR1NWUlNHNDhpdUxaVVJmY2VDQV9sTXotNE9BbkVCUkRLaEdET2F1ZzZ6TjA5RGoxT03SAYQCQVVfeXFMT2tmYndFallQQmdQQzhfRXRKa0lOOC14ckwxUi03ZnFxbXltazdlZFZLRjZIZThBSGM0bE16MW1iR3JjZzg0dlk5ZS1kdlA5LW1KdXVBb1dFV25US2toRFFoa1NQRzJuS25uTWFQcTh6N2UzNE44T0xXYmZMRG9VY1pMdTdud180VHdXcnFKWF9JaHNXdWpzd0xRMlBOekxmYjNmd1hqcDlkRkYtYjlycUFQYkdTZ0xsSnZDNWRiUlZLQUFrM1BLaVE4bzRqQ1k1Slh1MlhnWFhqQ05BSXdVMU05akYzakVZRks4VmJvMFJLZXRpY1UyV0hob0pmT2tVZ21aekg?oc=5",
+          "quando": "2026-12-03T07:05:02+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Priyanka e Nick celebram o 8º aniversário de casamento com fotos inéditas",
+          "original": "Priyanka, Nick celebrate 8th wedding anniversary with unseen photos",
+          "fonte": "Daily Observer",
+          "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9BMk5keTA2TVRhc1BLcWVtZnFSRUlodlRwZkJSRDQwTlctQWl5VnNPSmVBWFFKV0Fsam0zOVU2THdVUGlFUjJUZVdn?oc=5",
+          "quando": "2026-12-03T05:47:28+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Joseph Quinn",
+      "itens": [
+        {
+          "titulo": "O que assistir antes de Vingadores: Dia do Juízo Final: 15 filmes e séries do MCU que você não deve perder, agora no JioHotstar",
+          "original": "What To Watch Before Avengers: Doomsday: 15 MCU Movies And Shows You Shouldn't Skip, Now On JioHotstar",
+          "fonte": "Esquire India",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNa1FPdTd2aHFNNXpmaFpEUk5XNndPUFc3SzFBUW1Ndk5NeHR4dUZESmlLNmlFeTNRNy1jczgzN1FETEJSMFpRajJJZ1g5ek9nSzlSaVBMeS10Y2I0TTJNR3VETDdENHAyUVZubHBZQ0RQWDhUaEZoOGlwZGpLLUpJaVE2NERNZ1I0d0poU2s5RW9UT0wwWHhMVVpMOE9wV25oVVFqellDdTI5UmhlallQZnZmRmJMMjFqWXExNjBXQnN3SlI1YmF1ZWhCelhGTk9yVEg0Y1hBZTQ4WFJrWW9vQXM0MW1wOFViTkVJbDhMSdIB_AFBVV95cUxNaWpDQVlsNEFKT2wxTklXeWlZZkZkc3pKbzEwNTVJaEh2TVJaaU1Mb1ZEeExDUkxnVW9sTlZOYU0xTl9WV2Q1TTlWUDkwYjhhc1dKbTBlckVrOFJDWHVTMU1NVnNoZ0Ftby1ic0IxbUNtM0M4NWpiMk1nTkk5ZXBmRnNUam5lVGpmNXUzcFoyU1U1RVRZaTZablFEdGhVVHVBSmp5X1VvTGRWVDNFSVZ4LTQ0NTJuTnNIcEdybFpzZFpiRTRuZkdCMVdjempRNWJaeE5hZUJGLTNjZENnamdBbzdfT1N6OGZTd19ORzc5R2FwZVJwQlFfWTVXakI?oc=5",
+          "quando": "2026-12-03T02:04:07+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Vingadores: Doutor Destino | Mais um ator do MCU confirma participação no filme; saiba qual",
+          "original": null,
+          "fonte": "Omelete",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZHYzdHNVMjlfOGhBaGtQdjNydDdSUl9CVjQ1Njl5ZWhFVUpzSXphTGJTU0NMNHlzN2NLQ1lBdnRuZ05qNkRiQmJITEYyRTVZb29uaF9LSjdCTjJZV3czTUJYalFEbU44THhULTRFaFFlSVFNNDFUc2Z1LU1LdDVaMUxZZVl5RTRBS0RYT0YyQWdiOXQzcEI5VGFLUjVKLUU?oc=5",
+          "quando": "2026-12-02T21:14:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Elenco e personagens essenciais de Os Vingadores: Dia do Juízo Final da Marvel Studios",
+          "original": "Essential Marvel Studios' Avengers: Doomsday Cast & Characters",
+          "fonte": "Disney Plus",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOb3R0U2NFSUw0M1VWQmJfQkZUMXVSMEtvV3d1cEpjUkxVQThNRkFOelVKSzEwUnI1cXJuQlpTTG92UTFkVWJSWlJ3TEhtUE5YVmE2ZG91WVpCdThaTzZqV25LUi16ZDJfbEJFZDRnY0NtZG9kQXRHelRXYnVXTVFZTFoxQQ?oc=5",
+          "quando": "2026-12-03T11:51:33+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Friedrich von Thun, o ator austríaco cujos cavalheiros sempre têm segundas intenções",
+          "original": "Friedrich von Thun, the Austrian actor whose gentlemen always have a second agenda",
+          "fonte": "Martin Cid Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aOENMYTFOQVVfejd1QW1SdW9qMnJCbzFydWRsdk1rZFZmd2c2enJ3RGd4dU5DVlVqdndBbG9yczZqM056Q1hsNmlVQnV5ajdLVnJxcFVyM0YtTFBvTnBwMGpn?oc=5",
+          "quando": "2026-12-03T10:01:54+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Vingadores: O Fim do Mundo: Owen Wilson retornará como Mobius de Loki para o filme do MCU",
+          "original": "Avengers: Doomsday: Owen Wilson to return as Mobius from Loki for MCU film",
+          "fonte": "Cinema Express",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNN0lyZ2ppckxaTWdJbGxQQTdZVTBJZWZlc2xEQWVmTW5SV2phNDkxLTdJaXpYWmVZTEprRFZaUGdxWEFHdWJ5N1ZBZ0VrRkxrcUhiRkpXTHRNdVRPZEdZd3VLRWtzRVJNUWZsN1dTZ3dLRlQtY3Q0ejlnYkdNV2NnM3dXZmJ0dld4eF8yaU9CVEdOdzA3enlhcVdxY214UDFBemUyeDVCOHczdDNFVFR0SVVQWERUUlNYWXVYQWJGdXl6S2pLRVHSAdMBQVVfeXFMTkxJZk4tbTJDRnFrYWdPSUUtY3JQejZzV2lUZ1g5VWg4NmljTEhZNGhJMHdTbmVYSjg3aUpiMzdobk42b25xZFNKQlI1dE1CQTdia25ELVROdGdlOExnY2RKSUpLa0t3SFNlR21ndVRTbUZTTFNWYTJIeTdxN3ZVbVJGT2UzczNoY1dEVFdvYjhSNklDcWZEMTZteWM4YUt0X0M2N2UyclZyZDhZb2RCNndnY3NENkotcGNQbkNLTFNVMnRpX2pkLUh6eTQ1U0tmX0ZrSQ?oc=5",
+          "quando": "2026-12-03T08:02:34+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "O que você precisa saber antes de assistir a OS VINGADORES: O DIA DO JULGAMENTO",
+          "original": "What You Need to Know Before You See AVENGERS: DOOMSDAY",
+          "fonte": "Movieguide",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYXlNUDBqZGF4OWVvRElpYzZGX0J5SWE2Y29Zb1o0alVicDdjeU5OWnNqR2F1MnJZeFJadFpON0J2M1Vta05idzdMdmxSbTJVdEdPNWk0dlRGWWZWOWJsRG5xN1hSTkpCZGtRNjZJY2NiYnI2R290STJxUmpsakwzajFFNGpGdEtSRS1ZR1YtWDFRZlcxT1ZjZzZicFM?oc=5",
+          "quando": "2026-12-02T21:06:58+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Owen Wilson RETORNARÁ como Mobius em ‘Vingadores: Doutor Destino’",
+          "original": null,
+          "fonte": "CinePOP Cinema",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdzY5dGpHNFM4Tl9OaWdCS2dNb2xhTEdaRHZubmR4RTBicWhUaVk1djhoLUJnVnYyaVRjaGJrSHgtZEZwQTZIRTQySkFZTVl4bDJ2Y242QWhnZE9rTkVpekRSTlhVUmpKaXoyTENZNlQ4M1NGRmF4Rl84WUtyekVPNlllVEJzeDdjNjhOTG54RV9NUXJSbW5Fag?oc=5",
+          "quando": "2026-12-02T20:29:32+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Owen Wilson deve reprisar o papel de Mobius de \"Loki\" em \"Vingadores: O Dia do Juízo Final\"",
+          "original": "Owen Wilson Set To Reprise Mobius Role From ‘Loki’ In ‘Avengers: Doomsday’",
+          "fonte": "Deadline",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORTR2UHdFa1F5Z0VqTHJQWS1fTXBjRWx3X01ES3ZSQjFvZVRTTE1EMmxyRnBwcDJhTXh1VktINVJ2S3VmUDhuNlJFVHhNcnRvUmw1VVlUTlowcWVtMEw0ejVtQ3NhODhLSUhqWEhyM1ZVaW9HN19ZemhRQmJJR3k3a3hNSDk0ZnJKOVE?oc=5",
+          "quando": "2026-12-02T18:56:00+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Jamie Campbell Bower",
+      "itens": [
+        {
+          "titulo": "Os Anéis de Poder mudou o nome de alguns personagens de O Senhor dos Anéis, mas há uma explicação: \"Adoramos revisitar o que inspirou Tolkien\"",
+          "original": null,
+          "fonte": "AdoroCinema",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE54YTJvaFpSSGpKNWZlQm1zWW1Yejg2UHJ1LU1zcWRJTlBNeEpneXBjLS11aWpPdmx1b1RVb09ORkhVLVVDZE1IbzBfZWRtems3eFlDWVpmalQzUFloMkRWUlJTb3VZR0MzZ3lIWUxQN3HSAXZBVV95cUxQdUcwU0QwTHhjT1NuamN1aF91UEZZeUFQVnVEQms4RHBoSW9RNXZSMjRLZU5wclJna0RVX3NQZnVzY0t4X1c5b3Vzb3lEWUExYmZYOVJBaGJRaU55bTN0REo0blBybFhScXppU3R6YVZ3dXZaUVdn?oc=5",
+          "quando": "2026-12-03T10:30:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A estética de Os Anéis do Poder: joias requintadas que evocam um ambiente mágico - Prestige Online",
+          "original": "The Rings of Power aesthetic: Exquisite jewellery that evokes a magical environment - Prestige Online",
+          "fonte": "Prestige Online - Singapore",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcTc4cEF3eHlwZUUydTJCR0xiWENNRWEyc0FVbnFKWlJaSHF6T2ozN29oODVnYjlDMTN2R2NMQ2tNbkl4ZkEwaHhjU0ZTVW5pVGQzeVNPak0wNThPbXY4S0R2NktVNWh0WTBjYW5TdjRJbUxSRzJKOEIxZ3FrdS1vWnI4bEVsUXR4WUgzRW04ZTRfN3RtUUJ2YVU3LVlzdDBiYS1yQVhxc3k4TG9Vb2ZjSHdCWXBIeUdtX1cxMWNvWkFNV2ZBd0YtVXJEQ2Y1d9IBzgFBVV95cUxOcTc4cEF3eHlwZUUydTJCR0xiWENNRWEyc0FVbnFKWlJaSHF6T2ozN29oODVnYjlDMTN2R2NMQ2tNbkl4ZkEwaHhjU0ZTVW5pVGQzeVNPak0wNThPbXY4S0R2NktVNWh0WTBjYW5TdjRJbUxSRzJKOEIxZ3FrdS1vWnI4bEVsUXR4WUgzRW04ZTRfN3RtUUJ2YVU3LVlzdDBiYS1yQVhxc3k4TG9Vb2ZjSHdCWXBIeUdtX1cxMWNvWkFNV2ZBd0YtVXJEQ2Y1dw?oc=5",
+          "quando": "2026-12-03T03:49:15+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A filha do ícone de Hollywood Paul Newman compartilha informações raras sobre a vida dele, 18 anos após seu falecimento",
+          "original": "Hollywood Icon Paul Newman's Daughter Shares Rare Insight Into His Life, 18 Years After His Passing",
+          "fonte": "EntertainmentNow",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ0pTc19XUThZOV9aRGE3UFZIUGZXbEN4UUVpTEp1UWd5ekdURFdOZl9OYkxWWXp2MnhrYzNkUmVvVkZicmRnTnRKZjJWckF4SXN0Um9pTFAwREJ4Ry15WFQ0eEFDNUZYNlZPUjA5N0hlWU8xd3JIWWNFMTBaRjdiUEltLTItM3c?oc=5",
+          "quando": "2026-12-02T23:30:39+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A filha de Woody Allen oferece um raro vislumbre da vida dele aos 91 anos com novas fotos",
+          "original": "Woody Allen’s Daughter Gives Rare Look Into His Life at 91 With New Photos",
+          "fonte": "EntertainmentNow",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd2VjRnh4Y0g0RV9qUHhMN2l4dFpMMy1kLU03aTVVd3ZCREpYNllqQXkzNUF3YTJxaWM5U3lPRERNOHFlVkxPQThnbzFFUDNhRDl3bmFkLU5QM1dQYWRrcldYSW5rbWItZFlaZDdsdURVX0ozR0c3WS1OUUJIdXJHM0p0bWRDOWRyVzlVbkRZejFoV0k?oc=5",
+          "quando": "2026-12-02T19:46:09+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Blake Lively resgata dois meninos em um incidente angustiante na Times Square",
+          "original": "Blake Lively Rescues 2 Boys in Harrowing Times Square Incident",
+          "fonte": "EntertainmentNow",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORlE0MkFFM29IRjhiTm5JeFpLSEN0d091Q0dzT0Z2UFFuUG9ER3ZlNUFnaE9SSHFIM0Z3ZnFXN0NaMklEWnRVV1phSENCT0hzRzBoaE11MVoweFhZRzFldm1vYWtMOURtRUM1YmJWQjc4eS1GWUpScmZUUW5zdW04WVJUaw?oc=5",
+          "quando": "2026-12-02T19:46:01+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A família Kennedy divulga nova declaração sobre a perda da amada sobrinha Kyle em meio à investigação \"em andamento\"",
+          "original": "Kennedy Family Issues New Statement on the Loss of Beloved Niece Kyle Amid 'Ongoing' Investigation",
+          "fonte": "EntertainmentNow",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNbzNWbmxmR2tVY0NxdFpYNzhaZW4wRmp3ck9KV2s0a3J1cThmSklHSW1GWWhuOXhNWGdTUEo5U3kycDdCMFI1Y3kwcURyczM0eFFxTEt3YjdqY0ttQlZ5U1J3TGF6R3A2aE9Rak1RMmZyNnk4Y0lSOA?oc=5",
+          "quando": "2026-12-02T17:40:20+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Crítica da 3ª temporada de \"Os Anéis do Poder\": uma gênese espetacular da Desgraça dos Homens",
+          "original": "‘The Rings of Power’ Season 3 review: A spectacular genesis of The Doom of Men",
+          "fonte": "The Hindu",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRGtPQWNBSy1GREp5b0lOLTQ3M0czeEpleW5pXzQ3SW16ZVdWc0FhNldhMlRrLXl0V2FmVkd4RDRjUGx6RFphTk80WWRPcjZyRWM3RzNFeFhsclh1R1N2Qm9GTEJMdUozekdrU2w3ek9FRXJzRnh1MU9CYy1kUjRRSEM4ZDAwUmJwQ0lKeVhjM3pDdFhvSGNQbGlWMGYtX1BjOHN0QTJRenhnMzZaMlB2MmVXN1BhX3U0WEF6UzlnYVpYNFhaZ2JQQ2dWeWtGTFZQVFFCek5OZ0LSAdgBQVVfeXFMUERrT0FjQUstRkRKeW9JTi00NzNHM3hKZXluaV80N0ltemVXVnNBYTZXYTJUay15dFdhZlZHeEQ0Y1BsekRaYU5PNFlkT3I2ckVjN0czRXhYbHJYdUdTdkJvRkxCTHVKM3pHa1NsN3pPRUVyc0Z4dTFPQmMtZFI0UUhDOGQwMFJicENJSnlYYzN6Q3RYb0hjUGxpVjBmLV9QYzhzdEEyUXp4ZzM2WjJQdjJlVzdQYV91NFhBelM5Z2FaWDRYWmdiUENnVnlrRkxWUFRRQnpOTmdC?oc=5",
+          "quando": "2026-12-02T16:19:37+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A fortuna de US$ 158 bilhões de Warren Buffett não o impediu de economizar centavos no McDonald's",
+          "original": "Warren Buffett’s $158 Billion Fortune Didn’t Stop Him From Pinching Pennies at McDonald’s",
+          "fonte": "EntertainmentNow",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVjJRUFpyTzF5SlhZZ3lSMThXTGo0SEdnMHZscW5sSURNR0JYOUFIN1FJNmNQSUlla0lYTHdVZkYwUDhNNEx0NlNZNEs2RDNCOFhsbVVLNnRZdE1EUGswblBWY252OFdGc3psa0VxVnpGTHZPb09zdlo3RTU4NFJGbzZ3ZjZUTTBJeWc?oc=5",
+          "quando": "2026-12-02T15:41:24+00:00",
+          "evento": false
+        }
+      ]
+    }
+  ]
+}
