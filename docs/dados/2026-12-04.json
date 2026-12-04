@@ -1,0 +1,440 @@
+{
+  "data": "2026-12-04",
+  "famosos": [
+    {
+      "nome": "Harry Styles",
+      "itens": [
+        {
+          "titulo": "Está confirmado. Festival do ex-One Direction Louis Tomlinson chega a Portugal em 2027 (e há nomes nacionais no cartaz)",
+          "original": null,
+          "fonte": "SAPO",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONURHWDFXYTdlNG8xMkp1Zk5KQkVQMTJQQjJ1UllYQ2xFRXY3UWJ6OXYxOFFxN240MGZNWDBVaTdzamVlX2o2NzBlcHFTSUt1d1FhLW1ybXBEZXhtMGdLYzY0Znh1amZFWlY2dVg4cTBpLXl0cXZqdXNXNm1uRWEzWFAwY1kxLWdaTVFxTkFiLWMwd1JxWDZ5SUNwWWdxR2s4VEdXWkFkWkVkb2JFdERSRmI0WVNQbnhkNzhfTVJiNm5DX2c2dkx5djVUaFFiSFJ0TjFDd1NGWnBBZDF0RVZzaC1rbEI?oc=5",
+          "quando": "2026-12-04T09:01:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Grammy Awards: vencedores, indicações e notícias",
+          "original": "Grammy Awards: Winners, Nominations and News",
+          "fonte": "USA Today",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ad215cXJFSFE3LXpTekVrMFNSc3NPNVZSYzNTNDU0NGJJX2JEdjhGX1A3bHZ1ZmtpRHN5UDkyZ0tjQkJOenlIemxYZmQ0UGF0ZGw4S1F1SEdHU2FzbjdoQWRMYVVGbjlvdGxj?oc=5",
+          "quando": "2026-12-04T06:21:24+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Fã de Harry Styles é hospitalizada após cair de um parapeito do segundo andar em um show enquanto tirava fotos",
+          "original": "Harry Styles Fan Hospitalized After Falling Off a Second-Story Railing At Concert While Taking Photos",
+          "fonte": "uInterview",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeVhOMlljYzFXMXl2NG9uQ2FUdUF0cGVEVXlsUldCLWZYRTVZQXQ1dC12elFhSDFCdjh6TUpseXcxTkxZZVlsWW1XUlU1M2RySlRfbTg3QWRjajVBTzRfWEJsMkRHWWJoMVNfRUVySGlOWHl5S2JpTUpTMUFjdG9qcUl1dWVzX0dmSXg1SGJ3T01wZzQtZDFmWnBUUjVFOFVUR00zaVhRSlJNYVdvdm0wMUNPZXdBN2p6WXBRblh3cGVUdUE5RmxkU3Z30gHPAUFVX3lxTE9tNWlJN2JBM0JseEpxbEs5V3VsNlJYOTVnd2VZSW9fVkdCYmVrc2tMWmF3dHlZS0J3MS1DUUxRa2doX01ISjBMOGkzTERaVmxUOTgtWGw3c2hPOEpVajBRNG51VDRpVExQOGV3Qm9uS3hKSHhBTnJ0Wkh6bEk4aDRWdlRZd3ZUdkxfdG5zY0ZlRExQX2VCUjFia0JMYjBteHlodUJVaTFEUVVMZHBpMTFTXzNsbWl6TXBiQWIxSjAzQ18wdFhabUF0U3JVRW1rdw?oc=5",
+          "quando": "2026-12-04T05:10:18+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Shows no Brasil 2026: Relembre as 10 apresentações mais marcantes",
+          "original": null,
+          "fonte": "Gshow",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWkxwSkh1ME1WblZaTTAtU2MwYmxaVEYzN0JYeGZSLXZHSnhUSDUtS3VqQzhyaUgyeGpQenpyZEE3OWVINGFtdE9KeGd0a0ZXcFVqbkVXenM0Q0dsRmx0VXhQNk1ZOVJMMEE4OFoxd0pvdGNxa3h5a09yUE41RjU3emdrX2RhLXl1enJobWJzeDFOSVlaVzdaanZyQmxOaTVZQTluTHdxLUJKOHJfQTBlTGRrMG9QRUVkZm02eW9jQQ?oc=5",
+          "quando": "2026-12-04T03:00:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "\"Hoje parece difícil\": ex-estrela do programa Today ataca o primeiro-ministro de Vitória",
+          "original": "‘Today feels hard’: Former Today show star takes aim at Victorian Premier",
+          "fonte": "News24",
+          "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOTGVhMFJsOFlYVEZ1czNRVGFPNmU0cnloRDBfZFhBN1I2SWtnVnNZdl9GSGVHM2ZmbmxUVW03STNGM1VWTGtEUDlEWFV6Tl9nNVdTLWdxUFMzSFdJZ3RkdElhaHJkU1J5NmJpSFhKcGN6MHhJTkRsYnpnRmdGaTRqUWpITWNGQzR2enBvWXhNMGhNS0R1RlhudmRJREFUVUdFaTk5M1hiNzRxMEJ2N2d3N0g0TUIyUEFLXzY1ekFUcU1VQk50eEg2dVRubFJnMUN3MEFOYkJDS2hMS1hLQ3lKLWtINVRfUDZsdU9LR1VmYk1yZGNrWGxtLVNDeEJILThuOVo3X0ptakw4U1U0M05tdHZFT3J0Mkc4dGdOWElYRjY1WE9LUE9kajV3eUJxZGg2QXlrTW930gG7AkFVX3lxTFAzdC1KZHMxYVBoYTF2VkFPVzNXdHRWcGgtZWozT3NwSVlOd0dROFZTMGRwdGltMEZ6a3J1TG9UUlNwTVRfZnphUGJ3WV81ekRMUlFZeElNbzFaa09HaDdCVGc0aklDWXk3SmxSbFdJdVN3OTJaeVcxbU9aNTNDUTZGQnpXczlvalNfNjRZWUp1VXdPRHJoTU5nMW5RSDJ4dVBvSVpHZTA3Tk5ZZjFibTZIb0FjM0ZncjlNbEF3RkIxV3JMczZxQTRsSHlneXFMX0JLR1c2TkVPRDBLOVczdFFyVEUwb3AxclpWWFdJYzZtc3J1dHRWZmxZM005d05ra0RLQkRFU01hVmNfenZwaXJ5SmVfVUFnSzlRQl9PLWF3QXE4Tk5kcnVMNTU1bmszdXdocENVOTlvSUJJUQ?oc=5",
+          "quando": "2026-12-03T22:29:33+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Turnê de Macklemore na Austrália em 2027",
+          "original": "Macklemore 2027 Australia tour",
+          "fonte": "Nine.com.au",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbzEyQXk0Z3NybzB3ODlGX1M2ODF1MHRTdElxQ09XanVuQ1FDZEtlbFdhX201Skk2R0VBWGl2bDJwc2cza3ptdWJReHZlbEVIQS1ldjJva0hNVEpTSHJkQXd3ZlVlYUhVZjdpb0tGdmpnYnBFbjRsSnc5SW9kakRUc0ExNXl1N09NTGllX3ZDY211SXFjcDZndlZvWTY2ZC1vTTlJ?oc=5",
+          "quando": "2026-12-03T21:12:51+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Ingressos para o show de Harry Styles em Chicago à venda no Soldier Field",
+          "original": "Harry Styles Chicago tickets on sale at Soldier Field",
+          "fonte": "TicketNews",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQVdFeEFUR0ZVUFdFaGN2a1dWeFRZVGo1OTNpTzBmMnQ0blprdjFmYTZ4bHI1M05NMGU0M2xiWTNKeXpZMDdJcXVzbUQ0angzTDJpSkdUcTlBaFdxVld6RXdoVGtEVkFJdVB4TVhpMWVBVXNSZ3RoTHdYc2RuY2NQMDk4OVhDZGtXa05yZWstdWZsSWc?oc=5",
+          "quando": "2026-12-03T20:09:12+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "A turnê sem celulares de Phoebe Bridgers é o futuro da música ao vivo?",
+          "original": "Is Phoebe Bridgers' phone-free tour the future of live music?",
+          "fonte": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5acHJwVjJuQzVLSVpvOHFDNTM2RnBUa01DQk9HUGliZUdNQmRJbWdhZG1mQVN3LXpfekFNV0d1UkF2LUJPWUE4d1ZncVpvM2VpZDl0b0xtam9DTzQ?oc=5",
+          "quando": "2026-12-03T16:25:10+00:00",
+          "evento": true
+        }
+      ]
+    },
+    {
+      "nome": "Jonas Brothers",
+      "itens": [
+        {
+          "titulo": "A Disney Cruise Line lança dois cruzeiros para fãs dos Jonas Brothers com show ao vivo",
+          "original": "Disney Cruise Line Launches Two Jonas Brothers Fan Cruises With Live Concert",
+          "fonte": "TravelPulse Canada",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZGh2cnpsTVBTMFlaMWlaaWh3NE5PMmZiTGV4Q1ZWSzNKbUJiWUN6eTdZa01lbzZiejI2TUZLY1RoVlFMYmRLcWZMMU5aS28tSDNoeWJqRWw1aWY0cWliS0cwRXVxcEh3V1p2M1Q2RmlkelZfNmlRZFltakFCVURZeF9oa1pvQlc1U1pCQWFnU3FEZFRGSF9aZlRtbGNvRlUwVUJ3NHhSUzdLUkRMaVRRemtETEFyUQ?oc=5",
+          "quando": "2026-12-03T12:35:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "O que você precisa saber sobre o JonasCon at Sea, recém-anunciado pela Disney Cruise Line",
+          "original": "What to Know About Disney Cruise Line’s Newly Announced JonasCon at Sea",
+          "fonte": "TravelAge West",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14QUg5SVN1M2JmRnRnQmREMzZuOGVLb1BhcnJzdzdiTmstOW1SV25EQVFyWnlLMi1PMldWQ1QweEp0Q1p5YXFGSU9SekVCWW5HNFY4dzFsY3BDa25laW9nd1dHUndydkpDYlVTRHl5OXEtWlprVG9mM3JFM1M?oc=5",
+          "quando": "2026-12-04T11:05:46+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Os Jonas Brothers levam o JonasCon para alto-mar com a Disney Cruise Line",
+          "original": "Jonas Brothers bringing JonasCon to the high seas with Disney Cruise Line",
+          "fonte": "95.3 X95",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaWNJMk5UYUlxbjljTTZzb2JTRTE1MFE3cWY1UThsMTR3eXJEUlRYdjNwY01MSUk3Ny1nYjRGRXowaUxmV0s4cTlGTWc2UUR2a0Z0djU5anA1dEVIUW8tWjVMNEkwd1ViWGhnT1Q3NThndnNoajVBamdOTWhPTkQ2d1FhcWVkMmpaYjcwNS13UFZVaFlJMTRSZEZtci0yUjNFVDZ0T2YxLV9lQzNOeU1n?oc=5",
+          "quando": "2026-12-04T10:24:14+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Jonas Brothers Cruises to Set Sail in 2027: Band Will Be On Ship for 45-Minute Performance",
+          "original": null,
+          "fonte": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81TGo5ay1JazFsYl9fQUF4QkVxbWM3VDdpLUVMZ0MxTDJOUll0c3NjU1Vjc19ESHpVUEJuM3c2MDNycjNqdm40TXhubWVPYk9rdnF1V3JZU0N3SDRkMUo0QXo2Nmc?oc=5",
+          "quando": "2026-12-04T08:48:17+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "JonasCon at Sea sets two Disney cruises with concerts in July 2027",
+          "original": null,
+          "fonte": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYS2hKS1dYcnYxeGdCYUNsRThMVGdIeEZVcm9QQWY1elhnNXlHa1dEZE5QREZUNTMyNUlvX1MtMkpZeXRqTVJJdzJoTjRiWW9wZFQzd3ZDUEpwOV9BZTIxVGRHeDc?oc=5",
+          "quando": "2026-12-04T08:48:17+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Jonas Brothers e Disney Cruise Line anunciam o JonasCon",
+          "original": "Jonas Brothers and Disney Cruise Line announce JonasCon",
+          "fonte": "NBC News",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcXdZOHNQTjJXeUVQd0luRjRJUVhJcklTNHFocWVLd0tCcVVjSE56Y3BURWVjTmxkZC1ubG1YNG43VVh3WGdhRE1MM2lBWDgwYVIxaGtVc1hqYm9xbW1mTXRnTUljX2VhS2M4WEFhNnNtS0lrY0VrM05CWFdlWXg3V0pTeVNmMDBOM3d2Zll2bmtObnlDbUp3Z1lmUjF0aHBMcGF4TGtWd2k?oc=5",
+          "quando": "2026-12-04T05:11:46+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Joe Jonas vendeu seu apartamento de luxo no Brooklyn, em Nova York, por um valor milionário. Segundo a revista @people, a negociação foi concluída no dia 20 de novembro, depois de cinco meses anunciada no mercado imobiliário. O imóvel conta com",
+          "original": null,
+          "fonte": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YUTVseFVPQV96TmRBQXN1VUJwS3FaWnlrNEg1NWp6d3VabTYtNWV4MkwtNWEtRTM3d0ZZSmFCQkFRVy1qaHJmY2JGNDNRSnNzLUE?oc=5",
+          "quando": "2026-12-04T03:37:18+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Joe Jonas vende apartamento de luxo em Nova York por quantia milionária; veja fotos e saiba quanto",
+          "original": null,
+          "fonte": "Hugo Gloss",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZVJ0TGdaYk5yYnB5eVZZaUJEel84YkhlY1J6Wnhtd01VcjYtaU5QWldTWUVXQjNoSHpFMjJoR3BjRTRldXgxREN2R0R3STJUaHVIM1F2LUdtYjRvTUIwMm1yS0JUb2EyZERiX0p4SlpKb0E5dTFrOXhCaHVHd3FsVmdR0gGHAUFVX3lxTE5sbzhQWDJ1SGFRWUFldm9nakVkZjlVNUo3OXZLY3ZWeUhWM1dDZWFDdU5NS0hZM2tTZDRYaHNtMjZyeEoxSEtsTk94aTJsZDltTzBWVlE5ZHRSNVplM3QtNGtBV1hoTFF4TEpnQWFOVWJ2VTByUi1WTXBaZUswVFZ5bEZTLXVtMA?oc=5",
+          "quando": "2026-12-04T03:22:15+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Kevin Jonas",
+      "itens": [
+        {
+          "titulo": "Cruzeiros dos Jonas Brothers zarparão em 2027: a banda estará no navio para uma apresentação de 45 minutos",
+          "original": "Jonas Brothers Cruises to Set Sail in 2027: Band Will Be On Ship for 45-Minute Performance",
+          "fonte": "Just Jared",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV28ycVdld2NSMWhIcHlTTDdFVDY2ejEyQi11cFdpOU43LW9DQ2xWQWlkX3d5bWQ0VHFldGQyRjJ5WmpQdDRqYm5INEQxNG8xN2U3cUY3Q21fcUhpeVFBTkxLUl9NOVBVaUY0bVpIRWRieTJZTVFLNWpNWDB4SUlPc25zSlZBN01GSjY1Y3FlNG1vWE9VYVc3TGp6eXQ0b2xMalU0Q2Z4cGxoRTVzWUNaeDl2dFNoQ0kxa1NITnZ2UGxkZ3BFQ1E?oc=5",
+          "quando": "2026-12-04T01:44:22+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Os Jonas Brothers se unem à Disney para um projeto inédito em 2027",
+          "original": "Jonas Brothers Team up With Disney for First-Of-Its-Kind Project in 2027",
+          "fonte": "Reality Tea",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1EQnoxbnpOUHpPQmpsbS1ZQlYxQWlnSFppUUgxSmRYbE5GTEh4TlhMdmJSZHVjeDlGQXk0WFVGVnpVZnRZdmJNQTMxU1ZraVVwS0Q4ZkROOWMwOXZMdUx6aXVGZzRJbm0zVGhyVDZ2OUhkUzlfUWfSAXtBVV95cUxPajREN3FrcU9nMTg4T0l5aVo4Nnp6bUJIcHlPVFVaSTBPQ0dNcExud0d6YVQyYjA0cE9CWW1FRjJONzNuMkQ1TS1MXzQ1aVpLWkNpZHZpY01Edy1yRjN1SnNCdDlVa1dleUU1XzF5V29xY2p6UWptaV9Ccmc?oc=5",
+          "quando": "2026-12-03T19:44:57+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Os Jonas Brothers e a Disney Cruise Line anunciam a \"primeira JonasCon no mar\" com duas viagens especiais",
+          "original": "Jonas Brothers and Disney Cruise Line Announce ‘First-Ever JonasCon at Sea’ with 2 Special Sailings",
+          "fonte": "People.com",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN3ljdlFlaXJBQnBjbjF6Y2lXOXFodXJiUENUUjMtSHBCNVR3NGtnUlZsejl4SEFheDV1R1ZfamsxYTI1WWExeVBPMXhqVFIwdkVfYzQ0ZzRqRUJERUE3YjV0LV80eEFSN3R3NUN2WnlSQV9hWVJ5UGUzdjZOZ3VPOEwzbWhUOW5xT2xVaTFRZVBtVThRTlZfN2IxLTNjbXlCNlhjcHVQNDJ4b3EzLVBmWHMycw?oc=5",
+          "quando": "2026-12-03T16:44:34+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A Disney Cruise Line levará os Jonas Brothers para alto-mar em 2027 com dois cruzeiros temáticos",
+          "original": "Disney Cruise Line Bring The Jonas Brothers To The High Seas In 2027 With Two Themed Sailings",
+          "fonte": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVVg2M0E5V2FWQ0hia0htRG9YOVhYZFpJcU9WSGJQeHAtR3U2YkhiUzY4R1lnWUJSdHZhSGRmLWR1ZHlCZUowaDc5LXYzY1JSVHUwYWxUMFhBZXdiRUdmTXlkSkF4ZWs2dGRmX00wbW8yUFBvS1BweFp0SHMxaWJjM1BfUVNWVE1uNW1YUXdReXo2VnlVNUhWYnZycW9hVEdkXzZiRnJOWmo?oc=5",
+          "quando": "2026-12-03T13:47:02+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A Disney Cruise Line levará os Jonas Brothers a bordo de 2 cruzeiros especiais para o primeiro JonasCon no mar",
+          "original": "Disney Cruise Line Is Bringing the Jonas Brothers Aboard 2 Special Sailings for the First-Ever JonasCon at Sea",
+          "fonte": "Parade Magazine",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQN3F2amwwb0dybl82Q09pWG1WXzhmZW9sVm1jVWdwVEo4Z09meDBpaVRzUk5XdWNJeVpvX2RWcFpLdUFtdlI0ZTkxN2lyQVZLNWM1eXNjU241VHVsSDVodDJoNGFZTnlqU1ZwN3hwZk5ZV25CbWxXcEVJTkIxNExoaXlBUHlkWGtVSzNBbVI4WlpOekdZN19EbjBhVlUwc216V2xWd0xReV9GdFZjNDByVkdLNTBZeXhodDkydThmRUhTcHJoOHVtZVl0bTRlS29zdmc?oc=5",
+          "quando": "2026-12-03T13:35:04+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Joe Jonas",
+      "itens": [
+        {
+          "titulo": "Lisa Bonet aposta em joias faciais ousadas que homenageiam o universo de ‘Duna’ na estreia do terceiro filme da franquia",
+          "original": null,
+          "fonte": "Globo",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPM2tla1htYkNjekg4akoxOVAyRWg3ck12VVN1d3dBdEwwYlVyNmNreV9OLVphMXVscWptTTY4bXpRZDhMSEszeVJhS2ViNnliaHFtUkoxQnRnUDREUGF1N1B2MDBRVmJwSU93NUZFb2Jjc3ZBX3JWeFY2cjM3OUdSd1c4bWlONWczQnI4SkpYeDVXM1VyZURRVlZBSEpGR2hzUHFva2o5R1JoVTFGYWJSOTdSUEVneW9TWFNKLXdNQXBFV1JjY0tLaHlIZW9VQ2vSAc8BQVVfeXFMTzNrZWtYbWJDY3pIOGpKMTlQMkVoN3JNdlVTdXd3QXRMMGJVcjZja3lfTi1aYTF1bHFqbU02OG16UWQ4TEhLM3lSYUtlYjZ5YmhxbVJKMUJ0Z1A0RFBhdTdQdjAwUVZicElPdzVGRW9iY3N2QV9yVnhWNnIzNzlHUndXOG1pTjVnM0JyOEpKWHg1VzNVcmVEUVZWQUhKRkdoc1Bxb2tqOUdSaFUxRmFiUjk3UlBFZ3lvU1hTSi13TUFwRVdSY2NLS2h5SGVvVUNr?oc=5",
+          "quando": "2026-12-03T21:54:46+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Kylie Jenner aposta em vestido com recortes para prestigiar Timothée Chalamet na estreia de ‘Duna 3’",
+          "original": null,
+          "fonte": "Globo",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTmFKNWJUaW5TX2wwZ081QU9pdWhQamRuajZQdEg1NmNNcktWUGV6UVdPZ0FzQXpKOU5tS3ROcjVNbDlZbVZ0ME5VSUJpeU0tUjl6SlZlZXY4cE1ETVpuS3dGYjhDQnUyY0Zrb1VXY3hYUV82bEJxdHdXN3lrLTFtWDd6R0hYTFFBMkNodjhnTkVXWVFBRFRnUGw3dFcyejk5em12ekdRdW9QbU9FMzNBRGJXX3lIV1JyNkZsTUswX09hRXNObTM3eUNnY2MxU0czcUkzazI1V3NmbWNpZ2NZdVJQb0J6ZlBkYnVJVnBZc0xDZ29I0gH0AUFVX3lxTE1OYUo1YlRpblNfbDBnTzVBT2l1aFBqZG5qNlB0SDU2Y01yS1ZQZXpRV09nQXNBeko5Tm1LdE5yNU1sOVltVnQwTlVJQml5TS1SOXpKVmVldjhwTURNWm5Ld0ZiOENCdTJjRmtvVVdjeFhRXzZsQnF0d1c3eWstMW1YN3pHSFhMUUEyQ2h2OGdORVdZUUFEVGdQbDd0VzJ6OTl6bXZ6R1F1b1BtT0UzM0FEYldfeUhXUnI2RmxNSzBfT2FFc05tMzd5Q2djYzFTRzNxSTNrMjVXc2ZtY2lnY1l1UlBvQnpmUGRidUlWcFlzTENnb0g?oc=5",
+          "quando": "2026-12-03T20:31:14+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Quem Ama Cuida: Tom decide destino de Pilar após traição na cadeia",
+          "original": null,
+          "fonte": "Agora Litoral",
+          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNUVNwbXM0UmswdWFPeU9OdGl2ajJxRFptdE5YQjlvcVdQTVQ0ZzFNbWl2eHhqWmdzeVpnZGx1a3IyeDhWRmhETURkcFV3eDZ3V1NkTmZaU3poTHNRTnlPVkFqMl93S0o2R0RTeEMwVnhYbUVzY0ZIUUxXQm1nMzd4dmw1V1NiVzdNUzlLRERKRVRaNTVOMnZTUEJwUnlHUGRKSDFBT0ROVXRtek5jaVlqZmdhaXk1ek1aZUVNYnhsWFU3SlFZMW05WktkWmNDQVNuZ182WWY3cng3aVNuWEtoblY3aTZXRTFmYWZ1V2dQWVhTVXVNdG1zNUcyTHowSEtsYUpOMy1uNFNUbmN2MUE?oc=5",
+          "quando": "2026-12-04T11:52:21+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Joe Jonas vende apartamento de luxo em Nova York por milhões",
+          "original": null,
+          "fonte": "Agora Litoral",
+          "link": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOWE9VVVRmZG05MFE3eGdWRkJYaUl0YmMxM3VBM2JLd1BvU0w5bWp3NGZzVEhVeFNWblFETGFVVElNY3VyaE5FMnZxUm5OSWJBNVZweTNlc1JqN0lpalJRdkJrTzlrUE1zbUFrMHpGaTdja1RGN1VKVmN6REpELXdlbGk5Wm9mUnFVUXJ3OWZIY1NOWHdoaGJ0ak1VYUIwSVZQZ3NYRk5QbmhPUDRNaUhwd2ZLOU5zXzg5LXVSM2lSYVA3djJ0WUcwcDlZTFg4b3NKb3VHZFU4cFBrcEQ1MTE4NFZodWJxdTFvYzhBT3lqdnA3Mjg3cGExOGR0MWdNc2N0RFNVQ096aEJEcVV5WDZ2VWxlV3UwV09tNFh0SlIwVmVUNkNMRlE4S3JBd3dXQVl1OHRieVM1dnRXMGlEZ3gyLURLb0Z0RkhFYXllSlhCR2QtbDZTOVE?oc=5",
+          "quando": "2026-12-04T11:43:40+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Joe Jonas vendeu seu apartamento de luxo no Brooklyn, em Nova York, por um valor milionário. Segundo a revista @people, a negociação foi concluída no dia 20 de novembro, depois de cinco meses anunciada no mercado imobiliário. O imóvel conta com",
+          "original": null,
+          "fonte": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5YUTVseFVPQV96TmRBQXN1VUJwS3FaWnlrNEg1NWp6d3VabTYtNWV4MkwtNWEtRTM3d0ZZSmFCQkFRVy1qaHJmY2JGNDNRSnNzLUE?oc=5",
+          "quando": "2026-12-04T03:37:18+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Joe Jonas vende apartamento de luxo em Nova York por quantia milionária; veja fotos e saiba quanto",
+          "original": null,
+          "fonte": "Hugo Gloss",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZVJ0TGdaYk5yYnB5eVZZaUJEel84YkhlY1J6Wnhtd01VcjYtaU5QWldTWUVXQjNoSHpFMjJoR3BjRTRldXgxREN2R0R3STJUaHVIM1F2LUdtYjRvTUIwMm1yS0JUb2EyZERiX0p4SlpKb0E5dTFrOXhCaHVHd3FsVmdR0gGHAUFVX3lxTE5sbzhQWDJ1SGFRWUFldm9nakVkZjlVNUo3OXZLY3ZWeUhWM1dDZWFDdU5NS0hZM2tTZDRYaHNtMjZyeEoxSEtsTk94aTJsZDltTzBWVlE5ZHRSNVplM3QtNGtBV1hoTFF4TEpnQWFOVWJ2VTByUi1WTXBaZUswVFZ5bEZTLXVtMA?oc=5",
+          "quando": "2026-12-04T03:22:15+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Joe Jonas vende apartamento de US$ 6,5 milhões no Brooklyn com um bar clandestino",
+          "original": "Joe Jonas Sells $6.5 Million Brooklyn Condo That Features a Speakeasy",
+          "fonte": "InStyle",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQdlVVMnA2QThLSzVmMkhlU3ZSdG9KcHdBVW9qdVpEVDVieXl6RUJvUloxaE85Q2tHbHNRcW9lT0xvcV9FLVZobFZnLVRoZU9PUF9DZWp3QmFzck1BQVZPNVoyT0xUOHd1SDlGNm1QUmF3WTdwNHU2UkNmTzF5bnlaTkJXU053TEdoOXc?oc=5",
+          "quando": "2026-12-04T01:53:46+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Cruzeiros dos Jonas Brothers zarparão em 2027: a banda estará no navio para uma apresentação de 45 minutos",
+          "original": "Jonas Brothers Cruises to Set Sail in 2027: Band Will Be On Ship for 45-Minute Performance",
+          "fonte": "Just Jared",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV28ycVdld2NSMWhIcHlTTDdFVDY2ejEyQi11cFdpOU43LW9DQ2xWQWlkX3d5bWQ0VHFldGQyRjJ5WmpQdDRqYm5INEQxNG8xN2U3cUY3Q21fcUhpeVFBTkxLUl9NOVBVaUY0bVpIRWRieTJZTVFLNWpNWDB4SUlPc25zSlZBN01GSjY1Y3FlNG1vWE9VYVc3TGp6eXQ0b2xMalU0Q2Z4cGxoRTVzWUNaeDl2dFNoQ0kxa1NITnZ2UGxkZ3BFQ1E?oc=5",
+          "quando": "2026-12-04T01:44:22+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Nick Jonas",
+      "itens": [
+        {
+          "titulo": "Jonas Brothers Cruises to Set Sail in 2027: Band Will Be On Ship for 45-Minute Performance",
+          "original": null,
+          "fonte": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81TGo5ay1JazFsYl9fQUF4QkVxbWM3VDdpLUVMZ0MxTDJOUll0c3NjU1Vjc19ESHpVUEJuM3c2MDNycjNqdm40TXhubWVPYk9rdnF1V3JZU0N3SDRkMUo0QXo2Nmc?oc=5",
+          "quando": "2026-12-04T08:48:17+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "JonasCon at Sea sets two Disney cruises with concerts in July 2027",
+          "original": null,
+          "fonte": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYS2hKS1dYcnYxeGdCYUNsRThMVGdIeEZVcm9QQWY1elhnNXlHa1dEZE5QREZUNTMyNUlvX1MtMkpZeXRqTVJJdzJoTjRiWW9wZFQzd3ZDUEpwOV9BZTIxVGRHeDc?oc=5",
+          "quando": "2026-12-04T08:48:17+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Os Jonas Brothers e a Disney Cruise Line anunciam a \"primeira JonasCon no mar\" com duas viagens especiais",
+          "original": "Jonas Brothers and Disney Cruise Line Announce ‘First-Ever JonasCon at Sea’ with 2 Special Sailings",
+          "fonte": "People.com",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN3ljdlFlaXJBQnBjbjF6Y2lXOXFodXJiUENUUjMtSHBCNVR3NGtnUlZsejl4SEFheDV1R1ZfamsxYTI1WWExeVBPMXhqVFIwdkVfYzQ0ZzRqRUJERUE3YjV0LV80eEFSN3R3NUN2WnlSQV9hWVJ5UGUzdjZOZ3VPOEwzbWhUOW5xT2xVaTFRZVBtVThRTlZfN2IxLTNjbXlCNlhjcHVQNDJ4b3EzLVBmWHMycw?oc=5",
+          "quando": "2026-12-03T16:44:34+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A Disney Cruise Line anuncia o JonasCon no mar com os Jonas Brothers",
+          "original": "Disney Cruise Line Announces JonasCon at Sea Featuring Jonas Brothers",
+          "fonte": "Nerdtropolis",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNWnZIMTdENllrT1p6cVhfX21YdmVQMWUtUlVfTVlXQ0NrZUZoTE1YWmZkY0YyeW4zWjNKa2ZiaTdZbEUtOG96RW9HQVlRSGZubWt0Tmh4bkpGWm9mMXJfME5hNENaTjJwREZCZ25sRjU5MmRacldqNjQ1OEkzbGlSTA?oc=5",
+          "quando": "2026-12-03T14:20:39+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "JonasCon at Sea: os Jonas Brothers estarão na Disney Cruise Line em julho de 2027",
+          "original": "JonasCon at Sea: The Jonas Brothers Are Coming to Disney Cruise Line in July 2027",
+          "fonte": "The Main Street Mouse",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUHpjMWhZVXZYSkxXRFU1VjN1RUIwTEF1VmRBWU56cno4SGdfMzdPRmViTG9fMWNXSk5GMG5sb2xBYnZEYi0xVzJLMGVscGhHMktjM1lIbzBBUUxFeks3am9oUlVDVW5jWldhMENjamF1bFdoSEV5bnRnamxZXzRFTXllTHlyR2E0VUVUTTM1Y2lFWDR4OU9KOC0ydk5WQQ?oc=5",
+          "quando": "2026-12-03T14:03:39+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Se você não conseguir passar neste teste de cultura pop, seu cérebro está cheio de teias de aranha",
+          "original": "If You Can’t Pass This Pop Culture Exam, Your Brain Is Filled With Cobwebs",
+          "fonte": "BuzzFeed",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZU3Vrcm5oMElkdktKVTlOT0IxQjBlRmk1TkJDYlkwSWxvbElSVy1Qb1Q1YUtrb3B4TC1KMU1hRG5LWDFyMklPd0RTU3RfY0dpaVI3UHMtZVI1TWtsdHNTU1M5SFFZMjdYVEFsRy1ia1ctOEhE?oc=5",
+          "quando": "2026-12-03T14:01:02+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A Disney Cruise Line anuncia shows ao vivo dos Jonas Brothers durante os cruzeiros \"JonasCon at Sea\" em 2027",
+          "original": "Disney Cruise Line Announces Live Jonas Brothers Concerts During 'JonasCon at Sea' Sailings in 2027",
+          "fonte": "Disney Tourist Blog",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeE85OVFadVZoT0JJZ2NLOHNKblN2a3VYdl90SmNCUFdFZTdBV2FENHEydFRETnBMbVREenR5cW44MktzWnlfV3hTdU1kTUEyRk9mT2R0cXRNbzd2U29rS3JHTTVQbFpIZEpVTmd4NktfUFE2OUFuVWxyVmxSamstVTZYa2p5MndXWjd3Ujcxb2xuWkRGVGUtbUpUZUpzeG5VOTMtamd3UUM0aTZpcFEtYTZpUTVrUFZyXzlFbmNDZkt5QXJZWldjd000YWg?oc=5",
+          "quando": "2026-12-03T13:55:43+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A Disney Cruise Line vai levar os Jonas Brothers a bordo de 2 cruzeiros especiais para o primeiro JonasCon no mar",
+          "original": "Disney Cruise Line Is Bringing the Jonas Brothers Aboard 2 Special Sailings for the First-Ever JonasCon at Sea",
+          "fonte": "AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZWtCQkhBSnZ3eWdDaVVUZnU2RHcwUHRpQnhielpmdkliMjF1ZXVhTERYWUkxd0xhZHZuMHIzVXM5eU1lbHlUekxNb29xM21OckZlNXZPaEh4b1pGMnRjZnVZTkJVcGgyTzdlaENZREtySkpWSll2Y3JySUNQUUd0c1I5OA?oc=5",
+          "quando": "2026-12-03T13:35:04+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Joseph Quinn",
+      "itens": [
+        {
+          "titulo": "Vingadores: Doutor Destino: Pedro Pascal explica relação de Reed Richards e Doom no filme",
+          "original": null,
+          "fonte": "Omelete",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ITU9fT3RLQ0lEMjJYemdOYmZBMUZyV0pWT0g2R0J5QkgzOTVGVEZNM3h1VmMzVlNRMWhhVGViMjg5VW1Rckx6Y3lzcFdKVlc1WjVabjFQNENtSHVhd2FYZ3ZPdzZPdTBoR0lNdHkzSHA1eDd5bUNSYw?oc=5",
+          "quando": "2026-12-03T22:00:54+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Robert Downey Jr. traz Vingadores: Dia do Juízo Final para a CCXP",
+          "original": "Robert Downey Jr. Brings Avengers: Doomsday to CCXP",
+          "fonte": "Pakistan Connect",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JWXVNLWJGV1BBZ2FWVjR0ZUNHcFNWS3BpQ2YzWFpXdmVRd1NWR3ZlWjE1ZVp3Q3loSHlkaGFzc3QtU185bjhpVEtZU1YzNE5PS1Y3VmFHTm02RkNEaXg3ajhXY3dQbjRqZl82aDJOdlpmVDZvR1JIejd5MA?oc=5",
+          "quando": "2026-12-04T11:38:08+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Simu Liu diz que Shang-Chi estará mais confiante em Vingadores: Doutor Destino",
+          "original": null,
+          "fonte": "Critical Hits",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ0kwZWFEcnkxbjhvVHhpZ2M0RnlrMmVsYWVKSmRmOU13YTRXNTI1WDhvNG4xZXpON05zZU15Mm1fbUJDWW1sTWVMdHN4ekJJUDRvcDNWQ3hyb1BOYkFrSEtOZGdxZHNaem1kZDNpLXNTQWZ2dHhuSG1uM0lnbTJWQ2ZYbHBUYXliRWd6bnphUHN4dTRUb3Vhb3NXOU5Wb1IzQ1lJY3B5S2Vqdmlqc2o4ZWNrdkN2T2UxN3c?oc=5",
+          "quando": "2026-12-04T04:57:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Vingadores: Doutor Destino | Rebecca Romijn homenageia Patrick Stewart na CCXP26",
+          "original": null,
+          "fonte": "Omelete",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JMTl0VEhpR1lIX0VoaVpSOUFuNnpkOTR5MThHN2ZTUllwdWtwNnRTVHhvTlM2SmRXNUxKVmdWdTJVdFg0cGdLNXk3NUVxTGRnTWc1YncyRHdhRzV1WEkxREJpb1VkZFVzVTF1dWZOenVaQ0c3c1NYOVp6eF9nYlk?oc=5",
+          "quando": "2026-12-03T22:33:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Estrela de Vingadores: Doomsday revela o motivo inusitado pelo qual ele não poderia dar spoilers do filme, mesmo que quisesse",
+          "original": "Avengers: Doomsday star reveals the wild reason he couldn't spoil the movie even if he wanted",
+          "fonte": "Polygon.com",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mWXdWa3dXTnBGSU1DLW5VOWN0TWxqZXJ6LUNJSHc3UkhFX3pSLTY2RGVfSmgtMW1kN1dyWFVPbGhqeW4tczJBZzV1Ri0yVi1ZdGtnZGdJa1F3Q3llbm9kMi1ENWlRUjlyQ2pCSmhBUWw0d1FkQ3FwNGozQQ?oc=5",
+          "quando": "2026-12-03T15:31:38+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Quem é quem em Vingadores: Doutor Destino? Conheça os personagens e atores confirmados",
+          "original": null,
+          "fonte": "Rede Atlântida",
+          "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOUHExa3pUc25uWEJ2QVp3cTQtRFZBYlE0S3lFWm84LWpnTEhhYlhhWE1jWW40QV9TQ0RLbllFN21oMV9xTHFQN0wtanVzWWJGUVRFV29fOUJrcVdBYzZlUU9EZ0NLamZJOXdjZEtYa0VzLTk0eU5JbzJGSEprX1RvaWEwa0FHUEEzV1ZTUmwxYnNpenhxRWRiSzJ2RmpabVNvWXJjM3lyaFZ2TXotNUlQWnFhazREWnlBcXNPdUpaY09PTXUxVVlqRTBDSkNPLTMwcEdJY2RzN3VjTFhrOEpYM2ZWNmNaQ3FrV2o3LWdNalhBNmdKN25aSEQ4OGpzYnVEV2c?oc=5",
+          "quando": "2026-12-03T14:29:46+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Pedro Pascal confirma o retorno do Senhor Fantástico em Vingadores: Guerras Secretas",
+          "original": "Pedro Pascal Confirms Mister Fantastic Returns In Avengers: Secret Wars",
+          "fonte": "Cosmic Book News",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9mczVtYVpTX1NFWThweGVGX3hDV2hNNmJRanhlNURrd0dLWEJBS0ctdERqOXlYY3ZHMWNMNjNHOFF6QjFEYWhTbzFpMmJDaUgxY0xVXw?oc=5",
+          "quando": "2026-12-03T14:27:00+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Jamie Campbell Bower",
+      "itens": [
+        {
+          "titulo": "O Senhor dos Anéis: Os Anéis do Poder tem um grande orçamento e uma propriedade intelectual muito apreciada. Então, por que os críticos estão chamando a série de \"monótona\" e \"um desastre\"?",
+          "original": "The Rings of Power has a big budget and beloved IP. So why are critics calling it 'dull' and 'a disaster'?",
+          "fonte": "CBC",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rbGZlSlF4VXIyOEJIYkJDUjBkUHlWQklYYk1CQmNSUU0yS1ExLUYtTGRBaTlUYWZ0cHNoVjB1b1R2UXJQSUN0QU1ROWFaQUxL?oc=5",
+          "quando": "2026-12-04T09:17:08+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "O Mundo Invertido está tomando conta no mais novo trailer da 5ª temporada de \"Stranger Things\"",
+          "original": "The Upside Down is taking over in the newest 'Stranger Things' season 5 trailer",
+          "fonte": "KRCR",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNeE9JMU05NW5VRWNMQUhmUHJWWG91Tlp4TkRzQmdSc2haRzZ6em9NTWJUT0JiQ2p0MVMyUDJzaGRTNXRCVzZtM3hRNExQa21iMmU0al9tcWV0eTlIZzl5UlduZDlFWHlUalNwQnJCTjhyVEc2eFpGWlkwd1BncWdHdktkVFlDZXpsUmtueXJVX2IxdUl2WVlUOVFHYXFyY1A4OXJ5b1FVMmx2a1dIajd1VmRVMjdOSWtmZFNLVi1RSUtkeHk4Q2tHckpNQQ?oc=5",
+          "quando": "2026-12-03T22:13:15+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Ichi, o assassino, está ganhando uma nova adaptação animada… mas a IA será usada durante toda a produção",
+          "original": "Ichi the Killer Is Getting a New Animated Adaptation… but AI Will Be Used Throughout Production",
+          "fonte": "Creepy Catalog",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQUk5NmVtTFBrN3B1LWVqamdMd0szSWZoVnlsYXBRQjM5Y0dhTEt0ZF85cUstbk9JRXp4dGdkejR2M1UyeE14ZlZiNTZKMFBnSXFpS3NGYVdoZEl5WkM1QUppWlZWenBjNGhqS21HYjFzRFBXRjdrLVFEVFdOSnQzYWMzSE95OURDLURHSFVTZ2JGNlVNbThCVTd4ZzN6M0xiWHgyNjhfME9YcmNPQVAwOGk5dVZqYWxCb2tZdk5B?oc=5",
+          "quando": "2026-12-03T21:27:25+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Collider: Os Anéis do Poder fez centenas de testes para escolher o ator que interpretaria Celeborn",
+          "original": "Collider: Rings of Power went hundreds of auditions deep to cast Celeborn",
+          "fonte": "Digg",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1xckdVUjdWZEY0SFJJNU96MDd2TXVPMnZwb2NBbU9pNHJPRUVwa29naVROVWJlUUhTVFlhVlBlVExEQUxpekZITncxRHRUVXRr?oc=5",
+          "quando": "2026-12-03T17:35:34+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Jamie Campbell Bower responde ao casting dos fãs para o papel de Tamlin em ACOTAR",
+          "original": "Jamie Campbell Bower responds to fan casting as Tamlin in ACOTAR",
+          "fonte": "The Express Tribune",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVURVbFNVLXJ6MzhLUjJHc3VVVWduQ25IbDJjZHpkbVB4NV80c2JVRi05TzgwNWdwRFpfWGZVSkp3Q1BOR0JrU2doNVhQNjJvUkQxQ3J5T0Jxamk4SkVEcHdzUVhxUlNtTkNFc2pKdlJHU3RmbTNoNEFmd2FkWlB5MlZSMGNyR3YwR21ITUxxcEdESkk5Z0ZLamJYNVJ6eFoyVmtn0gGrAUFVX3lxTE96VDhjOFIzRHZxY20wMHNaWllfdDk1ZTZjVHRpV1FUTUlDMFZleVducXJFcWdpeHFNemtJRW10bGpzY2dFbURDRVR3anVQcVJpS3lVZkg0NDhIV2pxUHBEZE5OY0p2OWZkbE1rOG15WE9JWkRqT3l3cWtRR0tUWUpSaVNTazhRamxWemNLZ0lFd1RsN1BJMjJxQ0E4emw5Vk5adFB4bmFhaUZDVQ?oc=5",
+          "quando": "2026-12-03T16:50:50+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Jamie Campbell Bower revela por que desistiu de um papel em Game of Thrones",
+          "original": "Jamie Campbell Bower reveals why he gave up a role in Game of Thrones",
+          "fonte": "Winter is Coming",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbGdlVFhWWUJMelRSUlU0TDM3Z2ctdHU4UmZtTGJaalhDd0xzN0NGWk9zWTdhTkFfX1VxT3FMek1pVVJZS0FrUVpWaVNRNnZTd0FjcmJjNUluWHJPbnI3NU15ZDdaNWJDSWM5TjlMemhEYmNtYmd4aWZ0djJJajdRQUlVMm5EMHUwMHU1Qw?oc=5",
+          "quando": "2026-12-03T14:06:43+00:00",
+          "evento": false
+        }
+      ]
+    }
+  ]
+}
