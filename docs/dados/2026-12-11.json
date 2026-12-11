@@ -1,0 +1,416 @@
+{
+  "data": "2026-12-11",
+  "famosos": [
+    {
+      "nome": "Harry Styles",
+      "itens": [
+        {
+          "titulo": "Harry Styles sobe nas paradas australianas enquanto a Stadium Tour aumenta as vendas de álbuns e singles",
+          "original": "Harry Styles Climbs Australian Charts as Stadium Tour Boosts Album and Singles Sales",
+          "fonte": "103.9 Wayne FM",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPNjFkMVRyLVlkQU5xWVp2RHVCdEdaY0JKV0V6cnV2b1RVaUJuV0E0dThsR0p3dlY5UjVnQ3F0ck53elVzbUVVX2tNVGp3LWdCYnNPT3JOSm9NUFNGeUM1WDM2Q0xWd0lyVW5rOGJ6NVVVNlFjcGZHMDQ3NzZYeXBsekhzOF81ai1VbDZHRGx0ZFluYTNjbkZEWlBJTnFnSDBzTjdQUllVV2lHUFNPTElkSGVrckV6N1ptY3U1Z3JZZXIzdw?oc=5",
+          "quando": "2026-12-11T07:26:16+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Harry Styles continua rotina de corrida em Sydney antes dos shows",
+          "original": "Harry Styles Continues Sydney Running Routine Ahead of Shows",
+          "fonte": "www.suaralandak.co.id",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1SSS0yX3AwNjRZMXBSd3Naem1mS3YxTlpHc1VSWlpuZlh4RDZ3UDRkT1ZGaG9XNk4tSERFTzZQclhBdXVTcUEtX1hja2FodUkyRTEwcUV1Z29OaE1fN3NlTFU3S1E3R251cGJfX3BMeHBSYzhQc2ZJ?oc=5",
+          "quando": "2026-12-11T07:05:17+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Os hotéis são ‘de ouro’ com o aumento das viagens turísticas australianas de Harry Styles",
+          "original": "Hotels are ‘Golden’ as Harry Styles’ Australian tour drives surge",
+          "fonte": "www.hotelmanagement.com.au",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTFcwcHNtVmNteVFqSk9KRUxqWURzbzZjOWZkdlVYaVMzVm5henZFbkdhajk0b2U2Q2NJU2U3X2QzZm9EWnZtcnZCcGhVdUpKRnN4WE5qQ1o0TUI2ZWRKVTdnTkdMM2I1Yi1XNzRzeFI3OHNxYmRjYnJ0QkRYVWZDN1ktTmxLQ2VCdDkzVTh2WjNjLUU4RW1MbWxseUNkc1JmZWlEZUZVdm9idEctc0E?oc=5",
+          "quando": "2026-12-11T02:45:48+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Fãs de Harry Styles são incentivados a usar o transporte público antes dos shows em Sydney",
+          "original": "Harry Styles Fans Encouraged To Use Public Transport Ahead Of Sydney Shows",
+          "fonte": "theMusic",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMHVCS2tseDVkeFhkWERUQ29oc3hfUHh1WDdEYS1CMDBmajV2YzctQ3lvSDBzUWcxOHdaRnRRaXdSYy1HYU5EVDdiZGRkc0dBc1dmUVZXYjVIYkowTnpIQjY2SHc5UzRoS0VhZWZJS0NpU0VTV3VHZGszUDNqcEpFNk1hVXBtWWdqazNxQ0czM05HbHNsUTFsTEhNRG4yTjRkd1NZcG1TSFBfVnpVQXpXZWpB?oc=5",
+          "quando": "2026-12-11T00:10:46+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Os 10 setlists de turnê mais procurados do ano",
+          "original": null,
+          "fonte": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZkIwTk5NY0x1OFdmVUpRR20zdDFZbnZBbmJkbHZJUmlfeW9lNmZWUEtSZnFEUV80UFhXYVpvMG5hTlJtNmJDb0hhQVRQemFFbFVGNzFUVTZCeG9QNjBzTXBMTWt1UHhjWnRNVG5oWmpoTTdTVlN0LU1QWXlVUXd2aFh0TGZsRV9JODlXTlpuRUlJeDh6eUVFZU1WaDNyTWk1Yk5kQldacy1aTFREWGFfSTJzWGUtSmF6V29XZjllcVZDYjJwNU1sUFhSTzF2U1FkbEN0QzJkU2g2dWxQTVFJNWhtNjlPUGMyTjFDOHNIMFBpMlUt?oc=5",
+          "quando": "2026-12-10T21:08:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Os 10 shows que mais despertaram interesse dos brasileiros em 2026",
+          "original": null,
+          "fonte": "Tenho Mais Discos Que Amigos",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOckZFUGx5QXQ3RzRtN3o5U2w1bFlmcGxQVlVmdUpTZ24yUHFzYlZ6UHV1QjB5R2t0QWJnOEVzTlBKdkV5SFZQcjZqeWR2aHVfc29aSVA1bTFmZ3AxWXdqYjRzUWNxX2RKdUxoVjJqcFR6Wlo3R3ZYX3VyNUw5eEtKZm9oWEJKaE5OT3RIekdR?oc=5",
+          "quando": "2026-12-10T19:52:33+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "O prazo final dos ingressos para Harry Styles se aproxima no sorteio ‘Win a Home in Athlone’",
+          "original": "Harry Styles tickets deadline nears in ‘Win a Home in Athlone’ draw",
+          "fonte": "Westmeath Independent",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTTEzOG0wY3BGVmxTYk0tQXhQSTRmcTNlaVNTcUtMVkNNandLamNQRVNSc0hoeUZPaUYwRDBUWjNObGJCa1dKeFhXNHBqd25QclpJUVczZDhQMlZsbS0zb1VBd3RHcERwYU9FU1kzZ0pjYlctbW9BSVNWOVNXNU12OTh4c3JsVVktS3o3RjB6dlJqQm5qa1lWVEhCX3NUNFZzd2ZIOVJYVVE5VHE2YVpmSkcyWQ?oc=5",
+          "quando": "2026-12-10T14:40:21+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Passageiro da Jetstar recebeu uma nota de US $ 1.220 depois que um erro de reserva do parceiro ameaçou a fuga de Harry Styles",
+          "original": "Jetstar passenger hit with $1220 bill after partner’s booking blunder threatened Harry Styles getaway",
+          "fonte": "7NEWS",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS1ItS3R4VTlBWHUxZ3N6RmVTZV80WklaQ1MyTm5rMEsxQ3lNeEVIRHprbVE5TlBlQVkzZWZxX0l3ZGhEVXJtWW82VHl4TEtTWm9IaU5XNi1nekM2dV9RT3FIM1FQcUpJLXVfTnlyckNtVlBZSEJWU2F2MFM1UUw4VkdrZjk0OU9qQ1JRb2hFYmxQbnFtdWNRWHdMWUZvUk5hLUp5YXZxZldWUU51MXpuNFI0Y3M3UEFYaC1XdDBTNm1DYzVmUXR4dU93cFpNbHRxdW1faFg4X2QyR2VEZTk00gHkAUFVX3lxTE5RSU5fTThHd2VjOUQyMXFxQWEwS2ZIeGhuQkpOMnE5djdPU0w2MTF4TFZpUTZWOF9jd0E4OWdfYTJRVWx5MVpqQ2JfRG84eGFZTFd1U01Zc2xMSHF5NHRROUJ3b3JMVExpQm16NjAtSVF2blRpM2VmZ3I3ZDJFMzhzeUxMOG52aFpSLVo2S2FhQ2dPek81MWJNQjJ0d2NwaHJ0OFVnRGFROURnZkVUZ3NfS3VPSmpMdjQzUVRXcnpJQzExendsUmZfZUV6ZXhuZlRzRVZKMm9mWXJibFNJNmVTakttVg?oc=5",
+          "quando": "2026-12-11T11:44:00+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Jonas Brothers",
+      "itens": [
+        {
+          "titulo": "A ‘solteira’ Catherine Lowe quebra o silêncio sobre o diagnóstico médico ‘traumático’ do filho",
+          "original": "‘Bachelor’ Catherine Lowe Breaks Silence On Son’s ‘Traumatic’ Medical Diagnosis",
+          "fonte": "TV Shows Ace",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVlpVVUtqaVIyU1U5cTU0T1NURlRIWmYyZ1ZzZ2tTQkpuLUtfX1JRTjVick5kbDBuOEx3ZW5aM09wVE42aTlLVDd5Y1prME9tQzQ5bl95ZUoyMThFeC1BQS1zY1pXR3JaeEZRMGp1S01wQTFZM1FGQ0lkUjJTYXU1R2dpakRacW9wTHEyTGhQLTdvVTVEWTdvNEdESzFmQjZjaWtrYTZPTHdYNXNua3c?oc=5",
+          "quando": "2026-12-10T21:22:17+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Shows de férias, shows e muito mais para comemorar a temporada no DMV em 2026",
+          "original": "Holiday shows, concerts & more to celebrate the season in the DMV in 2026",
+          "fonte": "NBC4 Washington",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX1k0eE43d2tIQ0Z6RXQ1V2xRSFpUSjU5RnVDT3pfaUlOSVBHRGo0dXdMNzlFd1BXa3ZEaTJQNFpBTWhzbGd6RXNzUnhDNlRUWVhQVWF4WUlPeHlzYTJldU44RElMWlk2R0lCcWZyMEtJWWV4eHhFUWR3TW1TZjFPT0Y3VHhYa1d5Uy04c01jclYzdDg4VThGb3lReTU1VVVQS3Z0Rm9zMlVWdXBzbmkwZldoYnVoWXFzZGtEdllnQ0ZKSWlSd0p1d252dmVld9IB1gFBVV95cUxPbEhwYm1GVDlCWjI0Y2tRdXVDMktGdTVhOFZGMjZNLXd6X1dWcjQ3cy1sNG1KekpCWlhLYWhFcE1xN0pSMzlXeG9WNndFWDdKdkl1b2ZSaTNaYlQ1VUNuZTNPeVpPZ09GRGZLeDQ3bDRDa0hIQjY1T3J0SUluSmxSQXpNMUZuVGJFV3laSll4WnowYzB3ZlpVTWF2RU84T0ltNHM3aHZLWjNCdDltamgycTlIbDAwaWVUQmxmd0JLUEJnblZ0VUFyOVFqMTZWTHE5UWVxMDRn?oc=5",
+          "quando": "2026-12-10T19:06:09+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Luigi Mangione teria sido transferido para uma cela de isolamento após uma suposta tentativa de contrabando dentro da prisão onde está detido, em Nova York, nos Estados Unidos. Segundo informações divulgadas pela NBC News, nesta quinta-feira (10),",
+          "original": null,
+          "fonte": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUcnJiYmxDQ3VldXM2TDRodGdWSzFvY1pheDk0R3NHQ3VwWHl1ZVNoNF9NRXJYNThsSW5wLTN2RWQ2WTh3ekZBZFNYMUxyMGRjZFE?oc=5",
+          "quando": "2026-12-11T08:57:06+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A campanha do torneio da NCAA de vôlei de Nebraska ganha um momento no estilo de Hollywood, cortesia de Jonas Brothe",
+          "original": "Nebraska volleyball's NCAA Tournament campaign gets a Hollywood-style moment courtesy of the Jonas Brothe",
+          "fonte": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPNW9yakttQmRiUC14Z2hfOExsNy1VQjNCbmNId08zNnJLNm82c2Z4RC1aa1pNeUNNSjFOTmhZLUtueXJIWXc5MXN4TTJkNldMSk9aTTJROXIzOFdsRGxEV05xYXhCZG5oeG84b1BBT2pVT2wzUXozUXo2b0xjcWhxQUxHdnAxcXJlY0QzYkQtclQ3bVZpMG5UR1gzSFBHZjdFUVVmdVpjQVc5Z2V2YVJmbGozQ205dkxvU25nWDhWR1hXN0VKNGQ5V2F2UnFCYUxUeWpkOXBRUzN1M1g1LUs4bjBwS0E4bUp1NV8wVGNTdjVLWWZ1aWFxNTZhYlpLLUYwVEJNWC1CSEgzeWNQUkFFY0xTdUdPeVpZd2hVcHIxRkM3QdIBpwJBVV95cUxPbk00UVo1LVpFZzd5cUtPM2k1aFNHaTEzWWwtRXN1TVczekwwRUs5QkFrYXhoRUF5cTJTVElSci1VS2lzVnpURmJPclFxejJHMGxpQzNhLVZqb3J1QUk5QnZpZ1BURjJRMEV5R291cUllZVVmbHgtMkhUT0FxenRTVXpHSDFsM1pXRkFBcUcydjhndmhTM05JRHA4UFh0c2x0dFBCUUdnZkZyTlJpbGJ3cE5OTHVmY0hzWHRrZmJBTWpiTUlrT3dQZ0tVNmp4Rm95aENKOWtsV2VQUHBEcnNvOGE0eURKNzBEVVRZRzRKcHR1LWE5cHdkTHdmUDg3THFfRHRack85R3VRY2h0Qk5ZWmQ4MWVlRTY2U0dKQnlNU3hobGZlTzVv?oc=5",
+          "quando": "2026-12-11T04:11:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Jonas Brothers enviam mensagem incrível para o voleibol de Nebraska",
+          "original": "Jonas Brothers Send Awesome Message to Nebraska Volleyball",
+          "fonte": "Heavy.com",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdmJWZW52YWotV281SWxLM0RzdHR4WGdZcm9UYTk1cjlwam9Ncy1Ea29kT21qaGVGZEZxeEtPVDVrNzBteTF0WlhpVmg2dnVGODdzekk0bmVKR3VRYVJ4UTh6T3VWT2I2UDFSNU5oY3g1VlVndUhiOTNjY0RjSktvbThVZERqVkhE?oc=5",
+          "quando": "2026-12-11T03:30:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Tom Brady, os Jonas Brothers e um lembrete para não considerar o Husker Volleyball garantido",
+          "original": "Tom Brady, the Jonas Brothers and a reminder not to take Husker Volleyball for granted",
+          "fonte": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQlltQ185U1Fwanhtc0s3MlVrdnJhVzVqUk03eUlVZUtxQUFRTlVpQlBmMWFaVVNsS3MxcU1IVlhiQTB3ZWg5NVYzbzlfLTJnRzEwWHNqWWZuZENsSHhpQnY4dVVVM2RLLURGOHZVVkRmWkxFTS0tS3hfSFNMaTdXYWVoMDZqNVlrSHlfdTlhZnBSS0l2SE84NTdzYUlDbVZFVXZpelpWMXR5SjQ4amZvVHNlc1c2Sy1uR3FNRHNmbi1vczZUejg2V0tqUDZQSEFndGVKSlYwRWlZUQ?oc=5",
+          "quando": "2026-12-10T23:44:51+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Joe Jonas tem uma ideia selvagem de Wedding Crashers 2 para Vince Vaughn",
+          "original": "Joe Jonas Has a Wild Wedding Crashers 2 Idea for Vince Vaughn",
+          "fonte": "ComingSoon.net",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQmtMMVBMallYY2pOWEpJQm9WRUw1ZHVFTkhkbE1peFBjUzlubUd3VUJDOF9UZlJpOWNBd3hhR1VvRXpuQjQ1VVMxbHhOb2QzVDIzTUx3ZDk1aENfRWtOZ0JKVnozbWJsUThTYk5XVTlkS2pCS0hzYWRpeEJaaTNjRXRQNERfTlhlTFpYc0RZNHF6dk4tTUJhTERB0gGfAUFVX3lxTFA2cXJRTlBfSFp0UUdYellDSk53MnNUblNYTy1odDR1dzhmOVZicWtIOTZ3TXhnanpaX1pBbHVlaWYwZkppWm83WTVON0lZcXlGWmhGTC15NTFfd1E5aDZoS08wY3dOWUptbmhxUTNIbEViczlFZ2JUcmYwSGJVZmdfMkFjYjFnRXVQODFfYTdjY2t1M3hqZkhkRC0yM1JGdw?oc=5",
+          "quando": "2026-12-10T22:24:52+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "O regente aposentado de Nebraska, Tim Clare, reflete sobre sua gestão",
+          "original": "Retiring Nebraska regent Tim Clare reflects on his tenure",
+          "fonte": "KOLN | Nebraska Local News, Weather, Sports | Lincoln, NE",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNzhQd3A3UWdGb3BQYnY5UnpuVlN2SHBQV2hDYl91bnE3bUdNQnhlaGpxSWM0dG12M0FJOGRrb3ZfaXZfbGZ1RzhkcGdNZHQ1RHg4Sklldk9RWHJUYklFeHl6ZDc4VjQtZ3l1ZHBCc3BzUXlfWXpLYW5BNGFHTHNqQ2ZlRFZDTjdIWVFDYUZjR1R5d25EdWg5WTRFeEdtZ3ZudDZGX1RhU1FYaFpYQVZLRA?oc=5",
+          "quando": "2026-12-10T22:10:09+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Kevin Jonas",
+      "itens": [
+        {
+          "titulo": "Jonas Brothers enviam mensagem incrível para o voleibol de Nebraska",
+          "original": "Jonas Brothers Send Awesome Message to Nebraska Volleyball",
+          "fonte": "Heavy.com",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdmJWZW52YWotV281SWxLM0RzdHR4WGdZcm9UYTk1cjlwam9Ncy1Ea29kT21qaGVGZEZxeEtPVDVrNzBteTF0WlhpVmg2dnVGODdzekk0bmVKR3VRYVJ4UTh6T3VWT2I2UDFSNU5oY3g1VlVndUhiOTNjY0RjSktvbThVZERqVkhE?oc=5",
+          "quando": "2026-12-11T03:30:00+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Joe Jonas",
+      "itens": [
+        {
+          "titulo": "A campanha do torneio da NCAA de vôlei de Nebraska ganha um momento no estilo de Hollywood, cortesia de Jonas Brothe",
+          "original": "Nebraska volleyball's NCAA Tournament campaign gets a Hollywood-style moment courtesy of the Jonas Brothe",
+          "fonte": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPNW9yakttQmRiUC14Z2hfOExsNy1VQjNCbmNId08zNnJLNm82c2Z4RC1aa1pNeUNNSjFOTmhZLUtueXJIWXc5MXN4TTJkNldMSk9aTTJROXIzOFdsRGxEV05xYXhCZG5oeG84b1BBT2pVT2wzUXozUXo2b0xjcWhxQUxHdnAxcXJlY0QzYkQtclQ3bVZpMG5UR1gzSFBHZjdFUVVmdVpjQVc5Z2V2YVJmbGozQ205dkxvU25nWDhWR1hXN0VKNGQ5V2F2UnFCYUxUeWpkOXBRUzN1M1g1LUs4bjBwS0E4bUp1NV8wVGNTdjVLWWZ1aWFxNTZhYlpLLUYwVEJNWC1CSEgzeWNQUkFFY0xTdUdPeVpZd2hVcHIxRkM3QdIBpwJBVV95cUxPbk00UVo1LVpFZzd5cUtPM2k1aFNHaTEzWWwtRXN1TVczekwwRUs5QkFrYXhoRUF5cTJTVElSci1VS2lzVnpURmJPclFxejJHMGxpQzNhLVZqb3J1QUk5QnZpZ1BURjJRMEV5R291cUllZVVmbHgtMkhUT0FxenRTVXpHSDFsM1pXRkFBcUcydjhndmhTM05JRHA4UFh0c2x0dFBCUUdnZkZyTlJpbGJ3cE5OTHVmY0hzWHRrZmJBTWpiTUlrT3dQZ0tVNmp4Rm95aENKOWtsV2VQUHBEcnNvOGE0eURKNzBEVVRZRzRKcHR1LWE5cHdkTHdmUDg3THFfRHRack85R3VRY2h0Qk5ZWmQ4MWVlRTY2U0dKQnlNU3hobGZlTzVv?oc=5",
+          "quando": "2026-12-11T04:11:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Joe Jonas tem uma ideia selvagem de Wedding Crashers 2 para Vince Vaughn",
+          "original": "Joe Jonas Has a Wild Wedding Crashers 2 Idea for Vince Vaughn",
+          "fonte": "ComingSoon.net",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQmtMMVBMallYY2pOWEpJQm9WRUw1ZHVFTkhkbE1peFBjUzlubUd3VUJDOF9UZlJpOWNBd3hhR1VvRXpuQjQ1VVMxbHhOb2QzVDIzTUx3ZDk1aENfRWtOZ0JKVnozbWJsUThTYk5XVTlkS2pCS0hzYWRpeEJaaTNjRXRQNERfTlhlTFpYc0RZNHF6dk4tTUJhTERB0gGfAUFVX3lxTFA2cXJRTlBfSFp0UUdYellDSk53MnNUblNYTy1odDR1dzhmOVZicWtIOTZ3TXhnanpaX1pBbHVlaWYwZkppWm83WTVON0lZcXlGWmhGTC15NTFfd1E5aDZoS08wY3dOWUptbmhxUTNIbEViczlFZ2JUcmYwSGJVZmdfMkFjYjFnRXVQODFfYTdjY2t1M3hqZkhkRC0yM1JGdw?oc=5",
+          "quando": "2026-12-10T22:24:52+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Fortuna de R$ 280 milhões e venda de apartamento em Nova York: como Joe Jonas diversifica patrimônio aos 37 anos",
+          "original": null,
+          "fonte": "Cliquef5",
+          "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdHFLUTdhUG9Ma3pNbXVYZFFvY29GcS1WckxCUTd1RHN4NTFSa3pHaU1rSWt4c25QbGlwTEtwX2tObmx6azh1RmhqcVQ2OGFJcU9HRmZvZFZyOTZlNFdCUHRjaXVkdlVhbVRsTUVSX196cWdPV0RVOFczVU1sbU5sWUx0aVRYYWo0NDExNExTOFlRRmZReVluV2wyNnRVOE16U1kybmJRUGt4Y3dRcU5ZdnVIOEV1VFlTdjYxNFhFNzJINkpQNWI2YzBFcjRpbFBXVlhvbm10LWxpNmhXcjZvVUZUaTBwYWVtREpR?oc=5",
+          "quando": "2026-12-10T19:34:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Joe Jonas lança sequência de Wedding Crashers para Vince Vaughn no Hey Jonas Podcast",
+          "original": "Joe Jonas Pitches Wedding Crashers Sequel to Vince Vaughn on Hey Jonas Podcast",
+          "fonte": "Wisevoter",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNLVcwS0Z0RmYtMVZ5Z3N3clBNdzhENkg2eU9VV0tzV2dLMldfT2VMTUxRZWsteW1WQV9pQkc4ZHF2T0otMElPQVhyVkpveS1ZM3F3R0o0TEp5QmNuLWRtVWtlS2h6c3hTOTlEWFgtSWJoMEx4c19wOGlCVE1sQ0hZUmMwTTk5NFhL?oc=5",
+          "quando": "2026-12-10T19:07:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "“Cabe a nós retribuir!”: diretor da Juventus, Ricky Massara cobra resultados após investimento no elenco e mira oportunidades no mercado de janeiro",
+          "original": null,
+          "fonte": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE43NEt1b1M5cmdUV0hwT3VlYlhkYUhNdlZnSkNUVVR2c1ExMl9NSlhaQzFMUHBJaG9RaVI4Y1dqbVRHQTRvYTJkS0duRzhnZEFzaVJz?oc=5",
+          "quando": "2026-12-10T18:49:56+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Joe Jonas apresenta a Vince Vaughn uma sequência de Wedding Crashers com os Jonas Brothers: ‘Não é um mau ponto de partida’",
+          "original": "Joe Jonas pitches Vince Vaughn a Wedding Crashers sequel featuring the Jonas Brothers: ‘Not a bad starting point’",
+          "fonte": "Entertainment Weekly",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQjhjVzVIa21FNUdpRHE1R0o4enhuZmtUYk8yeEFjWHNROUhuV1RXQUVLaEVyaG1LOElEZHVwNXk0YVRmNU9xM0w2OW9wOHBEaGZOMjRWcVFGZDVvVFJIWGFXemFuNHhxaWh4ZnVLQWVxa2d6alNRalZ1c2tySjh2U0J2U2c?oc=5",
+          "quando": "2026-12-10T18:42:52+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "De Anitta a Selena Gomez: relembre unfollows que movimentaram a internet",
+          "original": null,
+          "fonte": "Surgiu",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN1hMRk1GeUpnZEpqVHZXUmFKV0lTazM4ZHVPNk1iV3owdHpxSjlYVi1JdWtQVHBmV19BeWs3S0dxMU9KSG01aWVsRlcydXNfT3pOSlNneHRaOVRaZXR0Z1U1aDBGTmQ4Z3h5U2c2SVRFSTdtWDdIUkJWMnNmYWt2VWo4dmhrQ3dxQXB6T1RIeGZjeF9udXpnOElmN3BERk1uajBCa2dwd2o?oc=5",
+          "quando": "2026-12-10T18:11:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Chevy balança o futuro - tapete verde",
+          "original": "Chevy Rocks the Future - Green Carpet",
+          "fonte": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSGVnT1kzb2hEM0xYbG1CNm1iV2g3THpDMHZ5QnZCUEZCT0VySEZIZFBJOXNDeDVvLTd5eTRBT29hMFJkNzlWa0pkUUUzTnJNa0J2WkRCdWNFYWRCV0lBcGlBVUlldFNHR3FRRkxwNFZoakR2TjBFU2cteEpTNUkwazVaakFUTktXTnhFNQ?oc=5",
+          "quando": "2026-12-10T15:34:03+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Nick Jonas",
+      "itens": [
+        {
+          "titulo": "Entrevistas de estreia de Jumanji: Open World UK: Jack Black, Karen Gillan, Kevin Hart e mais",
+          "original": "Jumanji: Open World UK Premiere Interviews: Jack Black, Karen Gillan, Kevin Hart & more",
+          "fonte": "HeyUGuys",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNEp2ODRPUzlNd1ptQmJHZlBzcHEycm4yb0RISGlXa29DbmI0RFUyNmdDVDdOSHhXblBVdmJnTGJISGJaXzhXWHIwNnBaR0lGam96YVNueWUyeXBXOWMzV0M2OHBPNTBGN3ROdi1IZXlNSWEtV0REVlk1UHZzUkpVWGIyYWxncTIxeS1yN3pmRzNacGV6aGJ5U3otUFBmVFFQOUdWU0dfb2tCaHfSAbABQVVfeXFMT1lWRjNUYjRRNUN6QXN4TkhicXA4ZERtTUltVnlaSVB3RkNtUW55WlB5czBtLUF4LWo5NUNCd3hCZzVuS1RhVEJ5OXpBWGlTYTFSbUh6YUtKSC1taXB0bk1Va2Fzb18zZ05iV3hQNzNkc2FlLWRmd2J1M0dfVHpsSF9RWGpqZDFXaUY0anZsMVRiSUdIMXotWWFyVG1GN1FITE5NTkViNS1US2RlbXY2cEE?oc=5",
+          "quando": "2026-12-10T22:21:24+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "A ‘solteira’ Catherine Lowe quebra o silêncio sobre o diagnóstico médico ‘traumático’ do filho",
+          "original": "‘Bachelor’ Catherine Lowe Breaks Silence On Son’s ‘Traumatic’ Medical Diagnosis",
+          "fonte": "TV Shows Ace",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVlpVVUtqaVIyU1U5cTU0T1NURlRIWmYyZ1ZzZ2tTQkpuLUtfX1JRTjVick5kbDBuOEx3ZW5aM09wVE42aTlLVDd5Y1prME9tQzQ5bl95ZUoyMThFeC1BQS1zY1pXR3JaeEZRMGp1S01wQTFZM1FGQ0lkUjJTYXU1R2dpakRacW9wTHEyTGhQLTdvVTVEWTdvNEdESzFmQjZjaWtrYTZPTHdYNXNua3c?oc=5",
+          "quando": "2026-12-10T21:22:17+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "A campanha do torneio da NCAA de vôlei de Nebraska ganha um momento no estilo de Hollywood, cortesia de Jonas Brothe",
+          "original": "Nebraska volleyball's NCAA Tournament campaign gets a Hollywood-style moment courtesy of the Jonas Brothe",
+          "fonte": "The Times of India",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPNW9yakttQmRiUC14Z2hfOExsNy1VQjNCbmNId08zNnJLNm82c2Z4RC1aa1pNeUNNSjFOTmhZLUtueXJIWXc5MXN4TTJkNldMSk9aTTJROXIzOFdsRGxEV05xYXhCZG5oeG84b1BBT2pVT2wzUXozUXo2b0xjcWhxQUxHdnAxcXJlY0QzYkQtclQ3bVZpMG5UR1gzSFBHZjdFUVVmdVpjQVc5Z2V2YVJmbGozQ205dkxvU25nWDhWR1hXN0VKNGQ5V2F2UnFCYUxUeWpkOXBRUzN1M1g1LUs4bjBwS0E4bUp1NV8wVGNTdjVLWWZ1aWFxNTZhYlpLLUYwVEJNWC1CSEgzeWNQUkFFY0xTdUdPeVpZd2hVcHIxRkM3QdIBpwJBVV95cUxPbk00UVo1LVpFZzd5cUtPM2k1aFNHaTEzWWwtRXN1TVczekwwRUs5QkFrYXhoRUF5cTJTVElSci1VS2lzVnpURmJPclFxejJHMGxpQzNhLVZqb3J1QUk5QnZpZ1BURjJRMEV5R291cUllZVVmbHgtMkhUT0FxenRTVXpHSDFsM1pXRkFBcUcydjhndmhTM05JRHA4UFh0c2x0dFBCUUdnZkZyTlJpbGJ3cE5OTHVmY0hzWHRrZmJBTWpiTUlrT3dQZ0tVNmp4Rm95aENKOWtsV2VQUHBEcnNvOGE0eURKNzBEVVRZRzRKcHR1LWE5cHdkTHdmUDg3THFfRHRack85R3VRY2h0Qk5ZWmQ4MWVlRTY2U0dKQnlNU3hobGZlTzVv?oc=5",
+          "quando": "2026-12-11T04:11:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Jonas Brothers enviam mensagem incrível para o voleibol de Nebraska",
+          "original": "Jonas Brothers Send Awesome Message to Nebraska Volleyball",
+          "fonte": "Heavy.com",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdmJWZW52YWotV281SWxLM0RzdHR4WGdZcm9UYTk1cjlwam9Ncy1Ea29kT21qaGVGZEZxeEtPVDVrNzBteTF0WlhpVmg2dnVGODdzekk0bmVKR3VRYVJ4UTh6T3VWT2I2UDFSNU5oY3g1VlVndUhiOTNjY0RjSktvbThVZERqVkhE?oc=5",
+          "quando": "2026-12-11T03:30:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "“Jumanji: Mundo Real” chega à Moviecom em janeiro com uma aventura que promete virar o jogo",
+          "original": null,
+          "fonte": "Moviecom",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcWZtd1VMLTBjVW1zMmlfa05fODJ5RWpnZzFJbUh0NGx2MmpaOExPRFV5VjVrQzhJVlkwZHROYXAwdTc5UTZmbnI5UmZVRGhsemdXZDFYTlZHRXdsdGp0dmwydmtKQnVUaEo0aHVweUdXTndXa0ltZnZuS3g2ZUExNDZjNHB4Yk8xTXR2MkI1NVVmeWZzWGNCT2c5VGx0REJLWjZFZTFxdlBpZEZkejdORnhoNjhoYkU5eWpsTmNkOWZQdw?oc=5",
+          "quando": "2026-12-11T01:48:50+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Por dentro da família repleta de estrelas de Mel Brooks – conheça os quatro filhos que o seguiram no showbiz",
+          "original": "Inside Mel Brooks' star-studded family – meet the four children who followed him into showbiz",
+          "fonte": "HELLO!",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPODJ0MjcxbHM0VHZBOVRmYlotYUhOLXZoZGs4NWZ1akt0NXIxNDhxUFJ2d0UzVmxwS2U4dW9wcTg5WGlLUHJ2dWxpOHRXRzN5WmlLQVJEWlNDX2pOU3NuUEx3VmJQYU1OU0R5SkswS2RmX3N3NmVMVHlSYkxFbDYxV3kxbWIxaTIwTE5mcXNudDY5cFN4bFdsVmZaenNQc2xHelZoYTNNRmRUM0EtUjcycG1xeldXaDlyNHlVd3pvdWd1NDFfT3VudEF3Zw?oc=5",
+          "quando": "2026-12-10T21:52:34+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "5 filmes de Natal para assistir no Disney+",
+          "original": null,
+          "fonte": "Oficina da Net",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX3NWdkRORFRJRG1jYUN0a1pqZ1dtcEJDYUlkNEw1VV9MejItcXY0alRIWjlVR1Z5dXRpYlh6cmlTSTE1Q2pIY2hWdHpWRV8waGhITERBc2hwYXlZSnctZUZqV0ZRTTR1b3BITDMxMGJ3aEpkYmM3RnUtOGJFc2UtNF9ENXRnMzd6d0xzVmg4dlppZw?oc=5",
+          "quando": "2026-12-10T20:59:07+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Adoráveis ​​momentos familiares de Priyanka Chopra e Nick Jonas com Malti Marie ganham corações; Veja suas fotos mais fofas",
+          "original": "Priyanka Chopra and Nick Jonas' Adorable Family Moments With Malti Marie Win Hearts; See Their Sweetest Pictures",
+          "fonte": "IIFA",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOT3cwUVRiYnh1WU1BNEYxei1aMUNuSEJZN0tXdlkyT25wX3JaVURoTjdxVWFMbXh2QlN5bVVSb00wLUExNmxEMDRISmRCX1lVVnFVcXpmdzZKNmJhdjRPM3BnV0tkaS1sOGNTMVplTTFlMkxjVVE0aU9wZ2NuOWxpUzV4eUJCQy1DQVZXTlp0bXhCZWdwX1ZtTmlhM2pmSjlGUmROdXpaQ19VaGFzVVNjYkRncW8zRUppbnNySXYxS1VjZ3JHSXdRZXl6elJCaGNlVjZ4MzNaNEVBX2swZDJDRw?oc=5",
+          "quando": "2026-12-10T19:34:12+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Joseph Quinn",
+      "itens": [
+        {
+          "titulo": "Avengers: Doomsday estreia na próxima semana: datas, tempo de execução, estreia ao vivo",
+          "original": "Avengers: Doomsday opens next week: dates, runtime, premiere livestream",
+          "fonte": "streamlinefeed.co.ke",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbnIxNVV5TTZOMHJNNmhHNUctbFhjSWNuTjdIRTNGWjJ5WTNZTHJwOFVxYkZJN3JBbVU3ZEdPeDBVUE8tZjJBR3l6MkJNVzlMaHRWUzZ5eHBKNElCNEwweHZoalZzUDJydmJkVzdOM0ZEM0kyWmNpVUUyNHdkRzRKa294RGkzTFRvRDBlUXAyaTFlRDhSUUNMWVhPalJBVF92bElj?oc=5",
+          "quando": "2026-12-11T10:31:04+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "\"Vingadores: Doutor Destino\" chega aos cinemas em 15 de dezembro; veja 6 detalhes antes da estreia",
+          "original": null,
+          "fonte": "BNews SP",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOcnl5X0UxTFJ4REZwQ1c0RXIxYkt3UHUyWHAtM3p3NUlxWGpjazhCOUZmOEdqX0ptUDk3cmthaUE5cHNLREtiRDROYW9HcE5iRzNBQzRSM1BGUU9DNm5mRWtJYUR6N3R2eGo5a3ZZRzVPdEZLODlvY2JraGdQZGtTajM2UFV1Z0VlTFliTld3QVllMGNULXNBc08xdFFEczhPRlpwWlJhVThEay1CWkt4ZUw2UFdOZ1FqT3NMTEpoZE1XdjZJU244RHJmN3ZnbjhhNEpfR2FJMFN0b2tMeVZ3MkMwTHFDMHd0R1V5ZVZzU3Q2Z9IB8gFBVV95cUxOcnl5X0UxTFJ4REZwQ1c0RXIxYkt3UHUyWHAtM3p3NUlxWGpjazhCOUZmOEdqX0ptUDk3cmthaUE5cHNLREtiRDROYW9HcE5iRzNBQzRSM1BGUU9DNm5mRWtJYUR6N3R2eGo5a3ZZRzVPdEZLODlvY2JraGdQZGtTajM2UFV1Z0VlTFliTld3QVllMGNULXNBc08xdFFEczhPRlpwWlJhVThEay1CWkt4ZUw2UFdOZ1FqT3NMTEpoZE1XdjZJU244RHJmN3ZnbjhhNEpfR2FJMFN0b2tMeVZ3MkMwTHFDMHd0R1V5ZVZzU3Q2Zw?oc=5",
+          "quando": "2026-12-11T01:50:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Contagem regressiva do Juízo Final dos Vingadores: 7 coisas para saber antes que chegue o maior crossover de super-heróis da Marvel",
+          "original": "Avengers Doomsday countdown: 7 things to know before Marvel’s biggest superhero crossover arrives",
+          "fonte": "K24 Digital",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUHdNeERTUnRETVJ4cGFmZTZ3dGJWTGNuWHpFdlduODh5UFBEc0YtRVQ3d0ZnaDlDdFg0OFBJdWhMMU91SWp6Y2hldVhJTWZJdEQyNEFYQ005LTRuRFg5LUM5bnI1OTRRNUNoZnh3VWlWWjc3NlNOS0VtdFpwcmxHWGNaaldBaTFVODh0MU9ISUVZUzVEN1JvRHl5Wk5JaWtLLXBmcEFEVVI2TDg1aHRmMjJPMU5hOE5ZVnl6VVhMWldBSHo1ZlV3TlBvTGJoOFhUVWc?oc=5",
+          "quando": "2026-12-11T07:50:05+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Anthony Mackie brinca que ele e Simu Liu se uniram sobre ‘Quanto odiamos um certo ator’ no set de ‘Vingadores: Dia do Juízo Final’",
+          "original": "Anthony Mackie Jokes He and Simu Liu Bonded Over ‘How Much We Hated a Certain Actor’ on ‘Avengers: Doomsday’ Set",
+          "fonte": "شبكة تواصل الإخبارية",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1FeFNpMGhIZS1SRFNOUlFnTkVsTmxnQjNjY2xhUkdENFFnbUNuRXlta2QzckJXZDZ1YVMxc1VvZTFoUUJXLVZqdV9vLVd3ek4zRTFJ?oc=5",
+          "quando": "2026-12-10T19:56:05+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Anthony Mackie e Simu Liu de Vingadores: Doomsday se uniram pela primeira vez por odiar um ‘certo ator’",
+          "original": "Avengers: Doomsday’s Anthony Mackie & Simu Liu First Bonded Over Hating a ‘Certain Actor’",
+          "fonte": "SuperHeroHype",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUFFfUUhNS2tlZnZWWHd4eUsyZ2tCdVBwYjkyaGZFRmJPVERRbEpiSlg0TEp4aUFLQ0ZoOWNLaG1PUlAwS2VxYVYyWExia1FLM0NvbmowUV9hdVZwajdPQUZzTy1qYnUya1V0dTg4eU9qd0doQ1pCSW9MdWwwQko0TmM4UlljcFhJVm10QzJKdzI5U05wRWdBc21NaEhoN0JrWkVWeU5Ha1VsMmVQR2VLazJ0TdIBuAFBVV95cUxQdzJPblhyUzJYUVpLY0dkSUw1eHpGNGFINmdrQ0ZmUWV2cFBMQ1VjS045ZjlOOF9seGhVZGpibXhuNl9ick85TTlabkNLNnhFV05Qd3VrVTVoTk9CVmV6X0lOUmNfNWw3Y1N3ZTlVQlJDOUZMemNNRTd3OWJINVJlaGRLOGl3aWdwTkNudDVXcHVVRWxxQ3U3SFdFNUFELXdJbnphY28tNzFwVXF2RWdld2lQRmJlNExt?oc=5",
+          "quando": "2026-12-10T18:13:06+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Atores de ‘Vingadores: Dia do Juízo Final’ geram especulações furiosas sobre co-estrela misteriosa que todos ‘odiam’ depois de entrevistas muito reveladoras",
+          "original": "‘Avengers: Doomsday’ actors spark furious speculation about mystery co-star they all 'hate’ after very telling interviews",
+          "fonte": "Page Six",
+          "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNZGcwVjg0TjV5U1g3ejlZOTZpdVItMTdmeUwtLU9YRk5mekNtRXl1Vl9uTGNIOXpwN09RNUR5OERkNkZJQlFXWnhacjVXVEtaLWpqQS1hN1F1b1lINi1rODBnRS1hNjJMUDZqeFJkS1d6bjByWlNSdW9yM05CNDZnR3F3Z29mVm9ob1ZaNHpSOE9zSzdqVGNjbUVkdmRpdzI5eDNzZnFmaWNpTEt2emRaaVF4MTk5TTBNVkpreEo2NjNqTGJnWVV5bXI4cGNyd3pXREJROGZlN2t5d2pDbnlMZ1g3elBNQWFmWnU3NHhFdHRVblVZMDJtVF9RZXZxVEItT0ZUM0RrSWdkSElKNm9uM2pHWjhaemppQV9QT3F4ZmN3UXJPZklNVkU4TQ?oc=5",
+          "quando": "2026-12-10T16:50:00+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Jamie Campbell Bower",
+      "itens": [
+        {
+          "titulo": "Crítica | 2º episódio da 3ª temporada de 'O Senhor dos Anéis: Os Anéis de Poder' repara um dos núcleos mais problemáticos da série",
+          "original": null,
+          "fonte": "CinePOP Cinema",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWGRjMEZ2VGRmOU9GdVhrT29pUXowZ1lMZ1VaOGNibW9rSWd2WkhRUjd5VmRSRkFDdGtFOFdYNVFVMGRwWVNmYUJKd044emF3ZlhpaWk0R1lXRnRYUjFuVFBvaFBnWUlnWXg2Sm5jMDhDanlaN3F1UVlMSGRDZ2dtRHBPMVFvNHUwWHlkaFBrQkg1MXVYNmUyZ3hLN2NvOEJyS2ZQLWtMd1ZkRDB5X1Q3MnVaQUtlanc2RU00ajFGTjZjMUNnZG1YcmM5YlVOV1ZJQmd1bkkxdlV1TEVhZktpY1h0RG84Vm85OTViaw?oc=5",
+          "quando": "2026-12-11T06:38:15+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Melhores programas de TV para assistir no Prime Video UK (dezembro de 2026)",
+          "original": "Best TV shows to watch on Prime Video UK (December 2026)",
+          "fonte": "Radio Times",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRmNhak5JMUtPbWdVV3VqWHVHQUQyUGpXWlpqby01ZFIxZHlTUC12LUlkdHY3YVFoeThEcUh4d0cxMmE3TjJCdGxVWmxWcGJSd1puUFBabE5acFBkSDFYekdFdkV1TXM4ZHNsWFBGb0hUZE1VQVRxbHI1VktQOVJxQXdtNnU?oc=5",
+          "quando": "2026-12-10T23:31:27+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Crítica | 'O Senhor dos Anéis: Os Anéis de Poder' aprende com erros passados e retorna com uma 3ª temporada ainda mais ÉPICA",
+          "original": null,
+          "fonte": "CinePOP Cinema",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPX2NPTHBhLThMcks5Z0llYkFoU2t5bmI1TDl4UVRocEtnUXJjdi1CNGlQVUNraFNyTFlaUUZPNTJ5cmExb1RZTDFUdEwxdjJLQ2VvdVpDSVVsSExQMmpCQnlqWjBJak03UjVwTV9pMnk5aFVOZFY2azdGWTBORHZKbnljWmM1ZDByaGxpMkpKVlVXZkdhdXRPTVRJS0tybWtDRjZjUzExOHAydW04N2g4NTdkUjQ4MkNvU05PbnduX09sT0s4MGhxQUQ0V0xzX0lZUlRocllzaVBCMFdHWG5tdG04V2E?oc=5",
+          "quando": "2026-12-11T10:44:04+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Teaser da 3ª temporada de The Rings of Power: guerra e Um Anel",
+          "original": "The Rings of Power Season 3 teaser: war and One Ring",
+          "fonte": "Tbreak UAE",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9odV9rUklKOXYyLWxGU2tJX1JaZG5sMVRBRktSaTFkczlhT2FfWXR0VWFVTU9lMC1jV0pHREpXcHhNWTRKbGd0bk1RQ25vUzN6elpvbENUVWstcFRNdGRGNzJIUQ?oc=5",
+          "quando": "2026-12-11T00:37:25+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A cena da forja dos anéis foi filmada ao longo de duas semanas: Charlie Vickers e os criadores de The Power Rings explicam o grande momento de Sauron na 3ª temporada",
+          "original": "A cena da forja dos anéis foi filmada ao longo de duas semanas: Charlie Vickers e os criadores de Os Anéis de Poder explicam o grande momento de Sauron na 3ª temporada",
+          "fonte": "AdoroCinema",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04ZWZoN3haNGptbWVQN1JYVnRzelFvYmhacGZFaXNoYV9HdXhCaWFDdmItRmVVNVE0NFpJYW9FYUEtbk9iRk42dXUzQ3NhcG1peldxTG1zNnNRdVNtYXVBTFR3aWx2ekpZQ3lwM3dBTHLSAXZBVV95cUxNa2hJeVNmSDVfTkNrX0Q2RnVVRnEzU1h1WndKOGlkczhJLWptWnE5ekVKVURlbDZQT3NybHFQalozTUsyaGEwLXNGV3FBMk1HSnp1eE5abTMtRjZYbkdxdk5oSC1BMzJnTTFpQkJJcjJYSnR5NlBn?oc=5",
+          "quando": "2026-12-10T21:30:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Irmãos na tela que se tornaram casais na vida real",
+          "original": "On-Screen Siblings Who Became Real-Life Couples",
+          "fonte": "OK Magazine",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYdHhUSTZhX0RiQTEyQ3NVMFRzSko2TUtfNjhxaTlzTl8zQlpMQkNsdmE4QXhZNG1vZFU3RmhaaldLM0VnUzZiZmM0YzR5SEZSNVYzNlNhbzZOYjdXU0EtdWk5Vkw0YmpJUlRTSTIwMFFCb2hYdGw5TzB0NmxHQQ?oc=5",
+          "quando": "2026-12-10T21:16:34+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "O Senhor dos Anéis: Os Anéis de Poder já foi vista por 185 milhões de fãs, diz chefe da Amazon",
+          "original": null,
+          "fonte": "Omelete",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUUJiUlN1UmNITHdUbm1lSFVSaDV2Y1BIcy1vUG53cTJDSmJOeENMT1hDX3JKYjc1U2t3SnktbDZQdjFkNU9ILVdtZDFwbTFkaFcwRW1yTENEZ0pMNkxmRHYxTVFmMWRnd3c5RHZQTkJsWFZrMXFtRGx1Ml84VWxhdlJ5bTktcFlFZEdvZ2hyemVFaHQ4?oc=5",
+          "quando": "2026-12-10T20:48:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "3ª temporada de The Rings Of Power: Quem é Landroval, o Príncipe das Águias?",
+          "original": "The Rings Of Power Season 3: Who Is Landroval, The Prince Of Eagles?",
+          "fonte": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwMS1tbF9wdDZuNlg2enJSMFN5S3p3U3FtS2lZaFBUaDdEYUh0MXhHam9MU0JTaDJwa2hvMlBtRmVRRGt3cFhRdDdMNG5TWmZYTnc?oc=5",
+          "quando": "2026-12-10T16:22:23+00:00",
+          "evento": false
+        }
+      ]
+    }
+  ]
+}
