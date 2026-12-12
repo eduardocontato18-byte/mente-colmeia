@@ -1,0 +1,400 @@
+{
+  "data": "2026-12-12",
+  "famosos": [
+    {
+      "nome": "Harry Styles",
+      "itens": [
+        {
+          "titulo": "Harry Styles e Zoë Kravitz foram vistos de mãos dadas em Bondi antes de seus shows em Sydney",
+          "original": "Harry Styles and Zoë Kravitz spotted holding hands in Bondi before his Sydney shows",
+          "fonte": "Enstarz",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWE5EeGJCV3lWaEs2RUtGc2huU25OY3FoaERMcmhBSGZtNllDX2ZSVlMyZ2puUi1VczBTc1RrcmdYbWdqTE1yeXVtWGtjWjVJcE95X1hCN0JreUVkbmNabWZRTUw0QUxWQ3JLRklWS3M5VzJ5OEIzZ1RfdDhDLXFxeElHWjM5bVZDY0hDd2haX0pISDBjNDJKSkx1b3A3ZzZm?oc=5",
+          "quando": "2026-12-11T19:15:27+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Accor Stadium no Robbie Williams Britpop Tour Concert, crédito da imagem_ Brett Costello",
+          "original": "Accor Stadium at the Robbie Williams Britpop Tour Concert, image credit_ Brett Costello",
+          "fonte": "hotelmanagement.com.au",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOY0RnMFk5Vm9hU3RhREViTHBHd3I4eTZGbWw3SlhsUWN5QmtGaGdwbUR1TFBEZlRZOEd1Q2dLc3FpRHlGLTJ0MkxiTkpZV2gtUThTTEhIUFlBV21xcEg0eUtORXc4SE1wb0hRU01EN0RWRkFWTVphQ0RGTzROdXVjNW1pZHhDQjhtaW11cWx3UmNvVHhUY1FrTndYS2ZLZ091bFF0UUwyQmZwY1ZQcWJmdmxGd3Qtdk1UNUYwTHRaZWlIQmtXUWp2VXU5UjV5ZVplWDBnRFJ6UVQwMzVKZjJNbm01aGcxeUNUeThfZGtrNDY5SlZ1cUpqVXJqdEowYVlfVXBrRE5FUHQ3WkpLZ2lQeFVLcmxSLXJoLVA4bUVsSi16dw?oc=5",
+          "quando": "2026-12-11T17:55:22+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "D Awards Paris 2027 cancelado: reembolso de ingressos é automático",
+          "original": "D Awards Paris 2027 annulés : le remboursement des billets est automatique",
+          "fonte": "Sortir à Paris",
+          "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNcy1zRzlqZ3ljakNTQmpjQ2RUYzV2Z0VtVUpXUHNzU3dENVkzVkJHbXZYd2hlZmFURTBDMUpPbEV6LWpnb0JlQ2xTM3VzTDFvQTlVNll5WmtSVnRKS1Mzd2JZQUN4VHB3MHdsVW5HRF9sS08zRDhVaTZKUDJhN2lOUndpRzU2SW1iQm9pTU5DZmpyOGRremVMNGF6TFhLblNDVnQyN1hCeG5femFwYzBYT0hnLWRfektrMFl1NmtlM19kRExqZnZLTTNJOEFGTE5uUV8yS2NNTlJoX3RyRnpnVG11N3RLQWVNT2V4eVdmSUZaWE5DT0d0aEUwOWpzaVZJWGNfeUxvOWFCQ0xF?oc=5",
+          "quando": "2026-12-11T13:51:42+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Papai Noel, neve cenográfica e rock: Espaço Annaká anuncia a programação do fim de semana na Pampulha",
+          "original": null,
+          "fonte": "Sala da Notícia",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQeVFaU1Z2YTc3Y2tZa3ZvbUF3M3R1cjlFSGEzQlpORzA3bktCZ3JpSnJFYXA2bmVLX0lTc1lyUC1UWllWUTBfcE1lYTJhbHNPSE9iWG9mMDYtMklLbnRWZDVBdTBjemtKa3JieTgtYVVmSC1SSkFiNU4xS2o4UjVLVUM5WWtEUmlBZnp6RzgwY2V0eEItSkctTWRicWNPYmFBX1VxYV9TdUd5UngtU3V6LWlJQ081NWtRRnBnUnd6YnhYNGxIczhSZzd5Sk1mMXJWN1BLLUVhRUp5R0I3ZWtXeWRzemtZVlEy?oc=5",
+          "quando": "2026-12-12T10:41:12+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "BTS, Shakira, Bad Bunny, Robert Downey Jr. e mais: relembre artistas que vieram ao Brasil em 2026",
+          "original": null,
+          "fonte": "Gshow",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNYmVyUzF4aDNUbjdpdnQ2ZlV0V196SXZDVnhRZDREY2ZKbHNFWTE3SzZlOC10UldHR0YzWWlTZVVGZzF5dGRGMGVINWs0Ql9fZlpLcnJWSVpqWHc4RnQ2VVhJaTNuYjVCbFk5YTROaUR2RmN2UTE0bVkyd3VROFA4RDktRDhtWUlOQUZRRllieWE5d2dGZ285S0ZfdHRubmV6RFA4QWI2X2dRbXpMVEY0TEMzdEc1NEw0TFVoUlhoSi1zRDRINHVQcFFUaGVfd3lyZ0liV1QtX29NSkpVLTFmaElvbGgwRU9pRldFd2JFS2YtQdIB8gFBVV95cUxNYmVyUzF4aDNUbjdpdnQ2ZlV0V196SXZDVnhRZDREY2ZKbHNFWTE3SzZlOC10UldHR0YzWWlTZVVGZzF5dGRGMGVINWs0Ql9fZlpLcnJWSVpqWHc4RnQ2VVhJaTNuYjVCbFk5YTROaUR2RmN2UTE0bVkyd3VROFA4RDktRDhtWUlOQUZRRllieWE5d2dGZ285S0ZfdHRubmV6RFA4QWI2X2dRbXpMVEY0TEMzdEc1NEw0TFVoUlhoSi1zRDRINHVQcFFUaGVfd3lyZ0liV1QtX29NSkpVLTFmaElvbGgwRU9pRldFd2JFS2YtQQ?oc=5",
+          "quando": "2026-12-12T08:00:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Cada setlist do iHeartRadio Jingle Ball 2026",
+          "original": "Every Setlist From iHeartRadio Jingle Ball 2026",
+          "fonte": "101.3 KDWB",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMHRQM242ZkdiVFdlRDUxNXB1Ujdqb0Yxb0F5c3lZNy1YM201OHF0YjRwSzB1VGktaDRwOWVKeXRYYXd6bHVsZ1IzdHdBSlI2bzAtLWxxWVpuczl2bDB4RTNKLTVBSzVJS2RiT0hKU29KRG40NW5CVHZ6eDRoNGtUMktlbDRBOXRsbFZjaW42bjRGbFVtM2c?oc=5",
+          "quando": "2026-12-12T05:17:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "iHeartRadio Z100 Jingle Ball 2026: Melhores momentos do Madison Square Garden - 1075 The River",
+          "original": "iHeartRadio Z100 Jingle Ball 2026: Best Moments From Madison Square Garden - 1075 The River",
+          "fonte": "1075 The River - Nashville",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU2dfMU93cXFTcTNVT1FBSVdvdjloc1psaDFxTXRJdHlEWE5qQzlfVzVqTlRBNTk1QXZBMzJyWnE2cTh3Q0hWeGw5R0drR1J6R2RETURfRjhRVFdaLUZqZEFpQ3hoanJVS2FZWDNkdFFLUGxYams4WEx5VEZZSE52TnRzckFLRlRqX21MVjZ0NlNoZllSNE02MklkcjlhZkU1ZFU3RmFYUVJjYzFQcl9CRUMzRmd3MjRWaXRadGdUTHNvbkVkRXZR?oc=5",
+          "quando": "2026-12-12T05:14:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "‘Sound guy demitido’: Axl Rose se recusa a se apresentar no caos do Guns N’ Roses enquanto os fãs saem",
+          "original": "‘Sound guy sacked’: Axl Rose refuses to perform in Guns N’ Roses chaos as fans walk out",
+          "fonte": "News24",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxObF9sNWhXcGJ2a29KZWNiYkZFZEljZkZxUTJJX09VTzhNSVhrNzN0LVZSNHRMZlNZdGVXWnlBQUpqZGxCc1lIWVVDUTdYakxyRUVrQV9zajZDem0xQmlVUXNpUmg0UHFhMUo1cTdVVURKUTRHV1pyZnc5VE1POWs5VHEzaFFwcWY1RE5sWDdEeDZfTzVhcE1GYUFhZnNlZDBHQU9BUHhDT1FlVXRYa3U2VjdkUnR1NFM3RnlobkxXOGQ1dnJCaThieE1qOU5MQzZIS1E5blA4NDRTLUx5SHNqTTNBUFRNcmFRRDdaQUV4YmV2RGdFNkF2RTlkaVlZTWNZcC03cW9aeVp2QVlqOFBZU3JJYVdJVzFiTk9qRlNvS2pGZ9IBpwJBVV95cUxNcWR3RFlDRGYxdEdvNEc1b2VMX1k2Z05TM1JkZmd1ZDBZV2pvVzJpVm1sdVk2T21SX1ZFNzJJTk5HMlFqX2JteG1icU5JSHg4cnFyMmFCR0s3TWtoVV9rT0Zocld6NGJVV2RBUE9SSXhBYk9ueXl2VWNrVjVxbjQyNUItcUpBUlhqT2JjRDh2aVlaQnEyM3BIWlFkcEpWakxNOGQxUWxUS3dKdlVCbmNRS1lWNk9wcUtQcWY1TTVkSjVXelhCaGFmZUlIX3VSZXFLVEdySUkwVlNmY1A5QnFLaDllaW1VLThNcGFjaGZTQzhwaXNIS1N3bEUyeGZpWUhjeHozOHlkbVZYSU5xMEJfWUZLNG8yZEtocjB3YVFmYVV3bkRSalBN?oc=5",
+          "quando": "2026-12-12T04:25:03+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Jonas Brothers",
+      "itens": [
+        {
+          "titulo": "Belmont Cameli se junta ao elenco de ‘I Am the River’, filme de terror psicológico",
+          "original": null,
+          "fonte": "Capricho",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTXRaQnQ2M3U5ZTAtNXJvaXE5aEJBTEpDelNaN1hZelZfQ0IzUVdNVno1UHVDWTdwSVFNQktxaVV0T1gyTjlESGRoWGNEcHdPMGZaaE1CMDRybDdsZ1plYVBSZHo5ZEFSUWF2dWZCamZQeDB6emZtZjA4MXJlTmVnNjVCeTlteVFQdUxHaWZGMlE1VFZGbG1GbHVpRnJYTEpVb2o2bmlpTzZfSDRvNmZCTzZhQTZzT2sydXhITTJsTVBsTFE?oc=5",
+          "quando": "2026-12-11T22:01:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Os fãs dos Jonas Brothers estão pagando quase US$ 6.000 por um cruzeiro da Disney com um show de 45 minutos",
+          "original": "Jonas Brothers Fans Are Paying Nearly $6,000 for a Disney Cruise With a 45-Minute Concert",
+          "fonte": "Indie Boulevard Magazine",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMm5lbzRuUUJhYVMwYW1NQnJodnNyMi1Pd2U5RXZmTU1tLXlBemNab2RLSk8taVpiMVgwdTktYnlhNS1mNzhFVXdibHBVR0prSHVzR3QzM1F4dHJlQTdJOXROcG50S3ZFSUtDdlhKMzNxa0M0dkJhWXhsNHhvQnd0Wk5MTk8yXzlqWER4QXB3YjVxc29HUE1UdlZtdERXV1haSS02aUdvWmpaUjIwQmM0M1RRUG5LU0c3bFFZWVJBQnR4OEhR?oc=5",
+          "quando": "2026-12-11T14:41:48+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jogadores de Nebraska priorizam partida no Texas em vez de show dos Jonas Brothers",
+          "original": "Nebraska Players Prioritize Texas Match Over Jonas Brothers Concert",
+          "fonte": "BeritaJejaring.co.id",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UazVNRlotTDVmaXRINXNtRlQtTTlCckU5Z1FwSzV1SUFxMV8wU0tkSHVsemlOa0h4NmNKZ2E1c3dBZDV0b2xzVXJDZms5TTNpR3M5NjFRbDBNaktwMkk2N0FaaEs0VERwb0lKVDdFWnhmangzbjY0ckxCWQ?oc=5",
+          "quando": "2026-12-11T14:26:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jonas Brothers planejam show em Lincoln em meio ao burburinho do vôlei em Nebraska",
+          "original": "Jonas Brothers Plan Lincoln Concert Amid Nebraska Volleyball Buzz",
+          "fonte": "Limapagi",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wREswUGROQTc0U0twc0tqMzJ0MzAtRnEzbnRNRHVaaDZuZWVuVjFBYk1LRGVyRmgwcXNCX1A3OUVGQTFzdk5iWVNWbDJaVHBZc01GR1RYdlFIS3daSkZ1SjFLaTY5WjhC?oc=5",
+          "quando": "2026-12-11T14:10:15+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jonas Brothers elogiam o vôlei de Nebraska antes do show de Lincoln",
+          "original": "Jonas Brothers Praise Nebraska Volleyball Before Lincoln Concert",
+          "fonte": "SuaraGarut.ID",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0SnFUMW5BRGZWTjBlWl83MTFiQnFoTENvb09zQUdFcWZzbWVtcWlkSm0xdGRHdGNlT3o5M2wtbTdEUTJ3bXVsTzR5WS1fVHhOcWdZbmlLRVJSbWlsdEJXYnlaeV9BdXdqaGRB?oc=5",
+          "quando": "2026-12-11T13:21:40+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jonas Brothers se conectam com o vôlei de Nebraska antes do show de Lincoln",
+          "original": "Jonas Brothers Connect With Nebraska Volleyball Before Lincoln Concert",
+          "fonte": "BeritaJejaring.co.id",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iRDFGOFlIaHNzR3FTOW5EdmpINkQtM2c0Q2dvOWNTQ0I1ZU9UTXJWYXhYa19yWjB4cU1YWmlDZ3Y0RWp0QVU4VnoyQjM4alcyc3BINFVhNVdhYXBSVVc3R3V1dHJ1NHp2b3o3RlNVd0xQTjZkSWwzNFhBZnVrRXc?oc=5",
+          "quando": "2026-12-11T13:20:18+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jonas Brothers elogiam o vôlei de Nebraska antes do show de Lincoln",
+          "original": "Jonas Brothers Praise Nebraska Volleyball Ahead of Lincoln Concert",
+          "fonte": "cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DS293MkxucndLa1JtMExKbzFtd19mdW1WWmgzbjVRcFlfWEIxMXZPUUVpaUc3Y3NoT3hXai02a0NXc3Z5WnZVUVB4NURieV9TbUkxYXdRVk1fOGpJaGZ0MWJzcjc5X3VaWGJGT29RREhSQQ?oc=5",
+          "quando": "2026-12-11T13:19:23+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Quem é Jamie Miller? Cantor conquista o mundo com o hit \"Babydoll\"",
+          "original": null,
+          "fonte": "Caderno Pop",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR0ZZckhDdU1HcVJjZ2ptbm1iX01VUDdkaGVGMFpBRDlXUDRRekpxaVFwX0pYYVZoQnAtRnhwZ0hQRG03S243SkJtcXFYQ3ZGQUZRdWV1bUE1bDJ1QTFnQUpVZHdLTDVGclpkeFZxUERRaHpHUS1zdTd2MGhsX3lmTWZwWnl2VHc2T2VUa3NnY3N0VWtB?oc=5",
+          "quando": "2026-12-12T03:21:47+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Kevin Jonas",
+      "itens": [
+        {
+          "titulo": "Jonas Brothers planejam show em Lincoln em meio ao burburinho do vôlei em Nebraska",
+          "original": "Jonas Brothers Plan Lincoln Concert Amid Nebraska Volleyball Buzz",
+          "fonte": "Limapagi",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wREswUGROQTc0U0twc0tqMzJ0MzAtRnEzbnRNRHVaaDZuZWVuVjFBYk1LRGVyRmgwcXNCX1A3OUVGQTFzdk5iWVNWbDJaVHBZc01GR1RYdlFIS3daSkZ1SjFLaTY5WjhC?oc=5",
+          "quando": "2026-12-11T14:10:15+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jonas Brothers elogiam o vôlei de Nebraska antes do show de Lincoln",
+          "original": "Jonas Brothers Praise Nebraska Volleyball Before Lincoln Concert",
+          "fonte": "SuaraGarut.ID",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0SnFUMW5BRGZWTjBlWl83MTFiQnFoTENvb09zQUdFcWZzbWVtcWlkSm0xdGRHdGNlT3o5M2wtbTdEUTJ3bXVsTzR5WS1fVHhOcWdZbmlLRVJSbWlsdEJXYnlaeV9BdXdqaGRB?oc=5",
+          "quando": "2026-12-11T13:21:40+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jonas Brothers se conectam com o vôlei de Nebraska antes do show de Lincoln",
+          "original": "Jonas Brothers Connect With Nebraska Volleyball Before Lincoln Concert",
+          "fonte": "BeritaJejaring.co.id",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iRDFGOFlIaHNzR3FTOW5EdmpINkQtM2c0Q2dvOWNTQ0I1ZU9UTXJWYXhYa19yWjB4cU1YWmlDZ3Y0RWp0QVU4VnoyQjM4alcyc3BINFVhNVdhYXBSVVc3R3V1dHJ1NHp2b3o3RlNVd0xQTjZkSWwzNFhBZnVrRXc?oc=5",
+          "quando": "2026-12-11T13:20:18+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jonas Brothers elogiam o vôlei de Nebraska antes do show de Lincoln",
+          "original": "Jonas Brothers Praise Nebraska Volleyball Ahead of Lincoln Concert",
+          "fonte": "cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DS293MkxucndLa1JtMExKbzFtd19mdW1WWmgzbjVRcFlfWEIxMXZPUUVpaUc3Y3NoT3hXai02a0NXc3Z5WnZVUVB4NURieV9TbUkxYXdRVk1fOGpJaGZ0MWJzcjc5X3VaWGJGT29RREhSQQ?oc=5",
+          "quando": "2026-12-11T13:19:23+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jonas Brothers elogiam o vôlei de Nebraska e discutem a partida de sexta-feira",
+          "original": "Jonas Brothers Praise Nebraska Volleyball and Discuss Friday Match",
+          "fonte": "Demokratis.co.id",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GRGIwSW0wQjE5Wk5hbWhiWmM2MHJONm8xZ3FXOF8wZ0dpVzVRTXZmRG9RVVBBNkt2dW1BbTRBVzZyS3EyN2cwREtjY2xDVFhOYWVpdGFSNlh6SGNKa0gzLVktMkozM3FzSkhqM1pUSQ?oc=5",
+          "quando": "2026-12-11T13:24:05+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Joe Jonas",
+      "itens": [
+        {
+          "titulo": "Jogadores de Nebraska priorizam partida no Texas em vez de show dos Jonas Brothers",
+          "original": "Nebraska Players Prioritize Texas Match Over Jonas Brothers Concert",
+          "fonte": "BeritaJejaring.co.id",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UazVNRlotTDVmaXRINXNtRlQtTTlCckU5Z1FwSzV1SUFxMV8wU0tkSHVsemlOa0h4NmNKZ2E1c3dBZDV0b2xzVXJDZms5TTNpR3M5NjFRbDBNaktwMkk2N0FaaEs0VERwb0lKVDdFWnhmangzbjY0ckxCWQ?oc=5",
+          "quando": "2026-12-11T14:26:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jonas Brothers planejam show em Lincoln em meio ao burburinho do vôlei em Nebraska",
+          "original": "Jonas Brothers Plan Lincoln Concert Amid Nebraska Volleyball Buzz",
+          "fonte": "Limapagi",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wREswUGROQTc0U0twc0tqMzJ0MzAtRnEzbnRNRHVaaDZuZWVuVjFBYk1LRGVyRmgwcXNCX1A3OUVGQTFzdk5iWVNWbDJaVHBZc01GR1RYdlFIS3daSkZ1SjFLaTY5WjhC?oc=5",
+          "quando": "2026-12-11T14:10:15+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jonas Brothers elogiam o vôlei de Nebraska antes do show de Lincoln",
+          "original": "Jonas Brothers Praise Nebraska Volleyball Before Lincoln Concert",
+          "fonte": "SuaraGarut.ID",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0SnFUMW5BRGZWTjBlWl83MTFiQnFoTENvb09zQUdFcWZzbWVtcWlkSm0xdGRHdGNlT3o5M2wtbTdEUTJ3bXVsTzR5WS1fVHhOcWdZbmlLRVJSbWlsdEJXYnlaeV9BdXdqaGRB?oc=5",
+          "quando": "2026-12-11T13:21:40+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jonas Brothers se conectam com o vôlei de Nebraska antes do show de Lincoln",
+          "original": "Jonas Brothers Connect With Nebraska Volleyball Before Lincoln Concert",
+          "fonte": "BeritaJejaring.co.id",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iRDFGOFlIaHNzR3FTOW5EdmpINkQtM2c0Q2dvOWNTQ0I1ZU9UTXJWYXhYa19yWjB4cU1YWmlDZ3Y0RWp0QVU4VnoyQjM4alcyc3BINFVhNVdhYXBSVVc3R3V1dHJ1NHp2b3o3RlNVd0xQTjZkSWwzNFhBZnVrRXc?oc=5",
+          "quando": "2026-12-11T13:20:18+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jonas Brothers elogiam o vôlei de Nebraska antes do show de Lincoln",
+          "original": "Jonas Brothers Praise Nebraska Volleyball Ahead of Lincoln Concert",
+          "fonte": "cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DS293MkxucndLa1JtMExKbzFtd19mdW1WWmgzbjVRcFlfWEIxMXZPUUVpaUc3Y3NoT3hXai02a0NXc3Z5WnZVUVB4NURieV9TbUkxYXdRVk1fOGpJaGZ0MWJzcjc5X3VaWGJGT29RREhSQQ?oc=5",
+          "quando": "2026-12-11T13:19:23+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jogadores de vôlei de Nebraska abordam visita dos Jonas Brothers antes da partida no Texas",
+          "original": "Nebraska Volleyball Players Address Jonas Brothers Visit Before Texas Match",
+          "fonte": "bsinews.id",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Ta0hyUW9pemhHNExMaXdtQ0ZfT1k3RFo5d2YxdEFxTUh6Tjl2R0RiNlFhcmFLUHo3OFdkbFNTcjlTeVRtVkE3NUJLM3gyc2xveTZZNXg4Qm44Zi01dHZ2T3JhdlA5ZlU?oc=5",
+          "quando": "2026-12-11T14:20:08+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Voleibol de Nebraska atrai elogios de Jonas Brothers e Rivals",
+          "original": "Nebraska Volleyball Draws Praise From Jonas Brothers and Rivals",
+          "fonte": "cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tTjZTXzlpMzBLOFhVcklOZmNvb3BDb3RWTlFLTEZJVlJVOVR6M045WC1BSFhEWmdUNldDZXdFUXlCaHVZbG1ZdnhjYWEtLWxHRjJIdFBQbTJzSmt1VWpReWlYM3VPZDU2SmY4Tmkyc3NBUQ?oc=5",
+          "quando": "2026-12-11T14:19:12+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Jonas Brothers elogiam o vôlei de Nebraska e discutem a partida de sexta-feira",
+          "original": "Jonas Brothers Praise Nebraska Volleyball and Discuss Friday Match",
+          "fonte": "Demokratis.co.id",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9GRGIwSW0wQjE5Wk5hbWhiWmM2MHJONm8xZ3FXOF8wZ0dpVzVRTXZmRG9RVVBBNkt2dW1BbTRBVzZyS3EyN2cwREtjY2xDVFhOYWVpdGFSNlh6SGNKa0gzLVktMkozM3FzSkhqM1pUSQ?oc=5",
+          "quando": "2026-12-11T13:24:05+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Nick Jonas",
+      "itens": [
+        {
+          "titulo": "J. K. Rowling pulará a estreia mundial da série Harry Potter da HBO em Londres",
+          "original": "J.K. Rowling to Skip World Premiere of HBO’s Harry Potter Series in London",
+          "fonte": "Indie Boulevard Magazine",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNczByM2VnUl96LVItUlFpVTNFTzNQTUM2ekVDdERVTmNiWFk3SUR4MUNmTnh2bmI1by1IWS0yNHdFc0VuSmVHZHdtdEd3Z1c3NTdKX1NiRlU5ZTI3WlB3MjVsRnNxb1B4RlJjb19yV2hIUzd3YXYxaFFfMHdBRzVGbERhMkVEY2JpUE95MlE5OGxTY2k2VUNydVJkZllQNi1SMFVDaWllUDhWZG1TRGRtLQ?oc=5",
+          "quando": "2026-12-11T19:54:53+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Os fãs dos Jonas Brothers estão pagando quase US$ 6.000 por um cruzeiro da Disney com um show de 45 minutos",
+          "original": "Jonas Brothers Fans Are Paying Nearly $6,000 for a Disney Cruise With a 45-Minute Concert",
+          "fonte": "Indie Boulevard Magazine",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMm5lbzRuUUJhYVMwYW1NQnJodnNyMi1Pd2U5RXZmTU1tLXlBemNab2RLSk8taVpiMVgwdTktYnlhNS1mNzhFVXdibHBVR0prSHVzR3QzM1F4dHJlQTdJOXROcG50S3ZFSUtDdlhKMzNxa0M0dkJhWXhsNHhvQnd0Wk5MTk8yXzlqWER4QXB3YjVxc29HUE1UdlZtdERXV1haSS02aUdvWmpaUjIwQmM0M1RRUG5LU0c3bFFZWVJBQnR4OEhR?oc=5",
+          "quando": "2026-12-11T14:41:48+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jonas Brothers elogiam o vôlei de Nebraska antes do show de Lincoln",
+          "original": "Jonas Brothers Praise Nebraska Volleyball Before Lincoln Concert",
+          "fonte": "SuaraGarut.ID",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0SnFUMW5BRGZWTjBlWl83MTFiQnFoTENvb09zQUdFcWZzbWVtcWlkSm0xdGRHdGNlT3o5M2wtbTdEUTJ3bXVsTzR5WS1fVHhOcWdZbmlLRVJSbWlsdEJXYnlaeV9BdXdqaGRB?oc=5",
+          "quando": "2026-12-11T13:21:40+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jonas Brothers elogiam o vôlei de Nebraska antes do show de Lincoln",
+          "original": "Jonas Brothers Praise Nebraska Volleyball Ahead of Lincoln Concert",
+          "fonte": "cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DS293MkxucndLa1JtMExKbzFtd19mdW1WWmgzbjVRcFlfWEIxMXZPUUVpaUc3Y3NoT3hXai02a0NXc3Z5WnZVUVB4NURieV9TbUkxYXdRVk1fOGpJaGZ0MWJzcjc5X3VaWGJGT29RREhSQQ?oc=5",
+          "quando": "2026-12-11T13:19:23+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Edição de Bollywood: 8 momentos da moda que estouraram na internet em 2026",
+          "original": "Bollywood edition: 8 fashion moments that broke the internet in 2026",
+          "fonte": "IndulgExpress",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQVDB5ZW1BOTR2MVNGb2IwX3BpZnJkZ1J0d1lKLWwzTWZtWFMxUUlQUWVzdTN2bUZUOXp5cWFIODhmNDZNTi1IZ3EzMmt3OU1aN3dKdzQyZFdZRGVQZlg3UG5pS3dTS1VVOGRyWmMyd0tCMkYwY0doQ3RHekdYd3p0eUpyZjVSa3hQb29waUswTUpNVGtTd3AwdTNrcFg1SXlSaFhIT09IdmY2S3E0d3B4ZmpnaVZiRmcyMjEwczk2VllxcUxacGpvS2dkeFrSAcwBQVVfeXFMUFQweWVtQTk0djFTRm9iMF9waWZyZGdSdHdZSi1sM01mbVhTMVFJUFFlc3Uzdm1GVDl6eXFhSDg4ZjQ2TU4tSGdxMzJrdzlNWjd3Snc0MmRXWURlUGZYN1BuaUt3U0tVVThkclpjMndLQjJGMGNHaEN0R3pHWHd6dHlKcmY1Umt4UG9vcGlLME1KTVRrU3dwMHUza3BYNUl5UmhYSE9PSHZmNktxNHdweGZqZ2lWYkZnMjIxMHM5NlZZcXFMWnBqb0tnZHha?oc=5",
+          "quando": "2026-12-12T08:53:53+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Ganhe um passe familiar para Jumanji: Open World",
+          "original": "Win a family pass to Jumanji: Open World",
+          "fonte": "FilmInk",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1adWF2Tjh5MFA5MlhUNEVHaXlEOU04OFQzbG0xM2xqRDAta09hV2lwWjdmbEprMmttMXdickxTQnhFbDh5aVA0cWhKcEwxRG9jdzRMQm5rd2VPWS1nMW5sclBBZTFqTkcwdE9VTnVnZUpzUXl4THc?oc=5",
+          "quando": "2026-12-12T08:19:49+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Anushka Sharma e Virat Kohli comemoram 9 anos de união: de diários de viagem a momentos adoráveis, sua história de amor continua a conquistar corações!",
+          "original": "Anushka Sharma and Virat Kohli Celebrate 9 Years of Togetherness: From Travel Diaries to Adorable Moments, Their Love Story Continues to Win Hearts!",
+          "fonte": "IIFA",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQS0d2bjdReEZsUkhsUGxqcXpLdFpPb3B5ZVkxM1dOdGZJNG5UWGx6cF8zZjFQbTNqYjJ4Y01MLXFSbkhvUDFuQzZ0TGd2NER6bVVoQTZkOVNVUjlXYlBwWHhlZmFFeTVfTnh3QVBJaWtjclUzNGJCUnctNFlOQzFyTHNKNXptTWZmOHAzQWQyRzYxaG82WHRJUDI5Ty1iMlE0V2N2NjZxaDhXMnJ3MHRYQWh6aDVNaXhtUUozVXROSFJUaVp3Sm4tQmFBTTVMVXdsbDVmZ3F6QWhuTVR6cDJsYUJnVjdZYXpSbTdzN1NJMUF4VW1HcklqbDRiY216TjVib1h2R0s2NDZSc2ZRcTQ0?oc=5",
+          "quando": "2026-12-11T19:34:15+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Saga de US$ 2 bilhões com Dwayne Johnson e Jack Black volta aos cinemas portugueses",
+          "original": "Saga de 2 mil milhões de dólares com Dwayne Johnson e Jack Black regressa aos cinemas portugueses",
+          "fonte": "Magazine.HD",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVmw3elYySnNjV1ZiajFpTGRRV0s4U2MwZGQ3SGxuLXlkNlo3MEY5Mmo0TjltaTREV0hHRG1kQ3dTclVycE1kYkJtS1pvVTJBeTZ6a2RfVWdzb3ZpM1EzbGl5MW1FNkVSYW5Bd1prcHFLSFVBY1R6X1pPTEJ0d2pyY0owZlRORGdSM1lUNzhsRjFQQkxEa254dTFSM2ttYjdMSlBvazNRNXo?oc=5",
+          "quando": "2026-12-11T13:45:56+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Joseph Quinn",
+      "itens": [
+        {
+          "titulo": "Bobby Schofield ficou emocionado quando foi escalado para a cinebiografia dos Beatles como Neil Aspinall 🎬 🎞️\n\nA estrela de Scouse iniciou uma estreita amizade com o ator de Ringo Starr, Barry Keoghan.\n\nEm sua entrevista ao ECHO, ele compartilhou a história do incrível momento em que dois tropeçaram em um telefone em Sefton Park e se esforçaram para devolvê-lo ao seu dono 📱🥰",
+          "original": "Bobby Schofield was overcome with emotion when he was cast in The Beatles biopics as Neil Aspinall 🎬 🎞️\n\nThe Scouse star has struck up a close friendship with Ringo Starr actor, Barry Keoghan.\n\nIn his interview with the ECHO, he shared the story of the incredible moment two stumbled across a phone in Sefton Park and went out of their way to return it to its owner 📱🥰",
+          "fonte": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNbmtrV3RMa3pPQWhTaUJacVFPcGNyQS15Q2h0OGN2bG1Pdk9yandrb25ud0VqZkpUZnZxV1Z2ai1oT3poZUpHR3hZTlg5bGRabUtTU2Z5V3RzSzJiSXBoRUNjQURPcWZwNVlFbXFCTDRjM3RTY3haTTNUQ0dpcl9JV0ZzVGV4amN4V3VNWTFXRVVabHh6OTFPWFFrWmowOEl6eGtOMWdiY2RQRUM2UUEwdnJwMDRjck41X1N2YkhVbDQtSlJrb2NsbGFOMkwtYllwd2F5VHRNTWRhUWM1MkpV?oc=5",
+          "quando": "2026-12-12T12:04:21+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A Quiet Place: Day One em RTE2 HD: detalhes completos e quando estará no ar",
+          "original": "A Quiet Place: Day One on RTE2 HD: full details and when it's on",
+          "fonte": "TVGuide.co.uk",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMnJFU19KYll5T2tLZlFWc2MyNEI1RDZnTUpuN3RCYVhmTmUyMTJZa1J4TnJwNE8wbHBPN3pDWHpWTGpCTDFDZDVRWlF1TjY3NTFKWTNOaXBvUHJ0XzVxVWZTNTNTZU1vdFpkak1GSnNPQWplYUxIZ1pfYmlDbUlONlJUa0NiQ21FSWgtcG1KUnRkLXRUNkY0UA?oc=5",
+          "quando": "2026-12-12T00:06:40+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "14 filmes para assistir antes de ‘Vingadores: Dia do Juízo Final’ – além de um atalho de 7 horas",
+          "original": "14 Movies to Watch Before ‘Avengers: Doomsday’—Plus a 7-Hour Shortcut",
+          "fonte": "Men's Journal",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZG1Db2ZTbDFzam1BdkpMUHM4OGpOVUxPWkxvSzlyZHZBMkgtdXR2SWFHWkV5YktqUlRCWmIzUGU2RlJFM0VyVnR0VmI2dXZSNkkwOE9jbjFtOWh4REl4eUR3NWdGQm1Pc28teWFMNXFCdkpmZ2RYUDVZd3d1c1BHdl80aEZBOVY5Qnc?oc=5",
+          "quando": "2026-12-11T22:34:19+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Vanessa Kirby sugere mais 4 sequências fantásticas em uma ótima atualização sobre o futuro MCU de Sue Storm",
+          "original": "Vanessa Kirby Hints at More Fantastic 4 Sequels in Great Update About Sue Storm’s MCU Future",
+          "fonte": "SuperHeroHype",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSTV5U2xiN1RjUXhoSWc5VklTSG1HY2tTT09FZWxDSWthY3R2eFVnZ2xOaWkweFB5SWZaSW1TYW5MWWRaR1Y2X3paanhVeFRrMlVvdnp0cU9wdGJkNlV5dzVxbnl4LUpzMmFBRUxXS0pHMEF2MWxDbC1MOEJ3SlFJbmh3UmxleVlIYUJWZk5ZLV9kM3dRbktFcVliS2Q1QVNHMnhRMW5TSndBQy1DeUE40gG0AUFVX3lxTE1ZLUN5TnN3WW84emtHU0JTQnhBMmtVRXNBN0ZHdEZfMld2X1JxMnJiazlEUlN3UERReWh2MGNwcHk3d2pLTi1aU2RzQ3dJMUcwamxxTHVydk9JTlJjZTRtbkswUkx4TGZGaUNQZG9YZlVRdDhERTlTQmlUR1JGLVdYSXpfNDZEZ2pOVjFFQ3lWMDM4WEYzRGxZRDF3VlVqaWdsT2FwNUg1RGVJNjB4SjFabFlmNw?oc=5",
+          "quando": "2026-12-11T20:17:38+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Avengers: Doomsday New RDJ Set Photo tem fãs teorizando sobre o corte de cabelo do Doctor Doom",
+          "original": "Avengers: Doomsday New RDJ Set Photo Has Fans Theorizing About Doctor Doom’s Haircut",
+          "fonte": "ComingSoon.net",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWkhVR1RaSzRCNjFHM2w0V29IUWJWSDh6YmN2Zll4X0hHXzU1cksxcGJvZHM5VDJYVU5ES2NKc3dxdlRHOElKV2c1Zkt5OXRqZlBtRDNta3JFWndBVG1OcmJRM0NFV2JiSnMyVkV6eGNWS2h3ZTByR1FtaW9kdVEzZzY4RVJhdjJ5dEJMQl9yc0MwSVBONWE5a0pEUWlRZ1ZpbC03UXEtdTkxTXNIU0Jvb3pocjRtQTBQZjltbkFPRdIBvwFBVV95cUxQWkhVR1RaSzRCNjFHM2w0V29IUWJWSDh6YmN2Zll4X0hHXzU1cksxcGJvZHM5VDJYVU5ES2NKc3dxdlRHOElKV2c1Zkt5OXRqZlBtRDNta3JFWndBVG1OcmJRM0NFV2JiSnMyVkV6eGNWS2h3ZTByR1FtaW9kdVEzZzY4RVJhdjJ5dEJMQl9yc0MwSVBONWE5a0pEUWlRZ1ZpbC03UXEtdTkxTXNIU0Jvb3pocjRtQTBQZjltbkFPRQ?oc=5",
+          "quando": "2026-12-11T16:12:34+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Vingadores: Hino do Juízo Final de Shashwat Sachdev faz os fãs falarem",
+          "original": "Shashwat Sachdev's Avengers: Doomsday Anthem Gets Fans Talking",
+          "fonte": "Mathrubhumi English",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZW5qRjcxZ3JDMHh1OU1JdEh2ZktlQWJSOUNaTjgzb015SE45bHJIcFp2ZTg1UEI5YkpzbzcyamZqLUtpendDNm11TVBiMU03V2xCYmQwNmNkZDZwM1ZMTDU3UVdQSUJoSmY2STc3M09FM3JwejU0WXBFNG9NV1hPdEZQUFZ0ekFaU0QwN2E3YnFSby0tcFpURGFKUVVMZnoyQmt3WjgwMm9vNEVpYnQxWUZ6UjhDTUpkQkJ5c2hFSjdpbzI3dnkyZDU4LWhhakNYdy1CaFQyeG02b01YSHRGQXJuNWFWQ3g10gHoAUFVX3lxTE9lbmpGNzFnckMweHU5TUl0SHZmS2VBYlI5Q1pOODNvTXlITjlsckhwWnZlODVQQjliSnNvNzJqZmotS2l6d0M2bXVNUGIxTTdXbEJiZDA2Y2RkNnAzVkxMNTdRV1BJQmhKZjZJNzczT0UzcnB6NTRZcEU0b01XWE90RlBQVnR6QVpTRDA3YTdicVJvLS1wWlREYUpRVUxmejJCa3daODAyb280RWlidDFZRnpSOENNSmRCQnlzaEVKN2lvMjd2eTJkNTgtaGFqQ1h3LUJoVDJ4bTZvTVhIdEZBcm41YVZDeDU?oc=5",
+          "quando": "2026-12-11T15:39:30+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Os melhores aspectos do ‘Quarteto Fantástico: Primeiros Passos’",
+          "original": "The Best Aspects of 'Fantastic Four: First Steps'",
+          "fonte": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9iNGN6aDNxa0JvQ08yaGk3cDc5TWlBb3NDc2g4RThsTHIwOWVnY3Fkc2lMTWVxTGk3ak5GT2VseWdJc3dHSHlCd2pNcjVSZ0doT2g5QnN5NkNSMlVvcmZYWF9rRFE4WF9ILWNFYkR1d2hBaDJiR3c?oc=5",
+          "quando": "2026-12-11T12:19:44+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Jamie Campbell Bower",
+      "itens": [
+        {
+          "titulo": "Tokyo Comic Con comemora 10 anos com seu maior Artist Alley de todos os tempos",
+          "original": "Tokyo Comic Con marks 10 years with its largest Artist Alley ever",
+          "fonte": "Stars and Stripes",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRVVUTzUtR1MyYWJIZ2FtSkd3U0FhMnFhT0tsazg2WlMxVGZHdE50U1FkWEg2VnNpVWhQTVVXZ2pHYzBPMW9SQVZlR3YtWDJLaVlwa19GQjduaW9ybGR4M3ZiQmd3YzFqRVZiTWtoUXd0bElBQTdnTy1MNWt5VjdmREJEOGNuVmZIcEV6OEo2eXdJU0ltZUE0d2Vzd3Z2Nkd5bUV2cTJDZVg3TzRzdndBRVFNTHFSUQ?oc=5",
+          "quando": "2026-12-11T13:33:07+00:00",
+          "evento": false
+        }
+      ]
+    }
+  ]
+}
