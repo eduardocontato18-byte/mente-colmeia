@@ -1,0 +1,424 @@
+{
+  "data": "2026-12-14",
+  "famosos": [
+    {
+      "nome": "Harry Styles",
+      "itens": [
+        {
+          "titulo": "Google revela shows e músicas mais pesquisados no Brasil em 2026",
+          "original": null,
+          "fonte": "Vox 90 FM",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3FqLTVQTFVibURGZlZGSHFrM3E3OXJreTlZbXBrQ3p3MFVjem03SExPSjRZdEVQY0I3MnVnMU5XU3pURXlTczlhUjFrdEdQb2VKS05maDRXWjF3M09hSmplMG9LQXZUbk9CNlplRzlpcElEWlBuYjBmU2s1VWN3aUcxcFRaS01VQzN2VmlWdDhTMWJJWWpCMHhVNGM?oc=5",
+          "quando": "2026-12-14T10:13:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Por que o ingresso de show subiu mais que o dobro da inflação",
+          "original": null,
+          "fonte": "TV Sim Brasil",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONDFjQzA2eDdJUFFvUHQtSkFmR25RbmRKQ25PYW9mazh0U0tvcWpDZFM1MVdaYmEwQnExNDRleV9mQkIwemhZRGRDVk1yOW1xQWsyZDdkUUdoVTRIb3k4U19pdDJxU0JjQ0hyRkVWWFF0dk5yX1N1VWhHSEFnOGstaUF6R1Z2TURENi0xYWZzbkxzVnpIVXQyZ2hLU3Q2QjhONFBlTGlvMlYycmhsVWc?oc=5",
+          "quando": "2026-12-14T06:22:33+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Mais artistas participam do 2027 Auckland Folk Festival 2027",
+          "original": "More Acts Join 2027 Auckland Folk Festival 2027",
+          "fonte": "Rolling Stone Australia",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNzRLTlBVZTM3T0sxVk5zWFVYX0JuaGNqTmx4c180RTZtS0JObjItSFJxTmZhV1p0MEdTT2RELWNkRDNrVlBhY3AyTzcwTFhkdzY0amVWaER1Y3FGdWNVX2FYejVjakNWREdCczJaZEwzaXZ2dUxNb2l1ZWFHbGQ3SGNvTkhMNk9ZYk9SU2l5bTJkWXNFemxiQ29zd2w?oc=5",
+          "quando": "2026-12-14T06:02:23+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Harry Styles expõe sua maior reclamação na Austrália durante show em Sydney",
+          "original": "Harry Styles exposes his biggest Australia complaint during Sydney concert",
+          "fonte": "hungamaexpress.com",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZjg2RmR0b3JhZEpCbGw3Y3lVQVFONEdpck9XNE52QXQ3WU9RV1pLaUFJbGZTbzBncGRXQXlqa0NacVJuemVDdHZ6WUxyazhySUREc3VvX0ZsYjdLOUdSVWlXWldha1NWNHNwOEM0X1pXcXFiYkY3RmxOMTF6UDZDMkdicWhMcmN6U2NfZXJtcVJQMmhydDJhNG1FQ2VnWDBSTTNNeUlPOElpcUk2TVdxY1VxaWxPUnc?oc=5",
+          "quando": "2026-12-14T04:00:33+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Zoë Kravitz assiste à turnê de encerramento do noivo em estilos finos",
+          "original": "Zoë Kravitz watches fiancé wrap tour in fine Styles",
+          "fonte": "The Daily Telegraph",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQam13OXZSaE8tNXJDRXJDOG1OMHhRYmx3Q2RqMHdvM2Q5WjFCQkdHVm5WTG5IRzFFcHQ1cHMxV3FIdGlwb1duLUluQW9SbHBrUU1tWFRDdTB4M2p0b3RuRHhDOXRrX0c2SjNYMUV0QUhLWFpoWVR3aHZ3QzJ0eEFQa2JaTTNrdlJNdGVJLUVWeS1rUm5keVprR2hYdllFUXhrYXpIRDZ0OHZfSXVSMVVYSzdqVmtGN3RZanh3cVJ4V0FXNlBUeFRiZW9WdzBaUmVZMTh5NktjN3pWcC1lbGJ6MHIybFJtSzRHQW9JZFl3OS1NV01LLW1zTzVQTkVEZnE1UEFzMnk0dTRWQjNMaWo2ZDByMmc?oc=5",
+          "quando": "2026-12-14T02:50:56+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Dina Broadhurst mostra sua plástica nos seios no show de Harry Styles",
+          "original": "Dina Broadhurst shows off her boob job at Harry Styles concert",
+          "fonte": "Daily Mail",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNNkNhMTZrZ0k0Rl9sQ0pfUUV2Ul90UU1kR0pRT3otV1h3eEJNUE8wSTc3TGJ5MTdvd2pRbTdEdEtkeHBsN2I4aWxyZWVjZTZrcjFQYk5wUHJDMXZiOTl1OVA4RWNSUDJJS0FrWFFIY0J2a1ktZWFNS0FkYjNzZU8yR3dBdG05STVZLVlFMEVzQnFaa3I2Qmt2d0lLVHg5eXdTSlFqTUpGNWRoNG83dWxWMTJfbFFLMU00U29KeTRZeC1Qck8wb3hKWkJDbFNVc0MwVmNESlpR?oc=5",
+          "quando": "2026-12-14T00:50:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Harry Styles flerta com trabalhador em show de Syd",
+          "original": "Harry Styles flirts with worker at Syd show",
+          "fonte": "News.com.au",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdHZ1Wmg5T3dnbHRtSkZPU0tkLUNIZ085ZV9XSTZaaFpMdm5KQUktZkdweldWcDQtamUyRERFdmFmUldjMXhMQzN6Vm1kb1RYMTQ5SER3YU5TakhoYUJwQWl4dmVMcnZFbXM4Y3FwanlSTTh5WDB4U1lQalRFdXN5enFuZVpnY2tEZHRLNW1na09jMnJJVTljNTBHX21oZjhFU2lKVVptN3hkb19DOUdBckZaWjN0R3VoS1lKSHpCNmI4LVRPZFVXaG12eS1nZzBqbjBuVkRKb1VXcEQ1S1RXRllPZVPSAeoBQVVfeXFMTS1JaGVLMlRIeVFsaExxbUhhZ1BEMmNtaTdjYjd0UWZqdTJ0WXluTzFvc2NQeTZaSG9VTE9GWDlpMDFqUWNFeF9lLTBIclA0YVh0Q3A1aUdYcG9MdlViWDlTcFhpb3BTU2c1TllSRzRoWXNuQjNCeGlNYkRmM2VUVlJULXBYekxFNDUzQzdZaUc5d2FKYW1TSjAxMzd5MzllOGVkOWxjNWFFdEVxaHF4bml5T1FiUnViUWtUeURGaGlEa3RIMmQtOVhFMEZ5LXVqN2VEQkFwSTc5V2RXOE5uSkZOcXlwWm1iUmhR?oc=5",
+          "quando": "2026-12-14T00:05:55+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "PROGRAMA DE RÁDIO | 858 | O cara sexy do som",
+          "original": "RADIO SHOW | 858 | The Sexy sound guy",
+          "fonte": "rova",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1peWNJb3BTV0pmMjdyR1J6cVVidEc4dzREbkVaaUQ1cUpNamNaTVpFT0VmYXlTaUVza2ZrTU5rR3pMUGtZbU8yWlNhRGJfVEJXRzdN?oc=5",
+          "quando": "2026-12-14T00:03:14+00:00",
+          "evento": true
+        }
+      ]
+    },
+    {
+      "nome": "Jonas Brothers",
+      "itens": [
+        {
+          "titulo": "Michael Bublé compartilha uma retrospectiva hilariante do show dos Jonas Brothers",
+          "original": "Michael Bublé Shares Hilarious Throwback From Jonas Brothers Concert",
+          "fonte": "EntertainmentNow",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQVmM3bjEyYkozcU5NeEtkdDVMUUpUdS1pTm1tamExRENrVnZqaTNaN0dsRi1vV1hLTWpwLXBnaFlfeVlNa1RwalI2czN0U01UOXZhQUdEclhqYWZOcVRkRmw5TXZZclpCaFY3emZPYTdTbElXeTRZMklKbWxBVFhUZjhpelJUU2RoZ0x5RzlwdVloSG9vOVVwaXFqMFk1YzV6RmJnaThkenRXYVox?oc=5",
+          "quando": "2026-12-13T22:36:30+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "8 filmes e programas de Nick Jonas para assistir antes de ‘Jumanji: Open World’",
+          "original": "8 Nick Jonas Movies & Shows To Watch Before ‘Jumanji: Open World’",
+          "fonte": "JustWatch",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzTHotRlI4NWR5cnRkNVAwbXY0eDcwa0JDdmtxcWVSTXdwU3R4b2lfVnJUSDBoYWFFNXNSSDloaHVfR2hnckZPV1BIZ2hZdEd4NmJWSjlhVVJvbjg3SXU1UldoTWF6Zw?oc=5",
+          "quando": "2026-12-13T17:59:23+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "O TXT faz sua estreia com a 'Jingle Ball Tour'.",
+          "original": null,
+          "fonte": "Vietnam.vn",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VZjZpWGV4RU11UDFwdlQwZnZ3XzFjdm9JZ3o3VFJKQ0FTNjlTQkdLVjhHZFRSamdTS0xmX1dPVUxHZU9pUkk0dkE4VE10VURBSkk4YnY2WHZSZWlhZE10Y3lWcXdURURMaHpub0lR?oc=5",
+          "quando": "2026-12-13T13:32:11+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "E esse encontro aqui?! Luísa Sonza se encontrou com ninguém menos do que Joe Jonas pelas ruas de Nova York, neste domingo (13). A cantora está nos Estados Unidos e chegou a se apresentar ontem (12) no Madison Square Garden. Luisa e Joe já cola",
+          "original": "E esse encontro aqui?! Luísa Sonza se encontrou com ninguém menos do que Joe Jonas pelas ruas de Nova York, neste domingo (13). A cantora está nos Estados Unidos e chegou a se apresentar ontem (12) no Madison Square Garden. Luísa e Joe já cola",
+          "fonte": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xcEVLYWJzYXNPWWVvS0Fib0NyMG4zVUNEYnNta0JuSUdDZmN4a2N5QVlncEVGVXFXY1V3X3RUenVjWEt2bUdBUjRPWEg1UmszZ0E?oc=5",
+          "quando": "2026-12-14T10:19:34+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Nick Jonas terá dupla função no ‘SNL’ como apresentador e convidado musical",
+          "original": "Nick Jonas will do double-duty on 'SNL' as host and musical guest",
+          "fonte": "Mashable",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GMmk5YWRONFNwcWFMTXlPb20zd2dwXy1WbEFsVVhRX3FMMlM3V1ZaWnZtNmpmMXZlMzd2cy1PV0JlY21GNktjX1JubG1hTVQzQlgxWERGc3M3R3ZRckt5MHBrMmNWXzIxUFE1ODd4NWpvSEs5VmRhRmNaSFp6Z2M?oc=5",
+          "quando": "2026-12-14T05:00:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Assista iHeartRadio Jingle Ball no ABC e Hulu - 102,7 KIIS-FM",
+          "original": "Watch iHeartRadio Jingle Ball on ABC and Hulu - 102.7 KIIS-FM",
+          "fonte": "102.7 KIIS-FM",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVlFKaEQ5NllWbXdSZWR4QVAxQk9VT1U1bTRXTEVuRDVwWlFkTDVIQlR0cUdDdWhNNUh6a05hS08yVW9va0c0Q2tydmdtLXJ3MGhKUWo3X01yLTEwVFB3VmtDV2hMMnUyVHZQbndNWVFTTm5LVzdDRWhXSGdEYldZVnkyZ3M5NkNZWWI1blJJRlktLXQxUG5vb094Q1BMTUh6clE?oc=5",
+          "quando": "2026-12-14T01:52:06+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Voleibol de Nebraska atrai 10.497 torcedores contra o Texas",
+          "original": "Nebraska Volleyball Draws 10497 Fans Against Texas",
+          "fonte": "cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yVEVBMl9NX1k5blJKZUZnN2RfRDBWSWEzLVh0N0Q5djdiQm9BVnZRMW9DcEE2NVljMTkzODB2VG9DRWxHNTM1UnFnTWM3ZXMwVEhPb2hoZDkwOEZ3Q3BRcnhHT0Q?oc=5",
+          "quando": "2026-12-13T23:53:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Voleibol do Texas termina temporada após derrota em Nebraska",
+          "original": "Texas Volleyball Ends Season After Nebraska Defeat",
+          "fonte": "cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNV1ZRVXJfLXloUjU5WHZGS2Z1VTM1em5HUENMQWdXSTFaRlkzaDBXa3ZoSTBDR2lPVDRMZGZqbDh2Vmk4MUdjbF9CbDE2ejBQSUNHOGdaWDZVQndHaWRaVXpUalZGX0VaMVFqeGhhVQ?oc=5",
+          "quando": "2026-12-13T23:03:00+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Kevin Jonas",
+      "itens": [
+        {
+          "titulo": "8 filmes e programas de Nick Jonas para assistir antes de ‘Jumanji: Open World’",
+          "original": "8 Nick Jonas Movies & Shows To Watch Before ‘Jumanji: Open World’",
+          "fonte": "JustWatch",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzTHotRlI4NWR5cnRkNVAwbXY0eDcwa0JDdmtxcWVSTXdwU3R4b2lfVnJUSDBoYWFFNXNSSDloaHVfR2hnckZPV1BIZ2hZdEd4NmJWSjlhVVJvbjg3SXU1UldoTWF6Zw?oc=5",
+          "quando": "2026-12-13T17:59:23+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Zendaya, Anne Hathaway e mais nas melhores fotos de celebridades de 2026",
+          "original": "Zendaya, Anne Hathaway and more in the best celebrity photos of 2026",
+          "fonte": "USA Today",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlJwWGhVRnE4cDM1RnVkY2oyYVJqV0tyZmJLOUx5bzlmTG5sMHpLRlp4dDVHcHFxc3FhSE5wTXE3VXcxc29Rc2FWSG0wOE5MLW5Vbklvdld2VlhuaVlYTjhZS3ViZU95ckU4bXBCT3dLRFVsLWRKMDJVV29GWURLSHltUTl6WnBUYVF3bVFkT3MzMER3ajRUTDhDNnpiTmRaQW1Cdk91YWZSNlc3emtDR2FJd3hsNVUy?oc=5",
+          "quando": "2026-12-14T12:00:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Bon Jovi está voltando para casa, e outras estrelas de NJ têm grandes planos para 2027",
+          "original": "Bon Jovi is coming home, and other NJ stars have big 2027 plans",
+          "fonte": "Bergen Record",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaXNwN2F2ODMwaGZ6aEc2bTRvVU1fNXZlVl9naVNyMXV3S1E4MUIyMnFYeHY3bDNQN1kxRVdFZEQ1a0drZDQ3bnR2Wm9oaDlvYkp5aEl6M3F3anVTMXdqNmU0MlBJUGN4TTE3V242TU1Bcm1WSUhES3V3aU5TOW9ZUmowME1rYmRJM1l1WWRqYmJHY1UyZ25RUHdNLV9tRWxqNjVOSl84ZFo5Nnl4cDIxZk9tSU5aelJUQmc?oc=5",
+          "quando": "2026-12-14T10:48:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Estacionamento dos Jonas Brothers",
+          "original": "Jonas Brothers Parking",
+          "fonte": "The Holland Sentinel",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeXBzT256SExucmpYb2NGeFJCNGRFNlljcmJoVTRiREo3RXdCYXE3dTlZSmJrMTNOVDhteVdGZGZXNkV4OUdnX3k2Zy1KU3JRNUN2TVMxYlFLa1lzSmNrV2FQT2l4OHU5TFdDc2FaeGpaZnhUUFo4RGl1NDVDRzI5bEpydW9DOTlyQ1N6UzNjV3BEbnc5cDVLWEJVbm1PcXBNWnBBUW1HLW5oOU90?oc=5",
+          "quando": "2026-12-13T22:05:43+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "25 estrelas do Disney Channel que se tornaram cantoras: Sabrina Carpenter, Olivia Rodrigo, Selena Gomez e mais",
+          "original": "25 Disney Channel Stars Who Became Singers: Sabrina Carpenter, Olivia Rodrigo, Selena Gomez and More",
+          "fonte": "Yahoo Lifestyle Canada",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VNmVHWjA3WkstWkxrcURBbUNQRGY0NGdlTUFIaTRVelJfck54YkEzSURjS04xVGw0OVRlaUV0NDZWYkRnTlE5b2lsTHdKN3lmN3dNQlFkS0ZTM0h5T0kwVmNSeVBXOEctc3dHSW54VTJ4ZXJfeFg3c0pnai0?oc=5",
+          "quando": "2026-12-13T21:33:58+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Joe Jonas",
+      "itens": [
+        {
+          "titulo": "O técnico da 30ª temporada de 'The Voice', Riley Green, fala sobre seu futuro no reality show conforme o final se aproxima",
+          "original": "'The Voice' Season 30 coach Riley Green addresses his future on reality show as finale approaches",
+          "fonte": "MEAWW",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQdzd4S0VuNEc3WWlZNjRWZ0hvNzVuSVlaaDhWSWd0VjRWUFFkWkV1QW80bFVkUE9KTVRPVS1mUHFybTVUQ3UycXFCRGpLT3FFY0hrOHp6UU9Jc0NRRE9uTm03NGxJVjUwdFJiRGRRaV9pS1F4VmVwdHUzUXJ1QkpscEE2aEszb2FodXhJYkpoU0dWY05FNERSWE9zcl93UDdobnVIWHlJTXhsX0NDYVBoVjBLZ0s1N3BNc20tTFZ2T0JYS2w5NHhTOXJVMXV0WTRnQ0VZUUNOTHJ1RnJCQ2lldElkamhlQUkt?oc=5",
+          "quando": "2026-12-14T07:59:03+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "8 filmes e programas de Nick Jonas para assistir antes de ‘Jumanji: Open World’",
+          "original": "8 Nick Jonas Movies & Shows To Watch Before ‘Jumanji: Open World’",
+          "fonte": "JustWatch",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzTHotRlI4NWR5cnRkNVAwbXY0eDcwa0JDdmtxcWVSTXdwU3R4b2lfVnJUSDBoYWFFNXNSSDloaHVfR2hnckZPV1BIZ2hZdEd4NmJWSjlhVVJvbjg3SXU1UldoTWF6Zw?oc=5",
+          "quando": "2026-12-13T17:59:23+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Final de ‘The Voice’, A Jornada dos Magos, uma Reunião de ‘30 Rock’, uma Perigosa Missão da ‘CIA’",
+          "original": "‘The Voice’ Finale, The Magi’s Journey, a ’30 Rock’ Reunion, a Perilous ‘CIA’ Mission",
+          "fonte": "AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52dC1sd0s3dGV6Z285LTM3eU00TGJOaUE0MEs3LV9vaENvM0VSODJELTZyM1diX20yVHc2ZlMwNzJiMzB2bWpxMlN5dV9xSEQwWWp2Wk9mNms1TllEcGZtdU1CSmxUSHEySWZGcHBqell0QkR6eWNZUFM4LTA?oc=5",
+          "quando": "2026-12-14T12:00:47+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A troca de ‘Doomsday’ de Robert Downey Jr. e Gwyneth Paltrow se torna viral",
+          "original": "Robert Downey Jr. and Gwyneth Paltrow’s ‘Doomsday’ exchange goes viral",
+          "fonte": "Indy100",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY3EtS2NmWjRGaGxiUFI1d04yNUdBM182NU10RFNCNnM4U2luVllTYmJSTTQzLTd2WXlUYmtQbDFkNFJ3WFFRMnJ4N2NrX2JFbHJkT05QaU5BeEdhaTliS3ZxTG45MFFIWklkQjRxd25TZGtaaDFhZ3B2TGVLVmJBbjhlOA?oc=5",
+          "quando": "2026-12-14T10:56:09+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Bon Jovi está voltando para casa, e outras estrelas de NJ têm grandes planos para 2027",
+          "original": "Bon Jovi is coming home, and other NJ stars have big 2027 plans",
+          "fonte": "Bergen Record",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaXNwN2F2ODMwaGZ6aEc2bTRvVU1fNXZlVl9naVNyMXV3S1E4MUIyMnFYeHY3bDNQN1kxRVdFZEQ1a0drZDQ3bnR2Wm9oaDlvYkp5aEl6M3F3anVTMXdqNmU0MlBJUGN4TTE3V242TU1Bcm1WSUhES3V3aU5TOW9ZUmowME1rYmRJM1l1WWRqYmJHY1UyZ25RUHdNLV9tRWxqNjVOSl84ZFo5Nnl4cDIxZk9tSU5aelJUQmc?oc=5",
+          "quando": "2026-12-14T10:48:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "E esse encontro aqui?! Luísa Sonza se encontrou com ninguém menos do que Joe Jonas pelas ruas de Nova York, neste domingo (13). A cantora está nos Estados Unidos e chegou a se apresentar ontem (12) no Madison Square Garden. Luisa e Joe já cola",
+          "original": "E esse encontro aqui?! Luísa Sonza se encontrou com ninguém menos do que Joe Jonas pelas ruas de Nova York, neste domingo (13). A cantora está nos Estados Unidos e chegou a se apresentar ontem (12) no Madison Square Garden. Luísa e Joe já cola",
+          "fonte": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xcEVLYWJzYXNPWWVvS0Fib0NyMG4zVUNEYnNta0JuSUdDZmN4a2N5QVlncEVGVXFXY1V3X3RUenVjWEt2bUdBUjRPWEg1UmszZ0E?oc=5",
+          "quando": "2026-12-14T10:19:34+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Estacionamento dos Jonas Brothers",
+          "original": "Jonas Brothers Parking",
+          "fonte": "The Holland Sentinel",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeXBzT256SExucmpYb2NGeFJCNGRFNlljcmJoVTRiREo3RXdCYXE3dTlZSmJrMTNOVDhteVdGZGZXNkV4OUdnX3k2Zy1KU3JRNUN2TVMxYlFLa1lzSmNrV2FQT2l4OHU5TFdDc2FaeGpaZnhUUFo4RGl1NDVDRzI5bEpydW9DOTlyQ1N6UzNjV3BEbnc5cDVLWEJVbm1PcXBNWnBBUW1HLW5oOU90?oc=5",
+          "quando": "2026-12-13T22:05:43+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "25 estrelas do Disney Channel que se tornaram cantoras: Sabrina Carpenter, Olivia Rodrigo, Selena Gomez e mais",
+          "original": "25 Disney Channel Stars Who Became Singers: Sabrina Carpenter, Olivia Rodrigo, Selena Gomez and More",
+          "fonte": "Yahoo Lifestyle Canada",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5VNmVHWjA3WkstWkxrcURBbUNQRGY0NGdlTUFIaTRVelJfck54YkEzSURjS04xVGw0OVRlaUV0NDZWYkRnTlE5b2lsTHdKN3lmN3dNQlFkS0ZTM0h5T0kwVmNSeVBXOEctc3dHSW54VTJ4ZXJfeFg3c0pnai0?oc=5",
+          "quando": "2026-12-13T21:33:58+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Nick Jonas",
+      "itens": [
+        {
+          "titulo": "8 filmes e programas de Nick Jonas para assistir antes de ‘Jumanji: Open World’",
+          "original": "8 Nick Jonas Movies & Shows To Watch Before ‘Jumanji: Open World’",
+          "fonte": "JustWatch",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzTHotRlI4NWR5cnRkNVAwbXY0eDcwa0JDdmtxcWVSTXdwU3R4b2lfVnJUSDBoYWFFNXNSSDloaHVfR2hnckZPV1BIZ2hZdEd4NmJWSjlhVVJvbjg3SXU1UldoTWF6Zw?oc=5",
+          "quando": "2026-12-13T17:59:23+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Bon Jovi está voltando para casa, e outras estrelas de NJ têm grandes planos para 2027",
+          "original": "Bon Jovi is coming home, and other NJ stars have big 2027 plans",
+          "fonte": "Morris County NJ News | Daily Record",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNUpWellGeHJwWmtfdW0zbkhHell3ckdUN1loeWMycUhrbjNfWjRVMUx6Uk92X0xPOXhNdDVSNmdodjZ5YTVBTnFOT3lmOHVyS3RzSjQzRm9DRnJ2Q1N6aE9GNEF6RjI0OGRXdHliSm5zSnVNTHpWUDFRUXQ5dE9xS2FFdmZsMldoVDRDTkd4M1BvNEZzd0JUMUhjell5eUVMT1JBTkVTU2JTTVdxaklPRExINU5paURqV3c?oc=5",
+          "quando": "2026-12-14T10:48:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "E esse encontro aqui?! Luísa Sonza se encontrou com ninguém menos do que Joe Jonas pelas ruas de Nova York, neste domingo (13). A cantora está nos Estados Unidos e chegou a se apresentar ontem (12) no Madison Square Garden. Luisa e Joe já cola",
+          "original": "E esse encontro aqui?! Luísa Sonza se encontrou com ninguém menos do que Joe Jonas pelas ruas de Nova York, neste domingo (13). A cantora está nos Estados Unidos e chegou a se apresentar ontem (12) no Madison Square Garden. Luísa e Joe já cola",
+          "fonte": "Instagram",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xcEVLYWJzYXNPWWVvS0Fib0NyMG4zVUNEYnNta0JuSUdDZmN4a2N5QVlncEVGVXFXY1V3X3RUenVjWEt2bUdBUjRPWEg1UmszZ0E?oc=5",
+          "quando": "2026-12-14T10:19:34+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "25 estrelas do Disney Channel que se tornaram cantoras",
+          "original": "25 Disney Channel Stars Who Became Singers",
+          "fonte": "OK Magazine",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ka2xzbk40Y0xEOHMzeDZZVVVCRE5sV0lWRG1FbERqTjl0RHFHQ2g5a2JESzZPUG54eThlcHVLTEhETW55NE9SNklsMVRITU1mel9fRENLQjJFMDVSY2ZCOHNJS2NPakdNZm1jOHdPT0ROSkE?oc=5",
+          "quando": "2026-12-14T08:34:58+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Nick Jonas terá dupla função no ‘SNL’ como apresentador e convidado musical",
+          "original": "Nick Jonas will do double-duty on 'SNL' as host and musical guest",
+          "fonte": "Mashable",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GMmk5YWRONFNwcWFMTXlPb20zd2dwXy1WbEFsVVhRX3FMMlM3V1ZaWnZtNmpmMXZlMzd2cy1PV0JlY21GNktjX1JubG1hTVQzQlgxWERGc3M3R3ZRckt5MHBrMmNWXzIxUFE1ODd4NWpvSEs5VmRhRmNaSFp6Z2M?oc=5",
+          "quando": "2026-12-14T05:00:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Estacionamento dos Jonas Brothers",
+          "original": "Jonas Brothers Parking",
+          "fonte": "The Holland Sentinel",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeXBzT256SExucmpYb2NGeFJCNGRFNlljcmJoVTRiREo3RXdCYXE3dTlZSmJrMTNOVDhteVdGZGZXNkV4OUdnX3k2Zy1KU3JRNUN2TVMxYlFLa1lzSmNrV2FQT2l4OHU5TFdDc2FaeGpaZnhUUFo4RGl1NDVDRzI5bEpydW9DOTlyQ1N6UzNjV3BEbnc5cDVLWEJVbm1PcXBNWnBBUW1HLW5oOU90?oc=5",
+          "quando": "2026-12-13T22:05:43+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Conheça os 4 filhos de Lee Majors - incluindo o filho do ator que foi seu co-estrela de Six Million Dollar Man",
+          "original": "Meet Lee Majors' 4 children — including actor son who was his Six Million Dollar Man co-star",
+          "fonte": "HELLO!",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA5aW5zS3pqLXFXNEh0alJiYTV1T2NRZHBjZG5ncVpLcDE2OERfVXhUenY1RnYxSXQtYndnbng2aHJfMWl4UG9rN0JxQVRjUldRYWI0cHVLbWdHdEdiY1lNVnBYbzJac1JLa3o0X1VhaDhwaEwxV1MwRUpR?oc=5",
+          "quando": "2026-12-13T21:54:33+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "5 pares de amigos famosos que compartilham os mesmos ex-namorados",
+          "original": "5 Pairs Of Celeb Pals Who Share The Same Ex-Boyfriends",
+          "fonte": "Nicki Swift",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ25talRONTYtanlWWlhzSXlBMUpabmxSMDVXX19hNEtUNnRiaGU1T056VE9DMmgwc2NjR2ZpTHdweXJKNmVpU0NnZkxGbFU0QzR5Nko3WkJEUGV3V1Z0LUt5dGY4WkZyc0hidkR6aVNBS3haakJoSEUwOWFWVHI2Ug?oc=5",
+          "quando": "2026-12-13T14:00:00+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Joseph Quinn",
+      "itens": [
+        {
+          "titulo": "'Avengers: Doomsday' está quase chegando: tudo o que você precisa saber sobre o filme",
+          "original": "'Avengers: Doomsday' is almost here: Everything to know about the film",
+          "fonte": "6abc Philadelphia",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNldQc3VKYlBCMU9fWGxaLVpZUGlybjhFRW1mdlJUZlJJenZYSExUWEFFZC1iN3lTX29LXzdpOFJFTkRNckdPb1dyRmJiRGFtT2FFU21DTS1uTDlGdzBVbnRNdUJ6Q1pfenRrdVlHbFc4ZXk2SjZUaHJIWGJXb0Y3WDhoNzhobzFQQjdRRFp6SQ?oc=5",
+          "quando": "2026-12-14T11:13:31+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Preparando 'Vingadores: Dia do Juízo Final'? Tudo para saber sobre o elenco, história de fundo e visualização obrigatória",
+          "original": "'Avengers: Doomsday' prepping? Everything to know about the cast, backstory and required viewing",
+          "fonte": "Los Angeles Times",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQWRPNFJGQjJrOW1GakswY2dMMUlyY2huQ3lIUmZPUGc1TC1qc0xNLU8zb1k4dnplT0xmT1dTYWJaOWVlUGd3MUY4TXU2cVhZSmZ4cFFoZUQyb2k1OElXWUU5SVV6TFVPQlVDYUJxZTc1am1xRUttQ3hDSzlHeDhuN001czRQMzMwcGRMdXZ6RUNYbUdtdVhlUWVLTlp1YUtSWm9HaXlPVWprZlljMTVtZURkck90X1pXY2N6RXRqWDVhZlpsU0pZclVTbWVCZ3B4Tnc?oc=5",
+          "quando": "2026-12-14T11:00:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Vingadores: Tempo de execução do Juízo Final: Joe Russo diz 2,5 horas",
+          "original": "Avengers: Doomsday Runtime: Joe Russo Says 2.5 Hours",
+          "fonte": "Techloy",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mci10OXB6VTZSaENOcVBJelNKSUtLaXF1bGFkR1o2ZHFZakJxSEtDUGxjcUZjcXdVZTJkd0p5OHVtV1hlekE4Y3lYOTRLajUzakVWdFFCZ2czSVVnQ1YtNHRCSFpuWURtbHdXeQ?oc=5",
+          "quando": "2026-12-14T10:13:26+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Vingadores: Doomsday estreia hoje à noite, e Robert Downey Jr. é o vilão desta vez",
+          "original": "Avengers: Doomsday Premieres Tonight, and Robert Downey Jr. Is the Villain This Time",
+          "fonte": "Vocal",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ0hlNG8tdVdNUG52SGhxRjFDd2JNcVo3LWZRNnpYbXplSUwxek1aZVNuTGQ3cnlVdEQ4NU4xZXRveDZmZ0taWDY2ZlBKc19tQzZxX3dSWVdwNlZYTkFSYlc1RW1obU1GMGxMNElqY09DS1cwMm5UV200dGd5eVJrT24yRldXYVNjM3NtVGhUQlRTQVI1WHlHM1lRX3lYNnc3dUhhNVltS3B2Qkk?oc=5",
+          "quando": "2026-12-14T09:53:51+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Do Quarteto Fantástico para Loki – Tudo o que você precisa saber antes de assistir Vingadores: Dia do Juízo Final",
+          "original": "The Fantastic Four to Loki - Everything You Need to Know Before Watching Avengers: Doomsday",
+          "fonte": "MensXP",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQY2xhVDdhZnVTbHdERWRXZlk4RzI0ZHpENGlObS0yeVRaVDNLM0F2MzQ1Y2tLLWZvTVdhNnJGNjRCbURNSkVEbEhzLWt5TXRkZHJ1UFhpNkhMX0hCX2dWcGsxbDlpMUl6dVhzNldGay1oN2Q5OVFXZ1RoZ2t3OFdIOXB5RHdEOEZPYXA2SWJ5YTJzWGp5NGpJZE8tOS1Xc1hhQXJfLXN1UFUzX2ZCWHpOSGdJSlFwcFhTMjJOZ1Y4WVVWdk9aRkNEcGgyRWhSSEZKNVBWZ0JId0EtNGY3N2NUb3JrcTJENk9BV2xFMdIB8gFBVV95cUxNVUNOb1ZuN0JoWlpYM1N6empNOEN0bGxMT1gtT2lNd3Q1VDVWWjVLc0g0Z0dVbEkwLXlGOHpFUFpDUUlUclJybEsxam93azd0VWdCLWtMaE43MU5pcW9TVkhKc0sySFhxTmVsRVdlSmhaUjYtVWF2aW15aG84LVloR3pLSzRvS2ZjTkszOG5tYnhIb3lyRi00eTJCei05bVd6Q0dFQ0pidUNuZEtSbnJORDBDYk1QdUFDVEluQ2JjZ3JuclRjMTJwZGxWOGF3S0tJcVBSbmVZRUpYRW1oQ3ZORkJXd2RPWEtWZHhJdU4zU0VFZw?oc=5",
+          "quando": "2026-12-14T08:58:26+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Do Homem de Ferro ao Doutor Destino: os atores que interpretaram dois personagens diferentes da Marvel",
+          "original": "From Iron Man To Doctor Doom: The Actors Who Played Two Different Marvel Characters",
+          "fonte": "Esquire India",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZE1XSWI5WVZBRU9JczBlS1pkMmVFWUU2d3puTEk3YmNHUW9vdDhPQnFSVkNpVHlRaDdyWUpkdFdjNkF3ekFTeDRRazVrTDc5LXBtTHloejFMamFVdkpveFhOMGVkMlRDSmhhdGpEc3BRV3NZNlFfX3d5RzRsZ3ZJWUJLNmQxR1gxSVEwc2VTTm0wQldaNGl4ZWhFdS0yYzllUTlLSXQzLVlxQUVyd3gxZzVWQjl6dzdaV0NoSktCaVliZ29sNWpwVl9qM2xpTFZhX0lMWm9PWDDSAeYBQVVfeXFMTzJ5UmtmNk5sWVJtWS1tYW5LMmlYVEpoWTNvbThHaWJLaHljLUd4ZldHYVV1Ym9hVlRyVTRNd1pGakptcUlaOVVlSkhhSjAxR3A4NWhSc2I5S04tUFA5cVhFZm1JSWM5OXBFdlFiQ2VDRmtsQ3VhUFlIZ1o5VzNpTXdycUxJMHRhS2R1dWE1NXZQdEpnMm50WG50dmdTUEUtejJIcEsyd3owd1NETXAwWVBwSEFjd2hFZFJWeU5uc3JVTkIzOEZhZjdHX1N5Wnh2ZXBhZXVzNDZSdWwzNHg5V3FSZVdObGc?oc=5",
+          "quando": "2026-12-14T08:42:36+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Por que o ator de 'The Last of Us' Pedro Pascal foi direto para Vanessa Kirby no stream de Kai Cenat?",
+          "original": "Why did 'The Last of Us' actor Pedro Pascal bolt straight for Vanessa Kirby on Kai Cenat's stream?",
+          "fonte": "Film Daily",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdHU5YTBkb0FPWjQ3S3pLcHFfVnJIRHN1SXhOX1ZZdmRoSTJUN3I0MTl0WVRyVi1qTnU1aHp5SnBHeGtyOU9QNkxmZzBOc0FQU3hnS0JWc0dOeVVNRmdadnJQTlQ4TVpiQUJFNVNnRGNZanlhcml1TGJTdl9pYWpfUU01b2hhYUtCX2lOOVpvMGhaQk9hemtGdnhrNkVneG4wYVJMOWh6aGxFLTdoUmUxdWlSczlNeGVrdXlaTFJn?oc=5",
+          "quando": "2026-12-13T20:01:48+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Magneto enfrenta Doutor Destino em novo clipe de Vingadores",
+          "original": null,
+          "fonte": "Critical Hits",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNYkNQVGw5aHlmNEIzMU9mWW0yNlJ5Y3ZhVUhSckZRUjh4VXFyblBQdHBpUlN3ZFVHUjZpamJ3U3phUjJ4bW00bjZsd1c5amxmbWZGWXpVdWk3YUdRUUsxUlVTS3JLVG5MdXE2WmtEMkRpVzAzdXp3TlR0OFl5Q2NHVktaam1BaGRSVnQ1RGRHUTVnYjB6QTFrZzBSLUlKRU9raHc?oc=5",
+          "quando": "2026-12-13T19:09:46+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Jamie Campbell Bower",
+      "itens": [
+        {
+          "titulo": "Chrissy Teigen retribui no evento de férias Baby2Baby em Los Angeles, além de Kate Mara, Rumer Willis e mais",
+          "original": "Chrissy Teigen Gives Back at Baby2Baby Holiday Event in L.A., Plus Kate Mara, Rumer Willis and More",
+          "fonte": "People.com",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdFo2eTZVX0Vid2xwZzBnRmRPYUJGbUNESVNiM0tCU2k2UEdOOHJjRU4tN0g3Vkp5V2NtY0YwZElMaHB2bGttNlFGN0lkZUZ0UHd3RWFRYUk3REltY0tfNDRWYTdHcmd6NjdqLWtZVDQ4UUVKVDJnMGF3TlpxcG54Y0ViWGRPTUNEWGVNVUZiZXhyUy0zN2xWNktwREl0dkE?oc=5",
+          "quando": "2026-12-14T11:00:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Estrelas de Hollywood, super-heróis e Godzilla atraem multidões para a Tokyo Comic Con",
+          "original": "Hollywood stars, superheroes and Godzilla draw crowds to Tokyo Comic Con",
+          "fonte": "Stars and Stripes",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdkN2WDFHdWU1YS1hbEo0TVpnYUdYOW40VmtZRi1vOXZFdmFDTW51am5pMWdMNjAtdkJCbUZlOHd2TFRYWjNKdTRfamdvV2VoMnV6bXJwY2M4RFp6TjBiNmhfMzlJTnFsMlo4RHg5NEJWcVQ5VGtCZnhXV082TWExcEhjVmsxWjBDVndXS1BwdHdZdUlUbE9VNVFfd0VZM3pRSzY5MnFBSQ?oc=5",
+          "quando": "2026-12-14T08:24:26+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Elenco da 5ª temporada de Stranger Things: Quem interpreta quem na temporada final",
+          "original": "Stranger Things Season 5 Cast: Who Plays Who in the Final Season",
+          "fonte": "Digital Boom",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5oVk9FVldCS204aktjenpKTEEtZWdXLXJITDVWTFpJQWx1VHc4Y0s4bnBEU0t6XzktQVN6U01EcUdpaHFnN1Ixc3FfVlVZcEp3amxNaTJWWFdYS21fM1FIVW5Ta1NjaUhfS3I4WG5fcFQ?oc=5",
+          "quando": "2026-12-13T22:41:20+00:00",
+          "evento": false
+        }
+      ]
+    }
+  ]
+}
