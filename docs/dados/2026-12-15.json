@@ -1,0 +1,432 @@
+{
+  "data": "2026-12-15",
+  "famosos": [
+    {
+      "nome": "Harry Styles",
+      "itens": [
+        {
+          "titulo": "Festival de Cinema de Veneza: é o dia de Harry Styles",
+          "original": "Venice Film Festival, it's Harry Styles day",
+          "fonte": "L'Unione Sarda",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTEE5Q0hra2pKSDNvRHlvYlBRZ2VNZFhlUmhtQUk4VTZXLWZYeVktX2RKYmEzY0tfV1AwZFZMZnRudnpfcWRmanlUalgyeWpQVm1GUzN4UmJ2U184UzRkMkVnNF9PQ0ctYnBJa1BWV2xweXltMkh6SUhxWWF3OFlxUGh6am0yeThlT0FTVi14T1VXSTQ2aUlpU2c1OWdXbk14TzlBZXdtZkJGUjhZVHBSbW1fONIBswFBVV95cUxQTEE5Q0hra2pKSDNvRHlvYlBRZ2VNZFhlUmhtQUk4VTZXLWZYeVktX2RKYmEzY0tfV1AwZFZMZnRudnpfcWRmanlUalgyeWpQVm1GUzN4UmJ2U184UzRkMkVnNF9PQ0ctYnBJa1BWV2xweXltMkh6SUhxWWF3OFlxUGh6am0yeThlT0FTVi14T1VXSTQ2aUlpU2c1OWdXbk14TzlBZXdtZkJGUjhZVHBSbW1fOA?oc=5",
+          "quando": "2026-12-15T07:21:05+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Vídeo do show de Harry Styles em Sydney: Sign of the Times",
+          "original": "Harry Styles Sydney concert video: Sign of the Times",
+          "fonte": "Secret Sydney",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTGdjODRYYjJfNVFTbzQ2dmZYRWhNZ3BXUUtaRnZxcWI5VENvZmhJcmtFS2E4UGJwN3JGMkJGR0h6b0dIOGp3M1FyQk5YaFIyaTZ1TWpQUkl2a2dDd0tFWmlMWElpMmNzdVc4QkZyQmUxRHY4d0pZTG9Fd2lJY3RfVWN4VQ?oc=5",
+          "quando": "2026-12-15T02:10:49+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Fãs de Sydney ficam furiosos depois que ingressos de US$ 500 para o show de Harry Styles são rebaixados",
+          "original": "Sydney fans furious after $500 Harry Styles tickets downgraded",
+          "fonte": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZmRZWjlVM2pJR3I4SUoxRU9wdU05UU1BbTExVUUtcV9RRUMtZ1JMS3BJbzBNcUs2c3NkTnU4VnlESjlOYWVmcGF2VXppTjVIM0FIRV90TzlWN212TUpSMXJZMTFxaUlGQXM2RE9jb1M0N25vZXZDSVNzX3VjNjRrSjJ3UE45T1J5UFZJdU1OY3JGLXN6SkRScTdJRTEwcDk3TkRiYnZDV0pGcUZmdUZmNnB1cGNyX3dMQWJz?oc=5",
+          "quando": "2026-12-14T22:55:39+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "As irmãs Womack agendam turnê como headliners para 2027 antes de cinco shows em estádios com Harry Styles",
+          "original": "The Womack Sisters Set 2027 Headline Tour Before Five Harry Styles Stadium Dates",
+          "fonte": "TicketNews",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWGk5Smhqc24ycjhkemcxLW05UkNMellONzc5Ri1nQnJNaFN2WldrV053R0tjenRZNURKTzV6YldxOEZjdmYtTi1mcnpPN2FEVVZnNzJwM0UteVFpanRBTlByVVVfa3ZTSkhlM3FOWi1SQ2RvUEVDcWdzOVdaeU56ZVZFcFJaNm5n?oc=5",
+          "quando": "2026-12-14T20:38:39+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Google Trends 2026: filmes, séries e shows mais buscados no País",
+          "original": null,
+          "fonte": "Agora RN",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBpTWVfMWN6eHg3UFdnM1pkalVBNmdkSy1pMHpYd2pWVFlZOFdmTWtrSWtMQXdvVHRIQV9aMlVQcFl5UjBPTGl3UnJVNTNRcTN6aXF2ejB5XzBPeHFUWjNrZ3JxVXY0NFYxUG8wX2NqUGxJeHlkVnNaZ3Vn?oc=5",
+          "quando": "2026-12-14T20:30:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Vídeo \"Fine Line\" de Harry Styles se torna seu álbum mais ouvido no Spotify - ABC News",
+          "original": "Video Harry Styles’ ‘Fine Line’ becomes his most-streamed album on Spotify - ABC News",
+          "fonte": "ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JSHYxd3k1bW83X0FxeW1hZTdaTTg4MktwSnA0UzRySzdlM1B6Rkxqb0lZY2hiWjBwMmpMSHZqeEx4dDRCN0VTZlpBdFU?oc=5",
+          "quando": "2026-12-14T17:54:18+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Harry Styles está dando aos fãs um show que é tudo menos pequeno",
+          "original": "Harry Styles Is Giving Fans a Show That’s Anything But Small",
+          "fonte": "Instinct Magazine",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBJMVNvcTk3OUxialU0UHVKc1ctY25pdWFGbmZjV3N1MjRTMmZnNEp2S3dpWEtMdWNETmRjU2xTMXdqU0h2UVNRZTh0SVUxM1FvUlk3T2N2TUNqT3BZN0JfU3huQmh2RmhUMW5DZW9rM3hLZTJt?oc=5",
+          "quando": "2026-12-14T17:44:42+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "BTS desbanca Bruno Mars e lidera ranking bilionário de shows em 2026",
+          "original": null,
+          "fonte": "Nave Criativa",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMW5STEp4S0w4TVhocFFPNzVYSlVfUXhKZzh6cFBRX2tMT0xxc1FteHFpUVFBZ2h1NElsVzk2YThfOGJ5WVhzTUZKQm9malNGVHdiOHdHakNoeTQ2aThXNDk4WXQ5N1RVRFN3eGh4aEQ2SFNLd0FYZU1WdXdHbzFhNWJ2bkRIdmJ5NWZ0VzZwZ2NMRUNoTU1DRzJpU091REE?oc=5",
+          "quando": "2026-12-14T15:58:45+00:00",
+          "evento": true
+        }
+      ]
+    },
+    {
+      "nome": "Jonas Brothers",
+      "itens": [
+        {
+          "titulo": "Mari Pepin se apresenta com Joe Jonas no show dos Jonas Brothers — Veja o vídeo!",
+          "original": "Mari Pepin Performs with Joe Jonas at Jonas Brothers Concert — See the Video!",
+          "fonte": "Bachelor Nation",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNlNDdENxU2V3Q0F5eUxKYTlBcGxXTUlmNnZTeDY3aDdEY2htVEZ3SGx3YmwzRFJfQVdyWkd1UHEyaHVwVFRXeG9vYmUzazB5c2tFUm50ei1HUlJ0UlE2Y01hVG94QUpwSDRlNXZFdi04TkpFalZoOHpBQ25ZQTNfRzMyRmhrMk5rbTN0LXBxNFlnOExMcmNQX2FHNS1KQ18yNTJuUWtxdXY1UWxkMHdDanQwVQ?oc=5",
+          "quando": "2026-12-14T23:46:45+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "\"The Voice: Celebrity\" estreia em 1º de fevereiro com Taye Diggs, Bella Poarch, Joey Lawrence e mais 15 estrelas",
+          "original": "‘The Voice: Celebrity’ sets Feb. 1 premiere with Taye Diggs, Bella Poarch, Joey Lawrence, and 15 more stars",
+          "fonte": "Gold Derby",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbm5iR2NIdFhQTHBOQzJ2TmJBYjFHUkVtZWw4dDBlWERwYXRXV1FLdnRzMzZSc1JBX2xILU5KT1ZFcVBsSWNVSGNlbEktM2hzdXlvS1VYRjV6emU0NHVlS1lHVVhFcmRrdUcyME1oWmZ0d2F4d0lmYnZ2aTd2ZVhoVkM4ZEY5bXNzS1pVUzV6cDhHeDVRbk4wNGN4eFJxMklUSUlB?oc=5",
+          "quando": "2026-12-14T13:45:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "IHeartRadio Jingle Ball 2026 – Washington, D.C. – Chegadas",
+          "original": "2026 IHeartRadio Jingle Ball - Washington, D.C. - Arrivals",
+          "fonte": "Rutland Herald",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUW9CbG1HcWVCYVFmbmQ2S3Ftd1hZb19UTWJ2RzhPeDd0emNlby1leE5jcHVFRDgtMmdDQmFWTjY5RmhWTU5TcHY4eTdfc2F1c3JjeG84TmFaclNELXh4dTd3bUdaS2pMNGNBdmpRSW1ES1NWZzJRNy1SQkVFVm1XbkxYNS1rajY5UVVYRk4ydVVGSHRoNGZhSlc4RXJXZS1FaDBrT2hUaFdLVWFZVm1vcXZwZUZNZWhTcmh2WjJia184RkQ5bVVqQ0VBYjZMUW0xSVFmRGFoVW96aTdjRG00?oc=5",
+          "quando": "2026-12-15T03:08:45+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Os Righteous Brothers querem você no novo videoclipe deles",
+          "original": "The Righteous Brothers want you in their new music video",
+          "fonte": "AOL.com",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPODBIbDY1NDJxMlZyaHlmbVZUdFNMVWlMbVZqbW9CMlVwOURvemtsR0d2SzhqTTNQMG8wcDZYbHozR3NoRGdIcnJnLWJyd1VBRFhxMWg5Ynpua25EN3lkT0F0Y0lHMDNuanZsWlVRNDUwb0RsYlpSY0djbkExUFd1cU16Y2N4Zw?oc=5",
+          "quando": "2026-12-15T00:17:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Eu não esperava que Joe Jonas sugerisse uma sequência de \"De Caso com o Acaso\" para Vince Vaughn (mas gostei da ideia dele)",
+          "original": "I Didn’t Expect Joe Jonas To Pitch A Wedding Crashers Sequel To Vince Vaughn (But I Dig His Idea)",
+          "fonte": "Cinemablend",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOS1Oa0V5VEJRMHQ4LURXSkd0cFpZbDlUWERtcHlZZVFWMTFxaDFsdndWLWJQSm9pTjdfbnBlbldIQ1hBTDFTR3N3el9XRTdMX2V4ZGF0R3NsVEVzdzM0NWN4VDJWMWtlclBaMW4yc0NqVjhDUmUtakNlR0p4MHZtbVJMdFVCU0I2M3ZHblVtbUw3ajgxZGdBZ3dxMnMtbXRSRExQNQ?oc=5",
+          "quando": "2026-12-15T00:09:29+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Power Ballad",
+          "original": null,
+          "fonte": "Vocal",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IaU0wRUkyOWVTTGVXajh4QnFkaGhjTFVTaFRoVDFDOXQtczhDNjJmN0xZR2JTRWVKUzJiZU9kbWRvUTdSSF9ORVh2ellCQ2s?oc=5",
+          "quando": "2026-12-14T22:33:11+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Ricky Martin vai se apresentar no primeiro jogo da temporada regular da NFL no Rio",
+          "original": "Ricky Martin Set to Perform at NFL’s First Regular-Season Game in Rio",
+          "fonte": "TicketNews",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeW1qUXdLQ1V4NVRnX3FxdnJ4emtYNWx3eldVT0hKLUJkM3Fody1HcmJOT21hdFZXa2VGaWRmd2JmUDItQzR1VG5HYjJlLXUyUlZMM05QQVdNVXJpSGNsUHBfOW9wOXo5Mkd4SWVjSjZSeVNJWmk4dVA2dE5CNjhMcUdIQm1saE1fRU5RYzRQc1NJTW0zYmpkZzliTk5Ub0doNENwQ3ZBbw?oc=5",
+          "quando": "2026-12-14T20:38:31+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "As 10 turnês pop com maior arrecadação do ano",
+          "original": "Top 10 Highest Grossing Pop Tours of the Year",
+          "fonte": "Billboard",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBZUzlnekdEVGszaUVKWWxndUpYUDZaRkdkMld0ZEE2bmUybDExTEFIMHRwTHBPQXNKQkVUdG02NmxpMU9DRm5zQjMxYVQwMGtZSGJEbVU4RXBoWHRvQUdnUHM4SUI?oc=5",
+          "quando": "2026-12-14T19:09:27+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Kevin Jonas",
+      "itens": [
+        {
+          "titulo": "IHeartRadio Jingle Ball 2026 - Washington, D.C. - Chegadas",
+          "original": "2026 IHeartRadio Jingle Ball - Washington, D.C. - Arrivals",
+          "fonte": "Rutland Herald",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUW9CbG1HcWVCYVFmbmQ2S3Ftd1hZb19UTWJ2RzhPeDd0emNlby1leE5jcHVFRDgtMmdDQmFWTjY5RmhWTU5TcHY4eTdfc2F1c3JjeG84TmFaclNELXh4dTd3bUdaS2pMNGNBdmpRSW1ES1NWZzJRNy1SQkVFVm1XbkxYNS1rajY5UVVYRk4ydVVGSHRoNGZhSlc4RXJXZS1FaDBrT2hUaFdLVWFZVm1vcXZwZUZNZWhTcmh2WjJia184RkQ5bVVqQ0VBYjZMUW0xSVFmRGFoVW96aTdjRG00?oc=5",
+          "quando": "2026-12-15T03:08:45+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Bon Jovi está voltando para casa, e outras estrelas de Nova Jersey têm grandes planos para 2027",
+          "original": "Bon Jovi is coming home, and other NJ stars have big 2027 plans",
+          "fonte": "Press of Atlantic City",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaDdydXBOc2taemkxN2hDOHQ1VVBELVRiZWo5Nl9uZzh1RHBJR2NfeDRwSzZBV3NwaVBRMHpiNEpsUUY2SlZCWE53SzZrNE92dzZfd0ZlTjRzUXRXM05PNGNWTE1GRE9MR19qRmpoV1BDQjc2WVNJaXZ1RnpURGdxNmRHSlFweEI4OEhqaTdnNVNaNHR1amdn?oc=5",
+          "quando": "2026-12-14T13:00:00+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Joe Jonas",
+      "itens": [
+        {
+          "titulo": "Mari Pepin se apresenta com Joe Jonas no show dos Jonas Brothers — Veja o vídeo!",
+          "original": "Mari Pepin Performs with Joe Jonas at Jonas Brothers Concert — See the Video!",
+          "fonte": "Bachelor Nation",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNlNDdENxU2V3Q0F5eUxKYTlBcGxXTUlmNnZTeDY3aDdEY2htVEZ3SGx3YmwzRFJfQVdyWkd1UHEyaHVwVFRXeG9vYmUzazB5c2tFUm50ei1HUlJ0UlE2Y01hVG94QUpwSDRlNXZFdi04TkpFalZoOHpBQ25ZQTNfRzMyRmhrMk5rbTN0LXBxNFlnOExMcmNQX2FHNS1KQ18yNTJuUWtxdXY1UWxkMHdDanQwVQ?oc=5",
+          "quando": "2026-12-14T23:46:45+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Quem está no The Voice: Celebrity? Os 18 participantes, os técnicos e a estreia em 1º de fevereiro",
+          "original": "Who is on The Voice: Celebrity? The 18 contestants, the coaches and the February 1 premiere",
+          "fonte": "Nacionale",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdG1oNGk5OXUzbnl6UlhqMHdjRHpVTmprbktyS1h6UWFSRThPU2JZM08wSG14c2gtVHBuTFIwQ3ZFekFoWUNnS0g0TzZCUFNydXBpYmJ6eTRtd0JzbXRaeDFfZmdpWnNwRWp5Wm9BbC1Yd1JOYWQtYjA3TDlfM2s0V3lEQlBYd2JTRkFLOENtaGFUUFc0Y3BVR3lQTU01U3IydlNEbVpxOUhJbkIyeTRFNg?oc=5",
+          "quando": "2026-12-14T23:27:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Foi revelada a data de estreia de The Voice: Celebrity (DETALHES)",
+          "original": "The Voice: Celebrity's Premiere Date Has Been Revealed (DETAILS)",
+          "fonte": "NBC TV",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOLVBPVnlMdjdzbHd0VXNIbjZUY21OOGIzUUJ6eGxxV1dIcFliOEFaREwxTmRla2hXOHNVemZsQTlNSkg2RkEyXzFUaWd3N3lFRDUwSG93bWZSVjJFeUF0dzNXRGlvU1l6MTlrSnFTU2pOdkJfcHNKdlhXYl9NakpkbA?oc=5",
+          "quando": "2026-12-14T15:58:58+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "\"The Voice: Celebrity\" marca estreia para fevereiro na NBC e revela 18 participantes",
+          "original": "‘The Voice: Celebrity’ Locks February Premiere on NBC, Reveals 18 Contestants",
+          "fonte": "Yahoo News UK",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbmRUVzJVVVNGV2thVDhqQm5vN0JtbWNUTHhwYk5rY2FLRURFUkZvTjZLN3l5QVQ0Ui1OVTF2bDdPczZEc0F0c0pOQkxQUXY4T2lMaVZHZHlfbkpxYk5hYXhRSzJTN183VWUwTGMzdXgtUmNEVW5mbWMwYU94SF9qaE0yOTNsUzA?oc=5",
+          "quando": "2026-12-14T13:45:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "\"The Voice: Celebrity\" estreia em 1º de fevereiro com Taye Diggs, Bella Poarch, Joey Lawrence e mais 15 estrelas",
+          "original": "‘The Voice: Celebrity’ sets Feb. 1 premiere with Taye Diggs, Bella Poarch, Joey Lawrence, and 15 more stars",
+          "fonte": "Gold Derby",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbm5iR2NIdFhQTHBOQzJ2TmJBYjFHUkVtZWw4dDBlWERwYXRXV1FLdnRzMzZSc1JBX2xILU5KT1ZFcVBsSWNVSGNlbEktM2hzdXlvS1VYRjV6emU0NHVlS1lHVVhFcmRrdUcyME1oWmZ0d2F4d0lmYnZ2aTd2ZVhoVkM4ZEY5bXNzS1pVUzV6cDhHeDVRbk4wNGN4eFJxMklUSUlB?oc=5",
+          "quando": "2026-12-14T13:45:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Final de The Voice 30 gera polêmica e divide opiniões dos fãs",
+          "original": null,
+          "fonte": "www.bra1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR1YzR1V0X0VZSVRWLURDck5UVzZvSUpqeFBwYko1UEpxMDE3UGw0UTBuX3NmZXdJejVQd3paY1h5ZDJSR2ZHQ295cmphbWM5c3lhR1dQU2pvZEpLNzFicVp2alpEdnJpNXA5cFdtR2s3cVdZc0dkMVl5TVVZdXJJLVFRdEN0bGdfV3lNa19IaDQxQkd1MVpLeDhBT3BEeVQtejNr?oc=5",
+          "quando": "2026-12-15T10:06:25+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "O The Voice dos EUA revela o elenco do spin-off de celebridades, que inclui Rumer Willis, Jesse Solomon e Candiace Dillard Bassett",
+          "original": "The Voice US unveils celebrity spin-off line-up featuring Rumer Willis, Jesse Solomon and Candiace Dillard Bassett",
+          "fonte": "www.chattr.com.au",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZ21JZnZEdlppM2UzTkNrdnZLQkNwaklUVV9lQ0VSZTJmTDU3R0VhUjh3YldjOUdrTXhEbWNPMklHVmM5bGNzbTVJS21sUmRWQnd2dFAyOGtDU3lzSVBfUERJM1NMMHRucG9HS3pybm5LWE1ZelM0bmNoLTVndGZ2OEFQTkZqRlNLSjZlV1Z0NmxTY3V5MGx2a3RFOGNOZ0dCQzFzS1h1LXlSRlNhcXhXbHVIYzg?oc=5",
+          "quando": "2026-12-15T08:03:27+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Riley Green já está voltando ao The Voice após a vitória de Joe Henley: conheça os 18 participantes famosos que competirão em 2027",
+          "original": "Riley Green Already Returning to The Voice After Joe Henley’s Victory: Meet the 18 Celebrity Contestants Competing in 2027",
+          "fonte": "JubileeCast",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNa04tMWEyUW5kQ01nTEk5ck03eFMyZjZpN3NFTzM0SHRfbFR3b3RKU2xXTFNZSlZyMTA0ZV95WU9xMzZIRVhNRGVzYmtoRGFWM2VnZXFiYUdRU09JMm16SWtNS1Z4REJ0czh5LXBuN1dSdWJLVU1Jb2NzNlVJVDJRWTFVeWo1cWxhNExXVkVGU2trUGlfU1d3MDE5QU5icTJPeGN3ZlJ5UmpfemtFdG8yMjZrQU1OMTc3SjY0bVFWQ3E0M1ZwV0NyVENiUklBTUVMUWpaLTJmd2JZb3JDeDRsYjhkN1ZNOVZQMkU4eUZUMDRyd0VWaVA5Z0pDa3d1MEFJZjU4eXI2X1c?oc=5",
+          "quando": "2026-12-15T07:11:00+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Nick Jonas",
+      "itens": [
+        {
+          "titulo": "\"The Voice: Celebrity\" estreia em 1º de fevereiro com Taye Diggs, Bella Poarch, Joey Lawrence e mais 15 estrelas",
+          "original": "‘The Voice: Celebrity’ sets Feb. 1 premiere with Taye Diggs, Bella Poarch, Joey Lawrence, and 15 more stars",
+          "fonte": "Gold Derby",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbm5iR2NIdFhQTHBOQzJ2TmJBYjFHUkVtZWw4dDBlWERwYXRXV1FLdnRzMzZSc1JBX2xILU5KT1ZFcVBsSWNVSGNlbEktM2hzdXlvS1VYRjV6emU0NHVlS1lHVVhFcmRrdUcyME1oWmZ0d2F4d0lmYnZ2aTd2ZVhoVkM4ZEY5bXNzS1pVUzV6cDhHeDVRbk4wNGN4eFJxMklUSUlB?oc=5",
+          "quando": "2026-12-14T13:45:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Mahesh Babu diz que S. S. Rajamouli está levando Varanasi muito além de RRR",
+          "original": "Mahesh Babu says SS Rajamouli is taking Varanasi far beyond RRR",
+          "fonte": "Cinema Express",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZGhoQTFzVTZBUVY0TmNnQkkxZXRuV1ZyT2FYdXRzRVl4Z0N2ZXRsZmVuX0hZT3oxZjZYWmRuQ0h1d1VMVnpmWU9UX2pvWHB2bFpVbEZMZ21NVVhBMnBuUnN4aGtOLVo4ZHpFTWFfMDd3U0pxU3NHMjk4dkdjeVBMRkpPX1RFWkpyYWFBX1pGcmxBQVlrWUp0Wm1tQXhaLVRDbC01Rzd4cFpIVkFCN0NHZ1gxZmRxQ3J10gHGAUFVX3lxTE1FM3VXemIzV0lteTExbExQeTdXV2Z6cUxiek5oc01Nb2RiTVE1am5wbko1TGpSNjQ5bHhKQlJNcmgtQzlPYXNGTGgxUm5RbkdtLTZHNXdBNktaNHQ4V3BkTTBneHVTUW5MSjhHTXB3SnNIemhYUlVPbjRtZWdWeW5oT0d2RG0ydkptdmotTXBZR3Q4NVVXN0lGQkJfTHR1MkFfMjFqX1RKc3Vzc0cta015bmJuWHo3d3pRVXFob0VBaFgwWnFQZw?oc=5",
+          "quando": "2026-12-15T06:42:21+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Tove Lo",
+          "original": null,
+          "fonte": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVWJyYTJFQzdWU3ROMVRwN2w3Ry1EYzVkRjNzcWpXeENWUUtMV2YyMXpHbjJoNXJMUlk0OUZ2MHp2WkFLSDY0S29ObEsxUWZjczFpQXkzWU5kdENvZ1UwTmJSblhTV3BqYi1McU9aeEJPYnBPYnNxTk9Kdmg5TTRpMDF3?oc=5",
+          "quando": "2026-12-15T04:59:50+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "The Only Recap You Need Before Jumanji: Open World",
+          "original": null,
+          "fonte": "Itamaraju Notícias",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQakwteklFaHFqOWlnUVU3bEk4dDhWZ29fN2YtRlRQNnRLeHJJNlU4WTc3bER2OWhQN0tGUWtmVmxLdUltQkVENUxMWm1zUm5WSDN5aGJDNGlBbHFKRWZQTzFUbjZFc0gwNjRHTDZBdkRDbGtPc3I5VVhiV19lYTRuZWxFeU1OcENRY2FlWjJyTkZXOWNBbnRPdjZlMkN6dVltMVpVbnhrR04tazU3?oc=5",
+          "quando": "2026-12-15T04:19:04+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "IHeartRadio Jingle Ball 2026 - Washington, D.C. - Chegadas",
+          "original": "2026 IHeartRadio Jingle Ball - Washington, D.C. - Arrivals",
+          "fonte": "Rutland Herald",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNUW9CbG1HcWVCYVFmbmQ2S3Ftd1hZb19UTWJ2RzhPeDd0emNlby1leE5jcHVFRDgtMmdDQmFWTjY5RmhWTU5TcHY4eTdfc2F1c3JjeG84TmFaclNELXh4dTd3bUdaS2pMNGNBdmpRSW1ES1NWZzJRNy1SQkVFVm1XbkxYNS1rajY5UVVYRk4ydVVGSHRoNGZhSlc4RXJXZS1FaDBrT2hUaFdLVWFZVm1vcXZwZUZNZWhTcmh2WjJia184RkQ5bVVqQ0VBYjZMUW0xSVFmRGFoVW96aTdjRG00?oc=5",
+          "quando": "2026-12-15T03:08:45+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Quem é seu favorito para vencer a primeira edição de celebridades do The Voice?",
+          "original": "Who’s Your Early Favorite to Win The Voice’s First-Ever Celebrity Edition?",
+          "fonte": "Soaps.com",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1pNzJZX09SbkcyUzQyLWJkMlVvS3NYcnhHMUFWVDVfQ1J2RS1rR0xVNTZvcXVuT2RNUndDZ0ZLbGhzM3FmeUdHMWl3ZVJjYk9pcWhVR00yVldsV085enFRUzFCYks3cTFleDdKSGRaeWI3TDI3S3gtcDhFUG5FZnc?oc=5",
+          "quando": "2026-12-15T02:52:38+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Power Ballad",
+          "original": null,
+          "fonte": "Vocal",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IaU0wRUkyOWVTTGVXajh4QnFkaGhjTFVTaFRoVDFDOXQtczhDNjJmN0xZR2JTRWVKUzJiZU9kbWRvUTdSSF9ORVh2ellCQ2s?oc=5",
+          "quando": "2026-12-14T22:33:11+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "TVI Pass está a oferecer bilhetes duplos para a antestreia de \"Jumanji: Mundo Aberto\" - Notícias de hoje",
+          "original": null,
+          "fonte": "Notícias de hoje - IOL",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ1NJWkVwVVBRMUJqenZVdXhjcl9lZlc3aHNGZ0hCYVpBNExrelo5QTE0N1J6cG12U3pWa19Fcno3SWYtdDU5MlFhREY0eldjbHl0QXl6bnE4RVhxczZLSjJiS0tSQmt2cHNtU0hUMmIyVDRGaTB3S1RPN1c4R2Q0WGRTLThMeWFvcF8wOEM4R1lYWmJwc0NiQUtIM1Rnam5zRTNKZlFHWmtPRkFCWW52MTZLbjNxakFjM0tYUmtEN3hoT0FxLTdJQnNaRQ?oc=5",
+          "quando": "2026-12-14T16:29:00+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Joseph Quinn",
+      "itens": [
+        {
+          "titulo": "Marvel homenageia Patrick Stewart em pré-estreia de Doomsday",
+          "original": null,
+          "fonte": "Máquina Nerd",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbEV5S0JzZDEtT3d3U1NZcDk1cTBFWnNkVFlVZDhPWVA2d1RmcWttNTB0RXBrZ0J5WE9TNkVfYlJEYkd6QUIwLXJjcDFzRkFhbFZKWGN2R3NxYTQwSXhkNWxmMjhhUTc3QlRjNkJsN2lyLXVnR3pEaElEMWhocUNiUE1aN1I1MzhTZ0llazVpRlNzZ3BEQ09GMnZpQ3F4UFU?oc=5",
+          "quando": "2026-12-15T04:27:49+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Deadline Hollywood. Lady Gaga · Doença. Robert Downey Jr. e Pedro Pascal se reencontram no tapete vermelho da pré-estreia de #AvengersDoomsday em Los Angeles",
+          "original": "Deadline Hollywood. Lady Gaga · Disease. Robert Downey Jr. and Pedro Pascal reunite on the #AvengersDoomsday LA premiere carpet",
+          "fonte": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRVY0UlBqSmJqM3NsMVpqUWQwX0hULVpHQ0NCNmRIYUZLbU0ySmV0YTFZZ0NfRGRTME9JU2piLTFDWnpXdDFDMkFvamhod1VCbExPWl9WRUZTeFZfUWVkVUhNNGhEb0tQQmNGS1BOZVVTYW9IdnZ3dlpxODRyUzB4TEJJckZDRjdVODVlMllCS1BwWFdMR0w3VllfcllVUnY1c2JYSTIyRlMwY0ZTam9HMVctRWJ6eURZNkt4QWN3WWF1NXU5U1hPWHRJTU9LMzlNUmw2XzdB?oc=5",
+          "quando": "2026-12-15T02:39:43+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Fotos da pré-estreia de \"Vingadores: Dia do Juízo Final\" em Los Angeles: o melhor do tapete vermelho no Intuit Dome",
+          "original": "‘Avengers: Doomsday’ LA Premiere Photos: Best Of The Red Carpet From The Intuit Dome",
+          "fonte": "Deadline",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR2FSSk5ibUhkUHRlX01HMlc0bVpTMzRWQ056cWlBNE9iM3VVQmdQTDhkSGFMdk9NaWs1c0FHNjRkS1FocXNWZzdaaEpOUWVFNkwxbTUwYVpCR2xLdUlWUDlNT2ZVb19BMVRZekhWd3lYN3gwa0RkckFSOU9vVEEzTnpBN1dfOXR0NzM1V0cyejQ5UQ?oc=5",
+          "quando": "2026-12-15T01:35:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Deadline Hollywood. Linkin Park · Papercut. James Marsden está aqui para a pré-estreia de #AvengersDoomsday em Los Angeles",
+          "original": "Deadline Hollywood. Linkin Park · Papercut. James Marsden is here for the #AvengersDoomsday LA premiere",
+          "fonte": "Facebook",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZEZOQjFiLTJRV2EwY3BsS29WcTM3ejhnVVM5WGd4NW9CdXhDaERWS0Y2Um56NFJ5QUtERnlOZXNKcnU2RWJ1VzRVLWF0ZG1XTDlsSWpyYkpSZjV3TkVHd19UeTV6SFZWYjhIbjNLRHhna1F1WnVmNnBKVHg4SGtuc2ZQWnJtYm9WamFuQVNvNVZyOHA0U2ZLcDRkOTJoeV93RTZfTGZJdGJkX0hCRVpqZVRIdXd4VUR0?oc=5",
+          "quando": "2026-12-15T01:32:49+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "\"Vingadores: O Dia do Juízo Final\" recebe críticas variadas de quem assistiu ao filme antecipadamente",
+          "original": "‘Avengers: Doomsday’ gets mixed reviews from those who’ve seen it early",
+          "fonte": "NME",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaFJ1VEwzM3UwUkFFem43YWF4NWw4RXdxREZ3Ry1FWjRDRWRMSnpzaWp1TWo0QWJQcWZ3RXpPS1l3VGJKRmlvV0h2cWgyaUpZeVpLX0ttVXJ4VndhbHp6ZVlna1k3ZmNvbkVyMnoyRmc5cWZOa0FRd1VPLXhIeHk5SjF5cEJtOXNlVGlfMV9GUG5TdzJabXVSTFp3VjNSMVB5OTVIQnVZTQ?oc=5",
+          "quando": "2026-12-15T12:19:26+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "\"Foi brutal, ele ficou muito forte\": Pedro Pascal guarda uma lembrança dolorosa do ator que conheceu na sequência de um clássico",
+          "original": null,
+          "fonte": "AdoroCinema",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBjSkpac05aZkZTbG9mdkd1cVRwV2JyRXp3UHJEU1BSOG45NEFkNXFqeDd4OUppM1VhOHk1MG9acUN0WEJoTmJrei1sV2tka3lzb0NVUF9IVlRxZFFjVWxuTnAtZWh6cGFGS3dIRVlNUUXSAXZBVV95cUxPRHB1aHQ2amVhSnJTdmYyNTlSdVNTZVllT1ZxODJUSEtMUTZ1NnZsRHBsM3BNZ29rMGVnZllibWF6NW4td3FvbVVwenpvcGRGVUYyY2JMdGVPZHZ3eVVUQkhzWkV2bEd3RzNzLWh2ektfdmV6TFJ3?oc=5",
+          "quando": "2026-12-14T23:30:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Vanessa Kirby sugere mais filmes do QUARTETO FANTÁSTICO e diz que a história de Sue Storm no MCU está apenas começando",
+          "original": "Vanessa Kirby Teases More FANTASTIC FOUR Movies and Says Sue Storm's MCU Story Is Just Getting Started",
+          "fonte": "GeekTyrant",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQazZ6Q3RaY0lqY25DSmVaRUYya2MzcWtFUzlTTW5FSE50d1ZlQ2JYbC02Z2gzcllzXzcxWC1oR1c3dXZGMzlBZ0lVckpKbzVYZDVBT0JCeTZIS3ktdGRTckVlVV9SOHl2MC0wSTRqTi1ZNXA1bVY3SVpEeWFpbkVtSDBmc2NsZ0dVeGE5cmM0Q19ldnhUUWlCYjV6enRUODBxdnVJN0RMTW52VkVmeVlLMDNndDVKeDU1RmVqc3JxZDY2RnBKcTBfYw?oc=5",
+          "quando": "2026-12-14T19:59:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "\"Vingadores: O Dia do Juízo Final\" está quase chegando: tudo o que você precisa saber sobre o filme",
+          "original": "'Avengers: Doomsday' is almost here: Everything to know about the film",
+          "fonte": "ABC7 Los Angeles",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObWZqNnBOVzZHN3c4elFBMEM5OFB0QnFWcnVSQWxYZ2R3REZMQmRycExPY1ZnMW1QR1lGcW1FZkYwZ1QyRWN2Ukk3RlVWNFZqSjRwLXdtcG9oV0d0UE01ZGN3RDEzVWdzcmxhMmJHNE53dHRxQXEwUUtzcFlLNS1hUHJlOGFubDJiT3dDcm5UUQ?oc=5",
+          "quando": "2026-12-14T16:36:25+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Jamie Campbell Bower",
+      "itens": [
+        {
+          "titulo": "Esqueça Stranger Things: este thriller psicológico é a série número 1 da Netflix em 2026",
+          "original": "Forget Stranger Things: This Psychological Thriller Is Netflix’s No. 1 Show of 2026",
+          "fonte": "Filmibeat",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSkZzZmNnTmtWUEpNc21kcjJrUVJjRGpVZDFENW5fVHFNSGlkbjhtMkZHTzBxLXgycTZ6RHZadEF0ZlRoaGNGaGtNMFhpcVBLUGVYamFLV0FpeHhoR2tfbFNYcmxKcDBHdGhiNmRYSUx3Z2tLd2FTUFdTdy14VTRIdzFuQlJFUzQwN2MtWkRKbnE5MUhKdEZ1cVZaOVlWRXhJQ2VlMGhmdnJ4d25nUy05NW5uUEZXQXhsRURyX19lUDFXaEQzeW9PX0duOUE?oc=5",
+          "quando": "2026-12-15T06:02:15+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Angelina Jolie e a filha Zahara torcem por Shiloh em Los Angeles, além de Austin Butler, Susan Boyle e muito mais",
+          "original": "Angelina Jolie and Daughter Zahara Cheer on Shiloh in L.A., Plus Austin Butler, Susan Boyle and More",
+          "fonte": "People.com",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZEhyNXVtWDNwZXh6LVBPeWFoY3dJaERDbjFMQlV5UFNudTl1ckFyNzZIMWpxdkpQLUY1amtOaGZnbzdNMVZCMVo4elVHTWZsY0VpSU1jMFhUUzM2dGdrcEtjOXNwNDdnUHFZZF8zbjg0MWdja1pIbUxQblZxNXYyVW84RENYRUt0eEdvM2Z3Zy1aeUZMZ0hhXzM0bWdXMHc4?oc=5",
+          "quando": "2026-12-15T11:00:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Enquete: A indicação ao Emmy 2026 mais chocante, seja por ter sido ignorada ou por ter sido uma surpresa",
+          "original": "Sondage : Most Shocking 2026 Emmy Nomination Snub or Surprise",
+          "fonte": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBRRFd6T283YVhKcG12YzU1QW9tX1hnbGoxd0hYV0JzOXZLcWpsN2puS2xOdkxRLTVCSW5VdGh3amNwbVVFdkczWFV5TXdtb2k1UmtyNGVHLXJZRXpubHVLUXJuak8zTy0xOUFzUTQzSjRyMUxfeVNQMW53?oc=5",
+          "quando": "2026-12-15T01:13:25+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Elenco da 3ª temporada de Os Anéis do Poder: quem interpreta quem e quem é novo",
+          "original": "Rings of Power Season 3 Cast: Who Plays Who and Who Is New",
+          "fonte": "Digital Boom",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CWUlrZndDdG1CenluT1phYUxTVVdMZEJsaTVvNEhWZi1MbWdvVkZuRENIOU1paWpSQ0NmSGg0NTc2VEtQQzdGbHBxdVowTWdVUFcxRGRiNnlfX0QzVHFTc0lNT00tYlNOLUtsazNXam9VNlhn?oc=5",
+          "quando": "2026-12-14T21:25:22+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Novo filme de O Senhor dos Anéis revela a primeira aparição de Jamie Dornan como Aragorn em um trailer impressionante",
+          "original": "New Lord of the Rings movie reveals first look at Jamie Dornan's Aragorn in stunning trailer",
+          "fonte": "Digital Spy",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOHlYc2dDVHY3REtNaTQzc2NuRzl5QU5iajJ1dVpSOUhGcExURkxka1VlRHVOV21FNWtuVnZMUGpqV1k0eUpyNWoySjd4ZTdkY0V1WDNEc0FPYm44aDF5YXRSSkJHOEd5ZFBZZzdsTlJ3eGVPbGhZbUIwVHlNYXRFM1Q3QWlpN3l6a3dkMTFhQUkzQi1SemxpZGxMMA?oc=5",
+          "quando": "2026-12-14T18:41:54+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "O trailer de \"O Senhor dos Anéis: A Caça a Gollum\" revela a primeira aparição de Jamie Dornan como Aragorn, além do retorno de Gandalf",
+          "original": "‘Lord of the Rings: The Hunt for Gollum’ trailer reveals first look at Jamie Dornan as Aragorn, plus Gandalf’s return",
+          "fonte": "Entertainment Weekly",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUWdfZnVPMUF3UUl4NmtyWGVVVkxUb3pnUG9JV1pFeVd1SDNLbmtFRTdhUFZweGNJaTNQMVFQLW03anM4RWdmcXNpN3NKencyZGlOZXZ3cEl4WHRLSWpmZzEtendUdnFuSU5SWEZaWVdrck9nVVhOdzZ2YzRkMWZaRkpmUEJmb3ZOZWN6SkFac0tQRVNvV3VMUGs1VG9hOVU4VzhqQi1uZ18?oc=5",
+          "quando": "2026-12-14T18:12:55+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Lançado o teaser de O Senhor dos Anéis: A Caça a Gollum",
+          "original": "The Lord of the Rings: The Hunt for Gollum's teaser unveiled",
+          "fonte": "Cinema Express",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSlNielplUmhkTnJFZFBmZXNvaC1wcG1wM25CR29Fak9acFVjZmNTa0VGQTdZRTBDVmJkSHI3RDhBSG41cXlhbTR6Y2JFN2U3YzhoLWE5QzVSVUpUWG1ESDlPd3dBd0h2bERiNDBlSEFYbTVtSEcyOGM0NEhiSzhKR08xdTR6dnhxaWo3a2hlX3djaE1nTDVLQlpGb3diWkxYVUVqSEdWSlltckMzRU1IRWgzd9IBwAFBVV95cUxOZ3FXOEMxRVpkakh2SkpYLUxwVDNpcENNanFfTmFDSk8wekNGdENLMnVuM0xIRndBOVZFYmJDYmxLSHQ2QmVHdmhuN202cWpLb0xjRGc5OG5HVWd5b0JrTGVUNWl3NGt4eU1aX2wxcWMyQVRwSUs3OUd1bGpZRjJnOG9aU0tzS1V1bVA2aFhGOUtOdEhDMXVWM2dRTlRzSEJZdTlfY09TNEZqTUtFMUxTbm9JcE1YMXh0R0lRRS1OUUY?oc=5",
+          "quando": "2026-12-14T17:42:45+00:00",
+          "evento": false
+        }
+      ]
+    }
+  ]
+}
