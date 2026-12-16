@@ -1,0 +1,400 @@
+{
+  "data": "2026-12-16",
+  "famosos": [
+    {
+      "nome": "Harry Styles",
+      "itens": [
+        {
+          "titulo": "Remedy Drinks se infiltra na turnê Harry Styles para oferecer melancia sem alto teor de açúcar - LBB - LBB",
+          "original": "Remedy Drinks Infiltrates Harry Styles Tour to Offer Watermelon No-Sugar High — LBB - LBB",
+          "fonte": "LBB - Little Black Book",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZTZqVWs4N0lDM0NMU3NjTlI1SkttUTZNNjBaZ1ZwN3J5V1JLMy1hRC1xSFdTVU5tSTdSUTVsS01tNEtPUmFuWWl0OE9SY3lmYVdCZHJ3UEcwYkMwMVV3Smd3S1o5QVhvcjBNTmx3NjdPVkJmbjdrNVNoUXFCTWNJSjE3QVlsTWct?oc=5",
+          "quando": "2026-12-15T23:37:17+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Glastonbury 2027 terá novo palco, ampliação e shows secretos",
+          "original": null,
+          "fonte": "89 A Rádio Rock",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaHpUNWlFbHQtSTRTYWtiZHpUNFZmOGs4QldfZktlWVh3M3NUNTBha1dwWG5qaVVZNnFwcjRrUUtmdDFzcUstZ19UZVpESHB5NVBPQkxHTHo3SkNPVDBFaElPNkVoZWtjaGVDTzVQOC0tc0JQVmlMR05kdFVsVWRYYks5ZnJtMDA?oc=5",
+          "quando": "2026-12-15T17:46:27+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Pauli The PSM lançará álbum POOKIE, transmite LP completo antecipadamente em evento de audição virtual",
+          "original": "Pauli The PSM to Release Album POOKIE, Streams Full LP Early at Virtual Listening Event",
+          "fonte": "BroadwayWorld",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMW1BUS0wZmRMc2hmczh2aGFNMTlMMjc1VzR6NUZxbHdDTmpsMjctN1NHekt5NEZBNl9xWGE1TnU2TU5WOEo0bGhRQVJPM1g4T1pXX1MzdFRXTENmMzhXOVVwRDAwR2hWUU5XajFQd09lbzgxckxmLWtNTmhRdEV0Q29fcUpDZ2k3bWxBS0I2Zlpjak1pVGxONFRIUERZMFpGeHpNb0lVSkNPVHRmaExBWjFEZ19DbFMxMWJNSEJzbmU2OXNhbnBrdGgtbTBNRTdjdU1YWUNxaVNJZw?oc=5",
+          "quando": "2026-12-15T16:24:46+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Os dois shows de rock mais pesquisados no Brasil em 2026",
+          "original": null,
+          "fonte": "Igor Miranda",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTzdJeG5EUmRHbEhQczBmeDB5YXd4Z3hqV2RlRDhieUlNMzgzT1BnamZZQXZKRnRMdGV4RFZDWjRVTGF5dzZBRWpmbEFYVUNBbWtOVzhWclQtYmRYUHJkejQzVEUxMGVreVBBNW50VGN4YWQxQTVSWUg2Qm1sSGgzXw?oc=5",
+          "quando": "2026-12-15T15:07:51+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Harry Styles, Ed Sheeran e Gracie Abrams recebem 0 indicações ao Grammy",
+          "original": "Harry Styles, Ed Sheeran, Gracie Abrams receive 0 Grammy nominations",
+          "fonte": "Detroit Free Press",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOdU1la3FjZ0NaeHdCUTljcWZ1emw2VjF4ZXU2SFBaMkpBRDlnSm1xY01rbUJPRjQ2T0dWWUoxZGxRaDd2U25ZMXN5MW5KWmZadzNkcEYzdFVsZw?oc=5",
+          "quando": "2026-12-16T07:37:55+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Vídeos - Jo Whiley em conversa com pregadores de rua maníacos - BBC apresentando Masterclass 2013",
+          "original": "Videos - Jo Whiley In Conversation with Manic Street Preachers - BBC Introducing Masterclass 2013",
+          "fonte": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wcmZuOGJlTFFoTHNRUjktWGdOLVFKeDYwMk4xbmpKbWREZU1EMUpNUzVqejB3UC03dzNpSWxneHk2YWstb2JrbEF5T19UcFFfVWNxR1lyTkItSHBha05hM24wMk9Wd00?oc=5",
+          "quando": "2026-12-16T07:09:56+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Vídeos - Huw Stephens: Your Say - BBC Apresentando Masterclass 2013",
+          "original": "Videos - Huw Stephens: Your Say - BBC Introducing Masterclass 2013",
+          "fonte": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pX1Q0LXhuSTYzODhsamtYYi1rUHpWVlFCb0FFR1FSV3U0SDRZTUdyY1BOR1czZHMwZEFOekcwckhvR1RkLUhDMmFrQXJpSUdINVIza041X0tQLS1rY0FSX3hhWlZmekE?oc=5",
+          "quando": "2026-12-16T06:25:14+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Vídeos - Phil Taggart em conversa com AlunaGeorge - BBC Apresentando Masterclass 2013",
+          "original": "Videos - Phil Taggart In Conversation with AlunaGeorge - BBC Introducing Masterclass 2013",
+          "fonte": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFVk1IaW12aEs0SGY2em9UNE5XY3hXM1o2UzlDSjNkQXJ1QnRqVVlVaVdPNWNYX1B6eUlUN0ZRRzNsaTkxb0E1cDA4cVhwazFHVTdSOVZxb3o0c3BnRnBCTDdpcDBxbUE?oc=5",
+          "quando": "2026-12-16T05:09:23+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Jonas Brothers",
+      "itens": [
+        {
+          "titulo": "Para os fãs dos Jonas Brothers de Long Island, o UBS é mais do que apenas um show",
+          "original": "For Long Island Jonas Brothers fans, UBS is more than just a concert",
+          "fonte": "Newsday",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRnVmS0RwbVZ6VVRTcTlEUEJSbmVta3ZuUmNzQU52dVRoUjNiTGFYTzd6LWxlQUhKLUJTVi1rY3ItbXJsaDU3SDZhVXRackJYREZWRjRLRVRhS09SejNIM042dkZfYXVRZHIzclBtUVM5RjlWVEtKRzI2NHdhU0VQdGh4Nmo3YzRSSXc?oc=5",
+          "quando": "2026-12-16T07:00:04+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Look especial: Jonas Brothers e The Beaches se apresentam no Hot 99.5 Jingle Ball Concert em Washington, DC",
+          "original": "Special Look: Jonas Brothers, The Beaches Perform At Hot 99.5 Jingle Ball Concert in Washington, DC",
+          "fonte": "Headline Planet",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNQ0l4OFdZY1liUEp3Ql81b1NIVXJFLUFFblNObElLXzhZbWc0REdvbDdHR0w4NS1WVGNPcC1tZ3IyNE5KeHJoN1VYTWxEbWJCaFpJRE1DcC0xU2tCT2JuREFzT2RfaTg2cG5sdTd1NlhSaVZVOFRnOWxqa21vNzZabWVsYXRsQktiaGtoT0RMVW1SbExCdjBSbDdzQ3RxZmk5dWVBaFVqWU9VYmFGRTJlRUNRWXFzX0stMDJqaHI1TWRxT0kzSUU4WXEzQXExa0ptaFUwamdyc9IB3AFBVV95cUxOQ1hJdzVITHRlV1RXeGtzckFSSVRucTJUY0x4eEVFclBMQ2IyVkhlRFJWcXVFandOU1ZzZWk3VUNBZnpSbnhoMXFVMUhFV3Bsb0IxcVdkYlMtc1JNMVllTER3SmxPeDhCYjNqaWxkV0xGaGVjd0g5dElhdS1vdjg4X2Ridmc1OHNvNWdXZTFIUHNpc1IwY0hyQ2JsSzlVMUFhOHBsMThFdElPWlV6RGx0LUtsODlFTFNNQWpZdy1BUEI1VS16aVk5Qng0UVJNaDM5aEFIT2p6N0FHOXlY?oc=5",
+          "quando": "2026-12-16T01:53:22+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "EVENTOS: chifres, hinos e poder de permanência",
+          "original": "EVENTS: Antlers, Anthems and Staying Power",
+          "fonte": "Washington Life Magazine",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9nTlpzaEdSVENOTnN1Zms4dVFRVGFjMXF2M0ZyT2tySFJKV2NGQkROX1l0dk9kMmNBSW1hakx2NUNHRFhkRm85UkV6azdxZmcxWU9HaTZCYzN5bmVOWlFhdjNpbHBha3F0d2w0SA?oc=5",
+          "quando": "2026-12-16T02:59:44+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Jonas Brothers, SOMBR, OneRepublic e Ludacris se apresentam no iHeartRadio Jingle Ball em Washington, D.C.",
+          "original": "Jonas Brothers, SOMBR, OneRepublic and Ludacris Perform at iHeartRadio Jingle Ball in Washington, D.C.",
+          "fonte": "BroadwayWorld",
+          "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLXA0WVhoaTJrTlR6X2MwR3oxaU0zMnd1Um9GM3ZKQ09jbjAwRlp5YW83UlpYZUQ4M0hiMVdxblUxaHFNRVRfa1FlekNjczhMMC1ZWGxqU1RkY3k3S1NRWDdFSzVfSm5KNWIwNHJYSkFzTVhTdWtXSzdlTjR3OUExQ1F4czNfSFZCWlFKMWV4a19aVWtZQi1WTkdKYV8yU19pbm5feXktN3dwYk1uM05sTlVqeGZWZlFxeEg2dTdKeHppdmpwbDVqZjY1clNRaHFjVEx3LUJkUWRGNzNRMDhTUXg0RndaTkVM?oc=5",
+          "quando": "2026-12-15T20:38:53+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "2026 IHeartRadio Jingle Ball - Washington, DC - Chegadas",
+          "original": "2026 IHeartRadio Jingle Ball - Washington, D.C. - Arrivals",
+          "fonte": "Rutland Herald",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcHFfV1FYQlM1VWNjRkpuM3M4Q2xTbTJTMjRxcEtycE1oQUdrQlZXTENKVy16QWNjVElTYmFzR0ItNTJscmZQc2NUcWVBOWt0NjJWTWxXaTJ1VzZxVEVvRW40RnI0djRIQ0pBSDZRXzRMaE5vZHBuNGpOeEhqa08xM29NcEhEeWZTT3FnV0FMM0FiX19tbThtVlFqMGJObjZocDA5RWFjeUdsZVJ2bjlRTEVwOFBDUDg3VXFPTXl2VmFqSHl5VFdWSWhGR2luUUV2SlRZZkNjdWxLOFNPZ3Fn?oc=5",
+          "quando": "2026-12-15T20:03:49+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Olivia Rodrigo, Jonas Brothers e mais chegam à ABC no iHeartRadio Jingle Ball Special",
+          "original": "Olivia Rodrigo, Jonas Brothers & More Hit ABC In iHeartRadio Jingle Ball Special",
+          "fonte": "American Top 40",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTGx0dHFhOUN1N0d2NkZ4UFo5bDdqY2FHdXRVakxCSkJGN2NlSkVHY1RyWnBWT2JIYTR0a3pZVGh3RmNweXpROVNUVXVTNnhhUnBHVU9faWV4RmYzUkZGRWpSaFI5WVFfWGM0TC1jUXJSYkhxU1M5NThwMVNDSnRTUHNUZ2IxWTFlMkZRUngxbS1UV05kaVdNVXN0bEp6ZWZzQmFZZVlDSlB1ZjV0X01ZMjd2YjJ5VEtPSmtpRF80bGlBUQ?oc=5",
+          "quando": "2026-12-15T19:34:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "DERRAMANDO O CHÁ | Recapitulação de Jingle Ball com Ludacris, Jonas Brothers e mais",
+          "original": "SPILLING THE TEA| Recap of Jingle Ball featuring Ludacris, Jonas Brothers & more",
+          "fonte": "WBFF",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMmdhczJCZFVFcGUyajUwalk1Wk4yZVdUZmpQRnRoVWJ3SEh6eW4tNGpQZmFSU2JLZ1JVMjhUME5ackt5RzhXZjFIel9rbURiRE9oWV9veEZ1TVBrRm4yZ20wWkxPaU5tc2g1ME9GbTBQSmRkU1Rvc09ERG11SE5WTzVYV2J2aE1xSjFVRF9NTHp4S0YzT005eEQyb2JPT1pSVGp3ZWgzbzJJY0VWa3JXZEptQ0o3NWQzLTdkTThEOA?oc=5",
+          "quando": "2026-12-15T18:31:43+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Roblox: Veja os 5 jogos mais jogados no Brasil em 2026",
+          "original": null,
+          "fonte": "Última Ficha",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVmhuZms3dTdUdmc0dm82d1ZPMU9OTTBwWUJlblZmZFFGcmdiVldoNFBJLU9DTkVNOGhRQmdfbWdtNnVhdFJUdTFyblgxSkFWY1R0SU9jYzVSakFWSllVX2VJYU5xbW5qU0lfQ24tYmNVVk8zT0lCVXpwTWFReHRKVl9JUU9tSV9tRnln?oc=5",
+          "quando": "2026-12-15T18:05:42+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Kevin Jonas",
+      "itens": [
+        {
+          "titulo": "Para os fãs dos Jonas Brothers de Long Island, o UBS é mais do que apenas um show",
+          "original": "For Long Island Jonas Brothers fans, UBS is more than just a concert",
+          "fonte": "Newsday",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRnVmS0RwbVZ6VVRTcTlEUEJSbmVta3ZuUmNzQU52dVRoUjNiTGFYTzd6LWxlQUhKLUJTVi1rY3ItbXJsaDU3SDZhVXRackJYREZWRjRLRVRhS09SejNIM042dkZfYXVRZHIzclBtUVM5RjlWVEtKRzI2NHdhU0VQdGh4Nmo3YzRSSXc?oc=5",
+          "quando": "2026-12-16T07:00:04+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Fotos de celebridades atualizadas diariamente: Robert Downey Jr., Andrew Garfield, Monica Barbaro e mais",
+          "original": "Celebrity Photos Updated Daily: Robert Downey Jr., Andrew Garfield, Monica Barbaro and More",
+          "fonte": "People.com",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVm1yY0VfUXppUGlrQzE5R1EyMUtic201U0hQT1JLMVlOdW00VXBzVU1MVUl2aVFybWNlaU5tSlNyZ2duTDhIUk84VTIwM0NCeV9hQjN1NmxscDRpSEh1X1hPQmNXeDExZEViejk1Z0VhZ3ZHa1VTa3NNaFV1akEtS0l0VkVCZElMbk9UMEsyWTc3RzlFbHgzQWNxQjBuQzlJaWZr?oc=5",
+          "quando": "2026-12-16T11:00:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "2026 IHeartRadio Jingle Ball - Washington, DC - Chegadas",
+          "original": "2026 IHeartRadio Jingle Ball - Washington, D.C. - Arrivals",
+          "fonte": "Rutland Herald",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcHFfV1FYQlM1VWNjRkpuM3M4Q2xTbTJTMjRxcEtycE1oQUdrQlZXTENKVy16QWNjVElTYmFzR0ItNTJscmZQc2NUcWVBOWt0NjJWTWxXaTJ1VzZxVEVvRW40RnI0djRIQ0pBSDZRXzRMaE5vZHBuNGpOeEhqa08xM29NcEhEeWZTT3FnV0FMM0FiX19tbThtVlFqMGJObjZocDA5RWFjeUdsZVJ2bjlRTEVwOFBDUDg3VXFPTXl2VmFqSHl5VFdWSWhGR2luUUV2SlRZZkNjdWxLOFNPZ3Fn?oc=5",
+          "quando": "2026-12-15T20:03:49+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Demi Lovato repete seu papel como Mitchie Torres em ‘Camp Rock 3’ - ABC News",
+          "original": "Demi Lovato reprises her role as Mitchie Torres in 'Camp Rock 3' - ABC News",
+          "fonte": "ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYU1vNEZZSklqOEFfOExYZU8yZTAtbUN1dVhvRV9Ed0ppT0RDd0xsaFV0dERvbVlNUTQ5OWJ4ZEN4alZoekllR3puZlF6cGZNaEZpM0NidGJ2VXQtMVNPMU9jTURGTUp2N2Z0SHhqQ1ZVREc4ajgyUGF1c29MOWlvOUdLVTdrQmtjNUZnSHpBcUtaUkdUa0lIR2hMdkNHQWVaTDBr0gGoAUFVX3lxTE5vNTJsRGhwUTB4aDN2U3hfRWg1MmZGeFRFV3JGYllncWtWd0VJbFFsQ3ZMRVY5dFMyeDhabFhzRHNib1NKSEZsMWtOT0I2M1NnbUstZEZNbk90S0hjM18xQ2tZbTBTRXRKWG1wcFFMMnJwcG1fM3czMUpuRWt1NDJSX0U1dkZnMG4xYmFjRzU2SXp3cGlEbU5XM09YQkxTWVMxb0ZqTXJ6Sg?oc=5",
+          "quando": "2026-12-15T11:54:42+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Joe Jonas",
+      "itens": [
+        {
+          "titulo": "Para os fãs dos Jonas Brothers de Long Island, o UBS é mais do que apenas um show",
+          "original": "For Long Island Jonas Brothers fans, UBS is more than just a concert",
+          "fonte": "Newsday",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRnVmS0RwbVZ6VVRTcTlEUEJSbmVta3ZuUmNzQU52dVRoUjNiTGFYTzd6LWxlQUhKLUJTVi1rY3ItbXJsaDU3SDZhVXRackJYREZWRjRLRVRhS09SejNIM042dkZfYXVRZHIzclBtUVM5RjlWVEtKRzI2NHdhU0VQdGh4Nmo3YzRSSXc?oc=5",
+          "quando": "2026-12-16T07:00:04+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "‘The Voice: Celebrity’ estreia com grandes nomes, jogador do Florida Banana",
+          "original": "'The Voice: Celebrity' to debut with big names, Florida Banana player",
+          "fonte": "Tallahassee Democrat",
+          "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPWFVpckYyM1BfdDEwX1RkZExWNFFjU05OWXhKb2NiY0FOdDE2TmJ4U2RGWmFLUzE1Nmo2c18tRG1sSWtvcFlCMDlacGx0YU1QUFpRRU5kb20tT0tqWm55QllqazloeE5ZTUg0aDZFVVlZWlJyU3Eya2kyUHk2a3BhVTkwOVlCTmZJQlFLbzYtd0JneG44Z1Q2QVVFSHFib2YyeU1RVE1GbnV3c1RoR2NCN0dqVGlzdDJsR0pobS15QWc3UWY5cEJSQ2lkRGtVbkRCb1J1Vy1MMVNyMEY1bXRBOFN6SlFzT29zVUVkT0NNck9saHU5OENnbFBTNmxwRzh3aEJLVw?oc=5",
+          "quando": "2026-12-15T21:15:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "2026 IHeartRadio Jingle Ball - Washington, DC - Chegadas",
+          "original": "2026 IHeartRadio Jingle Ball - Washington, D.C. - Arrivals",
+          "fonte": "Rutland Herald",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcHFfV1FYQlM1VWNjRkpuM3M4Q2xTbTJTMjRxcEtycE1oQUdrQlZXTENKVy16QWNjVElTYmFzR0ItNTJscmZQc2NUcWVBOWt0NjJWTWxXaTJ1VzZxVEVvRW40RnI0djRIQ0pBSDZRXzRMaE5vZHBuNGpOeEhqa08xM29NcEhEeWZTT3FnV0FMM0FiX19tbThtVlFqMGJObjZocDA5RWFjeUdsZVJ2bjlRTEVwOFBDUDg3VXFPTXl2VmFqSHl5VFdWSWhGR2luUUV2SlRZZkNjdWxLOFNPZ3Fn?oc=5",
+          "quando": "2026-12-15T20:03:49+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Riley Green revela o que Joe Henley deve fazer a seguir depois de ganhar o The Voice enquanto a carreira na música country acena",
+          "original": "Riley Green Reveals What Joe Henley Should Do Next After Winning The Voice as Country Music Career Beckons",
+          "fonte": "JubileeCast",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNbFp2dF9nb0J5akU5Uk55WGk3NVlhRXJ4WnZiNXZLVkx5WjNqUE9Xbk8xaWN0SF9WN3NydVBlZnJRRkRVYUdyZDNuZ0VIajJPNjExajlWS3JmbGdtNFpLVUVUMVdBWFNLci13ODI4TDlBWE9RQzFaT0RKUEh3dmdmNlRkajZ4STNqa3FYYkt1QTdsaEItUktwOHplZkJkemRJZXo1RWlxRzBOcHN4M1Nvbi1xZmVOT1NLU0pqckRRX1NUVkRtZmZSZDh5RV9CekZqczVNTEhsYVJmYXVWOXF4S0p6TkVRWldjSWs5ZExrOExjVXhN?oc=5",
+          "quando": "2026-12-15T19:33:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Experiência de canto dos concorrentes famosos de ‘The Voice’: uma olhada em suas apresentações anteriores",
+          "original": "‘The Voice’ Celeb Contestants’ Singing Experience: A Look at Their Past Performances",
+          "fonte": "TV Insider",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPWkdnR3BXMTQxWlVYR2JtbklkUVVmLTViVU1YZlhUajkzbjd0OEN1a3lCWk1GWlFGRnhWOTk2WFVvY2djTG16TVRUQWxRLVVPYmxQR0FtSVV5dmVPdl9YMW5IQzg2OXo5T1FDVGpvNjF0QzRwVjZfUVI2Wm4xUjZCeGxkN3pnV0dKelJ3b1FUdVV5cFk4TzZabmNqYUtCZWowNE5EcnZwbw?oc=5",
+          "quando": "2026-12-15T16:17:01+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Riley Green revela os próximos passos de Joe Henley após a vitória de ‘The Voice’",
+          "original": "Riley Green Reveals Joe Henley’s Next Steps After ‘The Voice’ Win",
+          "fonte": "AOL.co.uk",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSkdEMWUtRUtkZ1dNR0NDblRqVmRLZDA4SnpicGU0X3JZN0FuMThwWkNoeW9Gc3pXR2VacWpyX2hfWW9hbUt4Y3JaQ3V1cU1tVGViUTZMWDM0ZUhZempwN1dkcGNwYWxOYWdtX1RrSkVaTVg0ZG1Va1R5NnJFYXhoR1BR?oc=5",
+          "quando": "2026-12-15T13:12:10+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Demi Lovato repete seu papel como Mitchie Torres em ‘Camp Rock 3’ - ABC News",
+          "original": "Demi Lovato reprises her role as Mitchie Torres in 'Camp Rock 3' - ABC News",
+          "fonte": "ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYU1vNEZZSklqOEFfOExYZU8yZTAtbUN1dVhvRV9Ed0ppT0RDd0xsaFV0dERvbVlNUTQ5OWJ4ZEN4alZoekllR3puZlF6cGZNaEZpM0NidGJ2VXQtMVNPMU9jTURGTUp2N2Z0SHhqQ1ZVREc4ajgyUGF1c29MOWlvOUdLVTdrQmtjNUZnSHpBcUtaUkdUa0lIR2hMdkNHQWVaTDBr0gGoAUFVX3lxTE5vNTJsRGhwUTB4aDN2U3hfRWg1MmZGeFRFV3JGYllncWtWd0VJbFFsQ3ZMRVY5dFMyeDhabFhzRHNib1NKSEZsMWtOT0I2M1NnbUstZEZNbk90S0hjM18xQ2tZbTBTRXRKWG1wcFFMMnJwcG1fM3czMUpuRWt1NDJSX0U1dkZnMG4xYmFjRzU2SXp3cGlEbU5XM09YQkxTWVMxb0ZqTXJ6Sg?oc=5",
+          "quando": "2026-12-15T11:54:42+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Nick Jonas",
+      "itens": [
+        {
+          "titulo": "Para os fãs dos Jonas Brothers de Long Island, o UBS é mais do que apenas um show",
+          "original": "For Long Island Jonas Brothers fans, UBS is more than just a concert",
+          "fonte": "Newsday",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRnVmS0RwbVZ6VVRTcTlEUEJSbmVta3ZuUmNzQU52dVRoUjNiTGFYTzd6LWxlQUhKLUJTVi1rY3ItbXJsaDU3SDZhVXRackJYREZWRjRLRVRhS09SejNIM042dkZfYXVRZHIzclBtUVM5RjlWVEtKRzI2NHdhU0VQdGh4Nmo3YzRSSXc?oc=5",
+          "quando": "2026-12-16T07:00:04+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Eva Modika reage a um vídeo de Luyanda Zuma e marido em Paris",
+          "original": "Eva Modika reacts to a video of Luyanda Zuma and husband in Paris",
+          "fonte": "Briefly News",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSVdmUG5oNnhjUHpzYzVIT2lDeXlycjJYZlF4Z05PMU5FTFFjWE1UY2VOVXAyZEdidHZQOVVveVdkWUVwaU1vY2djU3RUd0ZlVkF2SGkzM2lPbnZzTlg5WXc4ZWVsMlM2a08tS0N2NE8tYjNxTXhpTWJxV1YzX1Z0UmMwM1AyU0pjX090U1YyYlRRNmluNjZVU2UzSXgtaWI1VEtpeHB5SWFUZ3Rocnp3SkoxcF93aWZlc2c?oc=5",
+          "quando": "2026-12-16T11:23:13+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "de repente o Nick Jonas passou no primeiro hit 😆 #rashea #sheavalerio ... | TikTok",
+          "original": "biglang napadaan si nick jonas sa unang hirit 😆 #rashea #sheavalerio ... | TikTok",
+          "fonte": "Howl.Link",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9oTTdzbWtlcU1FTjAwQjZXamRtTnFHNEd6U1R6RkNEa1ZzZ2EyUEMtSTJmeGVTRW9Xalo4?oc=5",
+          "quando": "2026-12-16T01:10:17+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Desprezos e surpresas nas listas do Oscar de 2027: edição musical",
+          "original": "Snubs & Surprises in the 2027 Oscar Shortlists: Music Edition",
+          "fonte": "Billboard",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTEVSQmhKNnVOaUxDUWN3TGcwUlRidmY1a2FGa3FDbmYtVmdnYVlhVG5JWUpYVVduNWtSMjN0cU9ucThENmVQeXVKX1R4d0VLcXZfbU5jTGpQMEVBaWppM0hoWG4xLTBVa19nNWMtWVI0ZnFUT3RXbC1lb2Jpc0tFUzF6V0pWV2QzX0E2SUtFMWo?oc=5",
+          "quando": "2026-12-15T22:23:06+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "2026 IHeartRadio Jingle Ball - Washington, DC - Chegadas",
+          "original": "2026 IHeartRadio Jingle Ball - Washington, D.C. - Arrivals",
+          "fonte": "Rutland Herald",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcHFfV1FYQlM1VWNjRkpuM3M4Q2xTbTJTMjRxcEtycE1oQUdrQlZXTENKVy16QWNjVElTYmFzR0ItNTJscmZQc2NUcWVBOWt0NjJWTWxXaTJ1VzZxVEVvRW40RnI0djRIQ0pBSDZRXzRMaE5vZHBuNGpOeEhqa08xM29NcEhEeWZTT3FnV0FMM0FiX19tbThtVlFqMGJObjZocDA5RWFjeUdsZVJ2bjlRTEVwOFBDUDg3VXFPTXl2VmFqSHl5VFdWSWhGR2luUUV2SlRZZkNjdWxLOFNPZ3Fn?oc=5",
+          "quando": "2026-12-15T20:03:49+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Nick Jonas comemora 8º aniversário de casamento com Priyanka Chopra; Compartilha fotos do primeiro encontro, viagem de noivado",
+          "original": "Nick Jonas Celebrates 8th Wedding Anniversary With Priyanka Chopra; Shares Pics From First Date, Engagement Trip",
+          "fonte": "Delhi Press",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUWd3ejZVZmhqdDBpbU9mTUZ1YS1veUpINm9hOHdjQk1mN1BaZ0ZjVFRyQ3JWYWpuWDcycTE3NnY4RHAtcXBNN2tiWHJ4YzVDY2V2MDZsc2ZnMHZHc29DcVU2SUhoUWI2ellucW80Y0ltSTRDYlZPVUdJUGhVSTBNeUc5MkdrVm1TSF9PZ1duYnQ5YmwtZmwxMXExdTRsYzVkMFM5UUpDcU9PMzVUb2llM2V6bW00UGNDWE1USE9xVEJKbWZhaUN3WnlVVWlid9IB1gFBVV95cUxQLWQtWGxWblRUa3NGdTI5Tl9hVEUzVmh4ZmpEeVk4ZHRaRy1NNHRwT1FyOTlnazhoWkZHMU1fZ2tpcC1xRVRsbjQyQW1tZVFOcWcxTTd0Yld3WGQzWEE2NFZ2UDZUTHc4MW16VXVMNWFuRGpSa255eUtWT1dDV0NfTVlRSXlZVGg0VzFYOEJDa2tjblF6UldJSVRwTXVLTWtNZ1FCOElOU3JoOFZfZHk2Zl80NTFBQTNtUW5LUHhMT2VEVUxUTzlRVi05NmNocDBSczZGVVB3?oc=5",
+          "quando": "2026-12-15T18:03:25+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Luyanda Zuma revela que é uma mulher casada",
+          "original": "Luyanda Zuma Reveals She is a Married Woman",
+          "fonte": "Youth Village",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWFZqeFhmSUZQSmN4T1lsWGU0TmxZMkdkc2tDd0RQeTJNcGRrbUJsVzBuNXZSYlNvRHdESndXRzFLbVgyb0o3QlMtS1VWeU9XdXpaYXRET2owTFhXVXFXNXBtUjdHUm9hbkw0cmkySDFiR1NQeFRPTW1WOVpKVzVpS1pidTNxdw?oc=5",
+          "quando": "2026-12-15T16:10:57+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "SA reage às fotos do marido da finalista do Miss SA, Luyanda Zuma",
+          "original": "SA reacts to photos of Miss SA finalist Luyanda Zuma's husband",
+          "fonte": "Briefly News",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWmpYQThERnI0cHlRaDluRE5MNVYyekczUVVPUmlUdjcyRHo5RVItbGFDYmJ4V09pQkdjZ1Z0ZjFPUWdoTmdOWjFocmpqY1BiTWxXcndHZWlLTDY4MF9Fa21LenpJWl9ucTRZRVpRQVI2OHJzZmNYeVd3NTZWbXJnTUJ5YU03dzJzdkVfNXZQNlk0OHc3SWxLZjl6cFN6NDhsS3lqdUxuZUdhVU5tSjVUNkd3VGd0VFlNQlE?oc=5",
+          "quando": "2026-12-15T15:28:11+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Joseph Quinn",
+      "itens": [
+        {
+          "titulo": "Vingadores: guerras secretas: data de lançamento, elenco e história",
+          "original": "Avengers: Secret Wars: Release Date, Cast and Story",
+          "fonte": "Digital Boom",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0yVFVQc09fRlVvY2JRZUVaSjJYX2tDZ0dNZVQzekdWQ3hxd3A2STZacmlSaURKaDFMa1VENmo3anN4Q3VTZmNhbXRQTmNTVWdMX0RETjd2SndjQS1wSlZZZW12UWM?oc=5",
+          "quando": "2026-12-16T06:40:49+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "‘Vingadores - Doutor Destino’: entenda a cena pós-créditos e sua conexão com ‘Guerras Secretas’",
+          "original": null,
+          "fonte": "Ingresso.com",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdDlzbW5XWmpjRFpPODNtblY1dDlOck5sZGJ4c2RfOWNnRl9vWEE5WnhxSnFzVzdKYllWT1NIY1VCa3c5X3k2YmktYUNQYmVwdlhQZ1JFbk5DcVVfZjY3bFQ4SERKQjZfYjRHMUkyeG44VlJyYzdLMm9wVk9ULVFaMm12TXJNNTdDWG9JaFRtOA?oc=5",
+          "quando": "2026-12-15T20:34:04+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "‘Vingadores: Doutor Destino’ tem cena pós-créditos? Saiba se vale a pena ficar até o fim",
+          "original": null,
+          "fonte": "Ingresso.com",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaXREX1YyZU9BMmthMFJFVjdhV1BQVU1CbXoydjJvYzBkLWczakt5NTA3Smc1OWF3XzhiQlNsZkJOd09pSEtTR0xxaWNudmNHSFVOUWMxSWNpR1VJZXg3ZVFNaHZjN1hGcGtYMmlEM2o1YVBfdEU1WVhBQVQ2RDJQRk9HVnN4WFdacThV?oc=5",
+          "quando": "2026-12-15T20:07:11+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "A Marvel proibiu Mark Ruffalo de comparecer à estreia de Vingadores: Doomsday por causa de sua afiliação política? Fãs suspeitam de tensão antes do lançamento do filme",
+          "original": "Did Marvel ban Mark Ruffalo from attending the Avengers: Doomsday premiere over his political affiliation? Fans suspect tension ahead of the film's release",
+          "fonte": "Dailyhunt",
+          "link": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPcmk3Q3F5VG5lZ0NtNDMwWjZLMEpzcE50b0FuZ3VfTkZuU2o2RFA1V0JoZXZYaDVBQUFGcmRLbm83QV9IaGVxbmVKQ2lkNHdGdThQOGdNLVJfY3dvTGFYSHEyMTg3Z09aY25IOFp1V3NQY2NuTVV5QzN1dnJMa0t3WXZodkVjS3RVOTNObTd6LVhRSlNBejZBRm5wMlBFTkl3aUhwMXhVb2I3LTBSLXB3a2xteDFaQk9ZSjZMMFRjYmpmSTB0M1Bnbzc2TDlEM01zZDFLa2tiX2Ficm1IajY5LVRyOEdoVHFIN1BlQWhFS0o0cGFTX0JsejlxWUdmLXd3ZmlLNEhEYUVtUkdobHFVNW1ZNHJVbGhibzFsYWxYZUNIenhHUmNpaXpIM3ZvUkdiSHZ5cWJQOVpZQlU2Mk0zRkpPc2NsQldFcDJ6alFzcHpSa3ZaaUtSVThrdw?oc=5",
+          "quando": "2026-12-15T19:05:23+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "'Vingadores' ou 'Duna 3'? Qual filme tem o elenco mais estrelado?",
+          "original": null,
+          "fonte": "Band",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZE5HazVtV3RDN1ZXWlByTzBGUUdqMnNOb0ZuMjlIVEdXSzB1Ukt4bS1wTnp5azlUVXN3czJKWDVub19faDU1dEZPZXZRdWY4bm5UNmNkdWZYSjZGcmZZdDFmWGp1VTZ2RWY1ZUQ5Y3BIYVVvYWZZTndsNFhVSzAxM1UyN3ZIUmg1Q0V6TkNGdDluR092Tk0wNFlxSlFTLVFqNW1qUk1sUkI3clJIQUJiOFl5WGE?oc=5",
+          "quando": "2026-12-15T16:43:02+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "'Vingadores: Doutor Destino': Primeiras impressões dizem que o filme é \"cansativo\" e \"decepcionante\"",
+          "original": null,
+          "fonte": "CinePOP Cinema",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUm9xWkQtSFFWanNPVE9fdUQtcmFDc2ZOX2xnX0hMWmh4RU95VXhwdS1kT3g4M3V6V09MZWhmZDJqMUsxQWlhSER5eElybEFTamFFZTVBb1lxNlN4Vmh3bTg0MHoxb0NPQm9rZVFVdUpZSDN1QkozNGZxOUlQUjNSclRMOTliUXFMNzFqWG1YZkJOUEV0OUVHWDJ0M0xVemtvcEJYdUpLekEyVjBVVVdvTmZzSGJ2bEF0cGZYSG43V0E?oc=5",
+          "quando": "2026-12-15T15:50:49+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "‘Doomsday’ é o filme de ‘Vingadores’ com pior crítica de todos os tempos",
+          "original": "‘Doomsday’ is the worst-reviewed ‘Avengers’ film ever",
+          "fonte": "NME",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVW1DSktYVlZWcTFKRURJYlJHR0FvejJXUlVMY2Y1aTNtNlNCdVVnV3ZuTmM3ZF9FWld0LU40ME0yZEdSdW52eFBNMHl6ZldZSGJ0Y2ZfcHZrNmZWSE9ONUd1bGVuSnlzM3BvTHFnSUlERFZQekthSzFuejRrdER3Y05IanB0WWJheXUzLTVpOFRMbVg5cjY5dlJ3?oc=5",
+          "quando": "2026-12-16T11:04:02+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "A ação de ficção científica de 114 minutos de Vanessa Kirby é um sucesso de streaming global 3 dias antes do retorno",
+          "original": "Vanessa Kirby's 114-Minute Sci-Fi Action Is a Global Streaming Hit 3 Days Before Return",
+          "fonte": "Comic Book Resources",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUC0wYUozYTRSMGVwSGhlYXZLY3UxSzF6Z2ZEUHpJcktKaVhVU09nNWJTX1ItRFhWUC1hNW5PVllWejFsQ3JuTWtvSnhVdlRmVDJXUVJWbmdzZmtLLW9GU3kxb3Jia281TnpRMUZWWXpEaTVkcnBNSlZiVGpCY2syZjB4ejhweWczdXZxSC1POGNaUQ?oc=5",
+          "quando": "2026-12-16T03:00:00+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Jamie Campbell Bower",
+      "itens": [
+        {
+          "titulo": "O Senhor dos Anéis: Jamie Dornan não quer tentar superar Viggo Mortensen como Aragorn em A Caçada a Gollum",
+          "original": null,
+          "fonte": "AdoroCinema",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4dEZJUDZuZjNCUWZPYmRRaUNmOV9ldjRFYnpNX1pXRDVJTXVNdjB0ODFnUGhfQmhnNFdudXhPdDZqMm5nX0FnWkRsSUFndWJlcnlLNl95NkRSMFJKSEcxMkVHMENWTVV1OEZ0V3hTVk_SAXZBVV95cUxPSWhOekQ2V3NLcHFlbmM2U3I4X19OSXAtci1YVHE5WHFrUmZGWUkxZ3Fwck9COEJETHg1MVBSR1pkV2pHcy1FSFM2OVg3SFlJcnoxV3I1UjVpYmVEcFNjYTU1OE1tQ3BkLThFLS1nbVhYVzRYZkRn?oc=5",
+          "quando": "2026-12-16T00:00:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "'Always Emily': Lily Collins 'triste' por se despedir do papel icônico",
+          "original": "'Always Emily': Lily Collins 'sad' to bid goodbye to iconic role",
+          "fonte": "Business Recorder",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNcVB4aXlSY1RqUnZQN25LaFhPRDR0Z3IzQXU3ZkxGRkUtMWFOMkVOalZBNmZ0SVlLb1hHbE5vOEdGa19XeVVIRVJVT2tjZm91VXQ1dmxYMDFJdmtFTTlVaF9hZFRlWVBjZlp3QmxBd3FvclpsZkpaMmlBbjFubzVrbU5HX0dTQS1jeWMwSk1uT1FXYVVxQ0xOaHRMd3BhZHdm0gFWQVVfeXFMT21JbjlDcV9LX2xpOGFYTTA0Zjg3SEo1Qjk3ZlU0LUR2emN6czR5cXAySnZUNWw5Zk4tRDB6Y1hWdHZwOEhDRDlBREg0eW9oNFFwVUNERUE?oc=5",
+          "quando": "2026-12-15T15:51:32+00:00",
+          "evento": false
+        }
+      ]
+    }
+  ]
+}
