@@ -1,0 +1,440 @@
+{
+  "data": "2026-12-18",
+  "famosos": [
+    {
+      "nome": "Harry Styles",
+      "itens": [
+        {
+          "titulo": "Harry Styles bate recorde de residência no Estádio de Wembley com 12 shows",
+          "original": "Harry Styles Sets Wembley Stadium Residency Record With 12 Shows",
+          "fonte": "TicketNews",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd3VraTk3c2lZT3lQRDVhaURWUUVwcjJ3MnR2V2Q0SUVXckFtMW5zQ3lmVWM2ZzlUSElWQmphTFhUQmwwWHV0UnlDdlBGWGZOdFpPTVdTR3ZTQUFKTmN5R0Z1dlVKY29XYmtMczJVUGRfXy0zYlI2YVc4X3g5SWVzcE55UEFZRGhKMlF3eWpFazFSbkRqQ1VnOG1FNFptS2dLbkE?oc=5",
+          "quando": "2026-12-17T17:08:29+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Dois estádios brasileiros estão entre os 10 que mais venderam ingressos para shows em 2026",
+          "original": null,
+          "fonte": "Folha de Pernambuco",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVWprNF91T2JPVXY0MzNJUGJFX2tTSld0aDBXdFpTUUlzbkFVSEFZLW9KMXRlXzRLcXBxb1h1WGNXY3BYSXRQakhTbEViTzVqX3BacElaM2RJb2pYdHAwd1lhVVI1YnNPbGpMZkZCVTFRelZsa2c4dlhmTW1Hb0dFdGpMMm5pM0JyZUNGZVpUaDkzSGRTd3FXVXpJcW82ZEYtNENPQjRFa9IBrAFBVV95cUxOazJTZVZLOGdTT19nbXp4ZnNnU3lvT0NsSWRpMlFBck80clM2WXg5VGNWdlNveTVRSEJqVy1jUlo2Q1ZUN2RQWXJxd1BUVjlwSTAzNEQwazA5a3A5b0RZdlBJd0V2YjRTQVBvTlRNMjZHVFRvZG1SdUw1TVR3SDVleW4wN2ptSGdqN2pzWm5ZNTBVQU9MQVIxU0ZwNV9OcFZKdHpWLUNFWTRSYTM3?oc=5",
+          "quando": "2026-12-17T16:32:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Os melhores videoclipes de 2026",
+          "original": "The best music videos of 2026",
+          "fonte": "Ticketmaster Discover",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdkdic29Tb0lBQ05jUEwtRHd0X251WVM3aG9jZC03YTBEcGhheE5yZFhHVnV4VUtEVTZ3Rm9VMjhBb0RFX2FVWlY3QVVKMXA2Y0Jkd3FxOHJWYUlVV3B0d0lfMEd3SlBScVBsdmRWbzFFVkVoN1VYNmVMeHZBSEI3UHRqdUs?oc=5",
+          "quando": "2026-12-18T07:36:09+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Fat Dog Cover Missy Elliot pela primeira vez como uma versão",
+          "original": "Fat Dog Cover Missy Elliot For First Ever Like A Version",
+          "fonte": "Rolling Stone Australia",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3pjNVVkdUVmRTBNRzhzRU1IUnVKRFk1QWxrX2FnYlFMWXBIQTl3NXdhTVdYUWNDeHBHSTQ5bUJZV0RHVXNqNzl6cEx2dU1pNWlvelNIOVI3NGcwRWkyOG5TdG53bktvOEY4WXhfdkkzSzY5SWJHanhPckF1ZFZ2OEVfbHQtdTA?oc=5",
+          "quando": "2026-12-18T03:02:30+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Steve Jones do Sex Pistols ‘Raring to Go’ após a hospitalização, os últimos shows da banda em 2026 acontecendo",
+          "original": "Sex Pistols’ Steve Jones ‘Raring to Go’ After Hospitalisation, Band’s Final 2026 Gigs Happening",
+          "fonte": "Rolling Stone Australia",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNmdhOV92N1FreXVOYnR6THlxeHlwek5OUFUxcllpbkp5Rl9qTW9fUzBMOEh2cXdwQkY0RFpKWjluNjZzLWdmemo4MWxySXNYdzFfdENhc2hKWVZrN2kzTnJ1bVZCRTlXVGRybTNNTzEwdHA0ajlNcFZQdG9JWmdjVXBYSlY5eV9oNTc2Zi16My1lRTNEQjBNMmVUbw?oc=5",
+          "quando": "2026-12-18T02:50:52+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Harry Styles espera gerar impulso econômico de 200 milhões para Londres",
+          "original": "Harry Styles expected to generate 200 million economic boost for London",
+          "fonte": "NBC Montana",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQd0hvckJpSFcwaW1TQnlYWUZBVzFfWTFoQ0NMVW1zQ0FYRnA0cnpxN2M4SzNHbDJMSFZ5Y09KazYtRG15M3dNcjhwdFAzLUhpdFJ4RGpZM2NrOFRsNE1LQVlzOTc1WGtQenRFZE82Z2dsaXhPX2FQcWVBYmpxbnQxc1lGQmUzV05ZQmo4RjctRnFnWjZOY3pEMDZKUHNxNE5zMnlySjVNaVBXMnhwYXJlcXNLazdpSDh4OC15MXhsZkEzM1J2U0JQd3hPTzRrR0R6SC1FTS1ZU1lrZU5SNTJWM3I5VHR6Y2g5bUFjdldsNE4?oc=5",
+          "quando": "2026-12-18T02:29:47+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Emma Watson",
+          "original": null,
+          "fonte": "The Mirror",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaHZjVzRqM2tWQkkxNG5CVm5ab1ByTnVPVl9TVEYyVlJHUGRHeG13QnRnZTI1SHR2RzRRM3FDTk9iX0lxMktvanBPOHU2N1JvSlVvTHpKcnBRUGhMSEprYUpjcENWQVgzaGJuNGhsZDNkSWhjQVFQNkYwclhRY2Y4X1RmRWFLUQ?oc=5",
+          "quando": "2026-12-18T02:11:50+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Ação Católica",
+          "original": "Catholic Action",
+          "fonte": "BBC",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FSzVHZmg5blFHU2s4b3lMclJoY3ZQVktJOU5LUFNrRGlmVEVoUXhtSmp1MUpuam5VbUxib2dpT3VkMFk3SWswUUxGN0FYUXZiZHg4MFBUSmhfNXlHczhIT2RLdzg0a1U?oc=5",
+          "quando": "2026-12-17T23:38:24+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Jonas Brothers",
+      "itens": [
+        {
+          "titulo": "Fãs dos Jonas Brothers trazem memórias de toda a vida para show em Long Island",
+          "original": "Jonas Brothers Fans Bring Lifelong Memories to Long Island Concert",
+          "fonte": "cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KNVFweVBXdkFPWUUxcmVTVTdQTktUVkNzOGQ0cF84eGtzT05DTGgwRFpuejFaczBfNE1uQW5qSG9ubFl3SXI0LUVRRmV5dW5qRUxiMW44ZTl4VDl4WVJsbWRkMVo?oc=5",
+          "quando": "2026-12-18T01:58:24+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jonas Brothers se reúnem no tapete vermelho da estreia de ‘Jumanji: Mundo Aberto’",
+          "original": null,
+          "fonte": "Midiamax",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMFRISTVhUE5wNlNrbU1ZeS1qcEtRTldxMTlfRHI3c1k4RlpwcWItXzQxV3o2RFNxM2IwazFFV1VIOThyVzNBZ3Yya0s4WG41cVZaNkhZb3ViMXU2cGZmU3NOMlBod0cxQjI4VEd1WmtMU294ekRFMW1FakZLMi1BZ0s1ZWZrU1UydlZTZ0pVQllkNTlzZlNOM0wtUG5VeWJSX3Nj?oc=5",
+          "quando": "2026-12-17T20:53:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Dwayne Johnson leva três gerações da família à estreia de Jumanji em Los Angeles",
+          "original": null,
+          "fonte": "bra1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbkVMcVVWX1dRd3U0aGhWN1RoMEpuVGlYVVVHeUlSLWI1akRfdzh4a0IxUlFtdGlUWnJYLWk3MG9OUm12cDJ1ZWtWOUZhM2xreUpSUjlkc2FGR0VmTTU1Y24yNHdKOUZYT3g0VXJQVlozbXE5Mm9hVC1rbEZYcmxfVXkzNWthbGJLb1B2RGZwR24wTDVLN01iY0JSd1RXcE05MC1RTWJHNzAzb0gwUTkxc25fa1VwRmpKX1RFVA?oc=5",
+          "quando": "2026-12-17T18:50:58+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jack Black, Jonas Brothers, Dwayne 'The Rock' Johnson e Kevin Hart na estreia de 'Jumanji: Open World'",
+          "original": "Jack Black, Jonas Brothers, Dwayne 'The Rock' Johnson & Kevin Hart at 'Jumanji: Open World' premiere",
+          "fonte": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTXRUcGtCbmFKT0U2ZHJuSEtFN2RQbDJDMXJDTVgzVHBNQVZyaExWdjhQZFdTN0F5dUpzRDQ1NUNSUmU1UTRYeDg3YWhRZUdadHBFWXVEbWEzVTFMTnZkeUpMVXE2emVDUWZXM3ZUdlBoZW5TRlJqY1h4LXZSZXFQR3hvQ0RyRXpucGxBQ1c3aw?oc=5",
+          "quando": "2026-12-17T16:01:05+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Os Jonas Brothers estão abrindo um bar de férias em Nova York",
+          "original": "The Jonas Brothers are opening a holiday bar in NYC",
+          "fonte": "Time Out Worldwide",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWWhrenluVzg0NjVhem5QWnRIcEtBdUZsV3g2eDZFUFl1UkFqVU9MMDVGWDFsLTVYemVQM2VXUW5lOHBYWUc5OUpkTko4OEtEd24yOWxVTEFwMURSNDQ5S3NBOGtEQWtQM2NYWktVTklWalpFTC1xRzRJTnVrX3k1b2lWVGd0S1h1cVl4LU54MDZHZlV3cDlqTDktVlQ0Rk1uRFUycktlVURaZUMzc2d0YTZXczRldjd4QVlhUTVQdERLY1E?oc=5",
+          "quando": "2026-12-18T04:14:10+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "ABC traz apresentações do Jingle Ball 2026 para especial de feriado",
+          "original": "ABC Brings Jingle Ball 2026 Performances to Holiday Special",
+          "fonte": "BeritaJejaring.co.id",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KRE1sbGpJODIzdjdxMThfNVZ5a0JyXzVDakNIMzRQUkVGckpqbGltb3NTek9BNExFNVg4OEUtSUVLWDBzSlpKSXhDQ1NiYXgyRDJvODc5dXVRMlN2ZnFmNldiVUs1eXBvWjhkV3VsYUY?oc=5",
+          "quando": "2026-12-18T01:59:22+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Jonas Brothers abrem pop up bar de Natal em Nova York",
+          "original": "Jonas Brothers Open Christmas Pop Up Bar in New York",
+          "fonte": "cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aYkcwUE9sR2xIaHVOZDRaRHJVeWtMdUx4ZXRSTDRCUHpLNGhfRFVodmJBZmZoU204YmsxUmxkYTlfWVFma2EwTzExLTlYOGxBang2QmFLM29VSVQwWnVqYWhuTlFvdk9XRlRUXw?oc=5",
+          "quando": "2026-12-18T01:47:43+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Jonas Brothers lançam mercado de férias de três dias e taberna no Soho",
+          "original": "Jonas Brothers Launch Three-Day Holiday Market and Tavern in Soho",
+          "fonte": "gadget.qoo10.co.id",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMXl5RVlneDIzSXVOU1RuUGtMQzJTNURMUllseW5pd293TlJETFRWOHpKaHM1d0w0TE5nbmxnVE1BSnJVUkg5dWxMUW5hVjFPS1BPWWtseWV4bkNyRlF4b1NUTzhoRkpIc0ttc0szcjYyV0ZSTUcxQ3BBcHhQWHBNTF9FZw?oc=5",
+          "quando": "2026-12-18T01:42:40+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Kevin Jonas",
+      "itens": [
+        {
+          "titulo": "Fãs dos Jonas Brothers trazem memórias de toda a vida para show em Long Island",
+          "original": "Jonas Brothers Fans Bring Lifelong Memories to Long Island Concert",
+          "fonte": "cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KNVFweVBXdkFPWUUxcmVTVTdQTktUVkNzOGQ0cF84eGtzT05DTGgwRFpuejFaczBfNE1uQW5qSG9ubFl3SXI0LUVRRmV5dW5qRUxiMW44ZTl4VDl4WVJsbWRkMVo?oc=5",
+          "quando": "2026-12-18T01:58:24+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jonas Brothers se reúnem no tapete vermelho da estreia de ‘Jumanji: Mundo Aberto’",
+          "original": null,
+          "fonte": "Midiamax",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMFRISTVhUE5wNlNrbU1ZeS1qcEtRTldxMTlfRHI3c1k4RlpwcWItXzQxV3o2RFNxM2IwazFFV1VIOThyVzNBZ3Yya0s4WG41cVZaNkhZb3ViMXU2cGZmU3NOMlBod0cxQjI4VEd1WmtMU294ekRFMW1FakZLMi1BZ0s1ZWZrU1UydlZTZ0pVQllkNTlzZlNOM0wtUG5VeWJSX3Nj?oc=5",
+          "quando": "2026-12-17T20:53:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Dwayne Johnson e Jack Black fazem uma serenata para a multidão na estreia de ‘Jumanji: Open World’",
+          "original": "Dwayne Johnson and Jack Black serenade the crowd at ‘Jumanji: Open World’ premiere",
+          "fonte": "Gold Derby",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUWgtam5wYm5kRXpTYzVLdXVYbVFyZTVjLWc2SU9zSzFNb3Jsek1CdHctQnF2MnNCVXhfV1FHcE1nRTI3V2w0NFhha3VIWW1CUEkzd0xUSk0zTmpxRTRhZHBoQktOYkJMWjNPWks2REFpc0xVWndVenN4alBiMkV2Wm00Y3VqT0l6N0dJ?oc=5",
+          "quando": "2026-12-17T19:15:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Estrelas de Jumanji: Open World desfilam no tapete vermelho em Los Angeles",
+          "original": null,
+          "fonte": "bra1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVVRUQTI5QVBqeXpVVGZ0Sm9SMDFnUzRrNEYySmZPT1VqdXhrVHBCRG9WZjItX0xhQy01VFpBbGJvN19uOHl6TWN1cjVKY3gxeG9STzZRaXZ1MVdQbG9MancwNE92ZHNVdWFOM1Y4d2Z5Z2xnYkxPODdTYnM1OS1jSmxpb1l6ckhlT1A5ZnJUUnp1QUp2OEozaW51T0Nac0RzVVdFVnNkNXpqVlp1QVFmT084dw?oc=5",
+          "quando": "2026-12-17T18:57:41+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Dwayne Johnson e Kevin Hart assistem à estreia de ‘Jumanji: Mundo Aberto’",
+          "original": "Dwayne Johnson, Kevin Hart attend 'Jumanji: Open World' premiere",
+          "fonte": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOWxLRDQtaVQ0WWhMUmZHRmVxS1pnWW1fcENqX3NFNlpNRGcxR1NGU2NZOEMzR3ctRkw5YU9IWHBQUTN2NWlBT2dWYXRPZ3haeVJMRmRKajBOdjFkclUwM21FNnFrRjlnSHhDdktvSzViZHV3SG5LTDAyOXF4MXNVWTBBRmJuV0EwVTRnTGtENzJ3Z3QwQ3RoWXhhRV91NkVzVzFmWF8zZXJZM2plWGVnRjctWXo5TEU?oc=5",
+          "quando": "2026-12-17T14:12:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Os Jonas Brothers estão abrindo um bar de férias em Nova York",
+          "original": "The Jonas Brothers are opening a holiday bar in NYC",
+          "fonte": "Time Out Worldwide",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWWhrenluVzg0NjVhem5QWnRIcEtBdUZsV3g2eDZFUFl1UkFqVU9MMDVGWDFsLTVYemVQM2VXUW5lOHBYWUc5OUpkTko4OEtEd24yOWxVTEFwMURSNDQ5S3NBOGtEQWtQM2NYWktVTklWalpFTC1xRzRJTnVrX3k1b2lWVGd0S1h1cVl4LU54MDZHZlV3cDlqTDktVlQ0Rk1uRFUycktlVURaZUMzc2d0YTZXczRldjd4QVlhUTVQdERLY1E?oc=5",
+          "quando": "2026-12-18T04:14:10+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Jonas Brothers abrem pop up bar de Natal em Nova York",
+          "original": "Jonas Brothers Open Christmas Pop Up Bar in New York",
+          "fonte": "cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aYkcwUE9sR2xIaHVOZDRaRHJVeWtMdUx4ZXRSTDRCUHpLNGhfRFVodmJBZmZoU204YmsxUmxkYTlfWVFma2EwTzExLTlYOGxBang2QmFLM29VSVQwWnVqYWhuTlFvdk9XRlRUXw?oc=5",
+          "quando": "2026-12-18T01:47:43+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Jonas Brothers lançam mercado de férias de três dias e taberna no Soho",
+          "original": "Jonas Brothers Launch Three-Day Holiday Market and Tavern in Soho",
+          "fonte": "gadget.qoo10.co.id",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMXl5RVlneDIzSXVOU1RuUGtMQzJTNURMUllseW5pd293TlJETFRWOHpKaHM1d0w0TE5nbmxnVE1BSnJVUkg5dWxMUW5hVjFPS1BPWWtseWV4bkNyRlF4b1NUTzhoRkpIc0ttc0szcjYyV0ZSTUcxQ3BBcHhQWHBNTF9FZw?oc=5",
+          "quando": "2026-12-18T01:42:40+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Joe Jonas",
+      "itens": [
+        {
+          "titulo": "Fãs dos Jonas Brothers trazem memórias de toda a vida para show em Long Island",
+          "original": "Jonas Brothers Fans Bring Lifelong Memories to Long Island Concert",
+          "fonte": "cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KNVFweVBXdkFPWUUxcmVTVTdQTktUVkNzOGQ0cF84eGtzT05DTGgwRFpuejFaczBfNE1uQW5qSG9ubFl3SXI0LUVRRmV5dW5qRUxiMW44ZTl4VDl4WVJsbWRkMVo?oc=5",
+          "quando": "2026-12-18T01:58:24+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Estrelas de Jumanji: Open World desfilam no tapete vermelho em Los Angeles",
+          "original": null,
+          "fonte": "bra1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVVRUQTI5QVBqeXpVVGZ0Sm9SMDFnUzRrNEYySmZPT1VqdXhrVHBCRG9WZjItX0xhQy01VFpBbGJvN19uOHl6TWN1cjVKY3gxeG9STzZRaXZ1MVdQbG9MancwNE92ZHNVdWFOM1Y4d2Z5Z2xnYkxPODdTYnM1OS1jSmxpb1l6ckhlT1A5ZnJUUnp1QUp2OEozaW51T0Nac0RzVVdFVnNkNXpqVlp1QVFmT084dw?oc=5",
+          "quando": "2026-12-17T18:57:41+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "“Resenha dos Amigos” mistura estilos e vira fenômeno na web",
+          "original": null,
+          "fonte": "Surgiu",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRE01ZlpORHQ4bGlKd3RtNm5aRnRYYXYtbVFiT3Q4czJ5RGllRERrU3hOMnNvSExTSGJEbjMwT1B2Z25qWHZQZWx0VmxKY0ZhWHQ2R2p4RUZkTG0yd19DMlo5N3gyY1l0a19RTGdTaE9SRWV3QlVSZlBwWFB2SmFrUDFGcFZ3Uk5ZcVNvLWNRZVJnOGVlYU1yNVV4dFlCQklwTFZjQUV3bGt4T2FJaEUtTTdpWkRrNVlMWEE?oc=5",
+          "quando": "2026-12-18T10:30:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Os Jonas Brothers estão abrindo um bar de férias em Nova York",
+          "original": "The Jonas Brothers are opening a holiday bar in NYC",
+          "fonte": "Time Out Worldwide",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWWhrenluVzg0NjVhem5QWnRIcEtBdUZsV3g2eDZFUFl1UkFqVU9MMDVGWDFsLTVYemVQM2VXUW5lOHBYWUc5OUpkTko4OEtEd24yOWxVTEFwMURSNDQ5S3NBOGtEQWtQM2NYWktVTklWalpFTC1xRzRJTnVrX3k1b2lWVGd0S1h1cVl4LU54MDZHZlV3cDlqTDktVlQ0Rk1uRFUycktlVURaZUMzc2d0YTZXczRldjd4QVlhUTVQdERLY1E?oc=5",
+          "quando": "2026-12-18T04:14:10+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Jonas Brothers abrem pop up bar de Natal em Nova York",
+          "original": "Jonas Brothers Open Christmas Pop Up Bar in New York",
+          "fonte": "cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aYkcwUE9sR2xIaHVOZDRaRHJVeWtMdUx4ZXRSTDRCUHpLNGhfRFVodmJBZmZoU204YmsxUmxkYTlfWVFma2EwTzExLTlYOGxBang2QmFLM29VSVQwWnVqYWhuTlFvdk9XRlRUXw?oc=5",
+          "quando": "2026-12-18T01:47:43+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Jonas Brothers lançam mercado de férias de três dias e taberna no Soho",
+          "original": "Jonas Brothers Launch Three-Day Holiday Market and Tavern in Soho",
+          "fonte": "gadget.qoo10.co.id",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMXl5RVlneDIzSXVOU1RuUGtMQzJTNURMUllseW5pd293TlJETFRWOHpKaHM1d0w0TE5nbmxnVE1BSnJVUkg5dWxMUW5hVjFPS1BPWWtseWV4bkNyRlF4b1NUTzhoRkpIc0ttc0szcjYyV0ZSTUcxQ3BBcHhQWHBNTF9FZw?oc=5",
+          "quando": "2026-12-18T01:42:40+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Jonas Brothers abrem mercado de férias e taverna no Soho",
+          "original": "Jonas Brothers Open Holiday Market and Tavern in Soho",
+          "fonte": "BeritaJejaring.co.id",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUZjkzV1l5dUZwbzI3dFpNaU1RNFExdnp5dkhYdDNFa0xnY1ItbHhCMlRzWUZxQnMyN01BSFZ4cExUTzRJajFVaFM2QnhWYWRXXzA0c0s2a1FGTlZVMlEyMF83c0pBX3BWNG9VaF9Mb180X0dqYW1R?oc=5",
+          "quando": "2026-12-18T01:41:15+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Jonas Brothers abrem Holiday Market and Tavern em Nova York",
+          "original": "Jonas Brothers Open Holiday Market and Tavern in New York",
+          "fonte": "Peradaban.id",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fM3dJRUZoQWxJbFpMWG1mbVRtRy1IQVhPNy1md09mLXIwX0NtbXZsVWZ6MHFZeVFfWWE2bkhsOGpDUGYzQUFvM1pEaHFjTHAtWTZkQVRHNVh2eC01M3RKRHlNUThrc1ExSXY3SA?oc=5",
+          "quando": "2026-12-18T01:39:04+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Nick Jonas",
+      "itens": [
+        {
+          "titulo": "Dwayne Johnson homenageia Robin Williams em novo Jumanji com peça original do primeiro filme",
+          "original": null,
+          "fonte": "NCNews",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUWU1MEVwT01YNURhM0tfQVJwVE5ONUJJak9lSWM0dDlObkVIUmFmY25ZVnl6a3Z0dmctSnVDQ252MGg5VFFhZ3NjRTlkMUZCXzBnSEFMVzduVFhlR2FXMWVFMHZobEQwWUtmN2xVS1J1WmtKT1NmRzJyTERQeWhvZXV0WFlXSGVJZHdKNHZHUHNHeU9FUlFv?oc=5",
+          "quando": "2026-12-18T11:29:49+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Fãs dos Jonas Brothers trazem memórias de toda a vida para show em Long Island",
+          "original": "Jonas Brothers Fans Bring Lifelong Memories to Long Island Concert",
+          "fonte": "cwibc.co.id",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KNVFweVBXdkFPWUUxcmVTVTdQTktUVkNzOGQ0cF84eGtzT05DTGgwRFpuejFaczBfNE1uQW5qSG9ubFl3SXI0LUVRRmV5dW5qRUxiMW44ZTl4VDl4WVJsbWRkMVo?oc=5",
+          "quando": "2026-12-18T01:58:24+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jonas Brothers se reúnem no tapete vermelho da estreia de ‘Jumanji: Mundo Aberto’",
+          "original": null,
+          "fonte": "Midiamax",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMFRISTVhUE5wNlNrbU1ZeS1qcEtRTldxMTlfRHI3c1k4RlpwcWItXzQxV3o2RFNxM2IwazFFV1VIOThyVzNBZ3Yya0s4WG41cVZaNkhZb3ViMXU2cGZmU3NOMlBod0cxQjI4VEd1WmtMU294ekRFMW1FakZLMi1BZ0s1ZWZrU1UydlZTZ0pVQllkNTlzZlNOM0wtUG5VeWJSX3Nj?oc=5",
+          "quando": "2026-12-17T20:53:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "‘Jumanji: Mundo Real’ é um filme de Natal, garante Dwayne Johnson",
+          "original": null,
+          "fonte": "CinePOP.com.br",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQW1Ta2JuM1NPMXA5YVlzdHMybzFUVnhHXzRXVjNnV29vcE13ZDFJc0Rrb0NiakNzQUxMdEZaSHAxbkNOQlRhOTd6Vm1OM2FmU1pqTXZfVTRYclRrSjNJUG9IaXVFLXdoQ2plVDdSMHhhTV9lQ1BOTE5ma0gweVZ2OUNuc1BscW9DWXBYT20xMHo5aUFiQ0xJ?oc=5",
+          "quando": "2026-12-17T20:44:45+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Estrelas de Jumanji: Open World desfilam no tapete vermelho em Los Angeles",
+          "original": null,
+          "fonte": "bra1.com.br",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVVRUQTI5QVBqeXpVVGZ0Sm9SMDFnUzRrNEYySmZPT1VqdXhrVHBCRG9WZjItX0xhQy01VFpBbGJvN19uOHl6TWN1cjVKY3gxeG9STzZRaXZ1MVdQbG9MancwNE92ZHNVdWFOM1Y4d2Z5Z2xnYkxPODdTYnM1OS1jSmxpb1l6ckhlT1A5ZnJUUnp1QUp2OEozaW51T0Nac0RzVVdFVnNkNXpqVlp1QVFmT084dw?oc=5",
+          "quando": "2026-12-17T18:57:41+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Jumanji: Mundo Real ganha trailer final dublado e estreia em 7 de janeiro no Brasil",
+          "original": null,
+          "fonte": "Sopa Cultural",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE95MUdNUWpqczVxSmpYanZSc2ZTaWYxak5ESXhBRnVEWEZNY2YtN0NZZ2d0Uy01aTVGT21vVU9ISlNibmRRVWZXLVFUandTREtCNnF6NjNrbWhxa1ZVQWEwWTdvUFdsbWtMTHZhMW9Teml2aGlZ?oc=5",
+          "quando": "2026-12-17T17:00:38+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Dwayne Johnson e Kevin Hart assistem à estreia de ‘Jumanji: Mundo Aberto’",
+          "original": "Dwayne Johnson, Kevin Hart attend 'Jumanji: Open World' premiere",
+          "fonte": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOWxLRDQtaVQ0WWhMUmZHRmVxS1pnWW1fcENqX3NFNlpNRGcxR1NGU2NZOEMzR3ctRkw5YU9IWHBQUTN2NWlBT2dWYXRPZ3haeVJMRmRKajBOdjFkclUwM21FNnFrRjlnSHhDdktvSzViZHV3SG5LTDAyOXF4MXNVWTBBRmJuV0EwVTRnTGtENzJ3Z3QwQ3RoWXhhRV91NkVzVzFmWF8zZXJZM2plWGVnRjctWXo5TEU?oc=5",
+          "quando": "2026-12-17T14:12:00+00:00",
+          "evento": true
+        },
+        {
+          "titulo": "Em fotos: Dwayne Johnson e Kevin Hart assistem à estreia de 'Jumanji: Open World' - Todas as fotos",
+          "original": "In photos: Dwayne Johnson, Kevin Hart attend 'Jumanji: Open World' premiere - All Photos",
+          "fonte": "UPI.com",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ1dWSGhIZXZSNVBGTWdGYU5qdGlZR3BNMHo5SnlINmJBY2Y3WERHSkZWR3VjUm82NnBfYldreTJvN3hhMmE0WXowTEdJcnA1WjFyX1N1N1Q5M25WUjJwRktWVUN0TzB2RHNLM2xoVm1iU2E0NzQ0STFiMVgyMjVYb1RtT0NBZDFZQ0ZjM2xTMjZVZjNOQzA2b1FWSXcwdGFyUDR1bGR4Y0hsN29FY1ZqOHpJbw?oc=5",
+          "quando": "2026-12-17T14:11:00+00:00",
+          "evento": true
+        }
+      ]
+    },
+    {
+      "nome": "Joseph Quinn",
+      "itens": [
+        {
+          "titulo": "‘Vingadores: Dia do Juízo Final’ da Marvel chega aos cinemas de Bangladesh",
+          "original": "Marvel’s ‘Avengers: Doomsday’ hits Bangladesh cinemas",
+          "fonte": "bdnews24.com",
+          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfMHUzREQ5aHpxTUViNExidmpUd2ZGUVduODBnSDFBUmJzTExFdUhqeVpJRENJZWhPbFFQV2E2RWVCZDdaWjZrZ01lRm9jaXVGYmE1Wm1FTms?oc=5",
+          "quando": "2026-12-18T09:27:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Avengers-Doomsday: principais detalhes sobre Doctor Doom, o retorno dos heróis e como ele configura guerras secretas",
+          "original": "Avengers-Doomsday: Key details about Doctor Doom, returning heroes and how it sets up Secret Wars",
+          "fonte": "WION",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWWtmNVRENUpjUHNtbmZkMXpmYThPek50Zll6cldGLUozMFBlUUVZcTBLendTU2wyU1ZzTDFMX0t0YlJKemYyamlsS3IwUGVRSnM1NmlrQTVIam1Rc2ZwVVZwNWdQSUw5VWl5c1dzUEZOeHdUdVB6Mzc4MTZNeS1fMmJqM202Y3Z2dmVqX1F6blNrY2dUTHRydHE1UGx5aHVYOF92Y2RkaFFtVUxQQmFUSGtrc2tCdThkbFJHVzdWa1hVaURTVUlsc2V6S29JQzlMN0xoa1JCWQ?oc=5",
+          "quando": "2026-12-18T08:33:00+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Revisão do Juízo Final dos Vingadores",
+          "original": "Avengers Doomsday Review",
+          "fonte": "CineJosh",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZWXNPNzJaX0lQTVRRR0xFUnloTl83VGxLU01xV3JoU3dlVHlOX2xWMFd4U3RXMEJMaFFqUGNSblQtRWhWYUlwaGZLY0JTa1duQjk0UUQzY0E2c09VWWRKbk1wa2NzNkl4dWhJazVhWQ?oc=5",
+          "quando": "2026-12-18T06:34:31+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Revisão de Vingadores: Dia do Juízo Final (2026)",
+          "original": "Avengers: Doomsday review (2026)",
+          "fonte": "Lyles Movie Files",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBNa2tka2c4RmlvWnNtTFctdXBSRFVhVkM0ZUJYX3dVTTVQU0pQdWQ1bUtJOV9JM0wzR0s0NkFGeWFnYmdrMHliaFFaZEQ2dkZ3eHB1VFA3R3l5SEUwaFRlYU9vaTB4SkRNdVg4bldMbzRBSGNha0I1aA?oc=5",
+          "quando": "2026-12-18T05:52:08+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Avengers Doomsday une heróis da Marvel em novo filme Team Up",
+          "original": "Avengers Doomsday Unites Marvel Heroes in New Team Up Film",
+          "fonte": "bsinews.id",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoaW1tY1h4SFFXSk1LbzR3ZkVKVGh4YnJ0Q1pXemxoNEE2SXNKVWFDMl9aX3owcV9ObF85ZGRRZjU2ald6VFdRWFRMVXpfdEQwZmg0TDYyOGpod1B6M3pPdmxjRC03QWVF?oc=5",
+          "quando": "2026-12-18T05:46:56+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "10 personagens com mais tempo de tela em Vingadores: Dia do Juízo Final",
+          "original": "10 Characters with the Most Screentime in Avengers: Doomsday",
+          "fonte": "The HoloFiles",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5BVlFDb2pfcE9yOF81SThuSFpQTU8xZXlmdnhOdWpTWnlaYXlUbUtBRE1SeTdubmZxRC1yYkNRY1JsNWR1WEZLanVaV0g2M2ZzNC1QbGZURjUydlduMTZicklIQmtfSkV5bWRfNDBiR183T00?oc=5",
+          "quando": "2026-12-17T22:32:12+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Simu Liu aborda o comentário viral de Anthony Mackie sobre odiar Avengers: Doomsday Co-Star",
+          "original": "Simu Liu Addresses Anthony Mackie’s Viral Comment About Hating Avengers: Doomsday Co-Star",
+          "fonte": "ComingSoon.net",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSHBBbGl5SDc4aFNibDk3YmI3UkVzNlhWcnY5cC13Y0JfNVRYYVJnaVc5R2VjSmtMcUZjV2JfQnBxT1dyclI3REd2RHRRSFBiWmdFZjl1Z05MaE9Jb25zTERqVWxnZFEtdlZwVXFCWVVaODc4c20tVU5ic09FNnZNRFJ0eEVacnBWSEREaWlYQUo4OUVKZ09rdjJNam51c3ZsRTlkctIBqgFBVV95cUxNQ0gyNV9ST2FFNmtxclBQT0VXLWxWYTlTT2tQNnltemxlZkZveno4S2FCa18wRUszcDB0RG81YjZnS0dWU0s2N0h5TkhLd1B5c1djUVlwNEtHMWhLb0xPM0FRcHU0SDhBRlpOcGhRS2ExVk1JSE5QS28wc2NMRk1UeWJyaHkyeHQ5cmZKeHIxekk5X3FiRmFYRFRnN2dnTXBkT3lUYjNheGNhZw?oc=5",
+          "quando": "2026-12-17T20:48:24+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "Vanessa Kirby discute as filmagens de Vingadores Perigosos: Cenas do Juízo Final: ‘I Overheated’",
+          "original": "Vanessa Kirby Discusses Filming Dangerous Avengers: Doomsday Scenes: ‘I Overheated’",
+          "fonte": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOemkzcldzQWpIQlhjVmNBcjZObUw3QXN2QlpVSHFWVHZIMm1Cd19UTUs5MmZLb0ZQSU5xbXE0Z0plbnpaSmlUb3gxd2VLOGY4YTZIOXBRbkM3M0JQaWlxd2EwSGVTdGkzMTlsdHRIWFEwTmpoVmIzSHZLR20xbUxpX0VKLVd4THVxcFdSMjJXVENKaDl6S1JITnlueHdFaUhibXlYQl9Ia1Q5dDhCZWNUNWpxZFd2QmRPRjhSTDktaTRRRnVidlJJVTA5dWpadUF3bFhDMnlSSTU?oc=5",
+          "quando": "2026-12-17T18:04:49+00:00",
+          "evento": false
+        }
+      ]
+    },
+    {
+      "nome": "Jamie Campbell Bower",
+      "itens": [
+        {
+          "titulo": "Precisa assistir",
+          "original": "Need to watch",
+          "fonte": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tSlhXYVRNTzV5OEQyYmx2NWVGMkhNWkZlMzdvZUlYZEhzLUNkYUhKNTRaWTE4LVhtbU4ta1Utd0U4QU5CbEY0cnR3c0JJcjl3YUlwMnhVY3c5Q0NtV0VhRmxnY1QtQQ?oc=5",
+          "quando": "2026-12-18T01:07:11+00:00",
+          "evento": false
+        },
+        {
+          "titulo": "No set com Charlie Vickers e Jamie Campbell Bower para a terceira temporada de The Rings of Power",
+          "original": "On Set With Charlie Vickers and Jamie Campbell Bower for The Rings of Power Season 3",
+          "fonte": "Sharp Magazine",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGdYWU1lY01BS0ZlR25JX3Vmc0g5WUQtVlRMZmtKNjhkRTdLZUNfVHJYQkFrWl9CU0RlYVNlVkpiOVg0d2FKQ1NkNFJDbERfT1AzRXRMRTZPdTFMM2EtQkNORFY4UkhOSXNuN2R4TlU1MG1KY1B4WFdUb0tXMVJ2UjRvQzlPRUlYejVHdzJ4REFGUlFDWkR4VGNDd2h0QXc?oc=5",
+          "quando": "2026-12-17T20:26:51+00:00",
+          "evento": false
+        }
+      ]
+    }
+  ]
+}
