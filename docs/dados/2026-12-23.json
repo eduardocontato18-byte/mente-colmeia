@@ -1,0 +1,175 @@
+{
+  "data": "2026-12-23",
+  "famosos": [
+    {
+      "nome": "Harry Styles",
+      "slug": "harry",
+      "itens": [
+        {
+          "titulo": "Assista: Estilo do NCT127 | Harry Styles",
+          "original": "Watch: NCT127 Styling | Harry Styles",
+          "fonte": "BuzzFeed",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OTC1iVU8xU0lCaWhnQ0lIQ1gtQXBmR2tvRHZZcXd6RnFPME5zNlNlMkd4c3UtMUQwdnVZZ0xEX1NjaFJ3ZDZVTjlzVU8xRXFlMGtCOTNB?oc=5",
+          "quando": "2026-12-23T01:12:30+00:00",
+          "evento": false,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        }
+      ]
+    },
+    {
+      "nome": "Jonas Brothers",
+      "slug": "jonas-brothers",
+      "itens": [
+        {
+          "titulo": "Os Jonas Brothers prestam homenagem ao falecido Frankie Valli durante show em Nova Jersey",
+          "original": "Jonas Brothers pay tribute to late Frankie Valli during New Jersey concert",
+          "fonte": "Mirchi Plus",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMXFaVGE5R0ttMTNhZU1hNmpmclBtSkpsaV9ISG84YmlydGQwdXh0TVdzVXRQY0xNVFR4Rmh4cm5MRlNhbnhTRUdkM3hwNEFOdmpKXzhMbkhTQlVueUgyNnZYQzc4TExtV3hTSlVTNndURXNCcG1lRnAwZVYxMWc0YXhlM1ctR2lhQmN3cGozTDhTdVk?oc=5",
+          "quando": "2026-12-23T08:30:00+00:00",
+          "evento": true,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
+        {
+          "titulo": "Os Jonas Brothers homenageiam Frankie Valli em Newark com um tributo comovente em um grande show de retorno | Crítica",
+          "original": "Jonas Brothers honor Frankie Valli in Newark with touching tribute at huge homecoming concert | Review",
+          "fonte": "Yahoo",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ1NNYmNXa3FCMzA5cWZLUHU5SW5hemtZX3poWkFGeHJFakJveHduZlhhM1BzZGFCNnVXQUN0YzhOZGlMdGVTS2xMc2p1MXNMeXNWREVHODk3d3RGVFRjZ2ZKWWQtREpuTmxKSmNsX3RkaVlvdnZ3RVJjT2hfM200anA0RWZGb2ZadHQ0REV2RFV1bHlFREF1azYtR2N4OVJWSDVCb0J2YWtIekMtN2c?oc=5",
+          "quando": "2026-12-22T14:50:42+00:00",
+          "evento": true,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
+        {
+          "titulo": "Os Jonas Brothers prestam homenagem a Frankie Valli durante show em Nova Jersey",
+          "original": "Jonas Brothers pay tribute to Frankie Valli during New Jersey concert",
+          "fonte": "myTalk 107.1",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNR0txcjdFZGdNdGJGdVdndjhaRzhJdDd5YUtnYVdMbEZwQUg2enczbnNsU1VjRnJjcGxTendEc3pVbGlFdmdBbEpvU2poeFpGMTBSZDltLURmeDdtWG9HWFVPRy1JLXVmOWNCeEhjMU9UaVR0SE5FYVk5azVOc3U4bjJYeGxXX3B5WVkyUVZWd0ZGSlJfWnFRN3F6MzFoaDBYSWpVTlctbmpMVFY0VW16ODlHa3dvREk?oc=5",
+          "quando": "2026-12-22T14:30:29+00:00",
+          "evento": true,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
+        {
+          "titulo": "Os Jonas Brothers prestam homenagem a Frankie Valli com um cover dos Four Seasons",
+          "original": "Jonas Brothers Pay Tribute to Frankie Valli With Four Seasons Cover",
+          "fonte": "Billboard",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa3FYMnN6R055UWw5OHE4TVZHbW5Db0JvckRwTU4tdnRkeHZXUjkzNldBeUc0TXBrUmpRS182bXZYOEJpUTR2bGVjTDlhWllaTlNBdVFqVzFPZWJ3d0dPR0JzajNaS3JyRGd0RElyUWdseWFqSk55a056amVCSDcwWl9qMGFfY1pUSXJQbFU4VmpSVXRZelZpR3hWVWhCY1k1TWJwZEY4SFZXUzY1?oc=5",
+          "quando": "2026-12-22T13:14:14+00:00",
+          "evento": false,
+          "rumor": null,
+          "radar": [],
+          "confiavel": true
+        },
+        {
+          "titulo": "Jonas Brothers prestam homenagem emocionante a Frankie Valli - Music-News.com",
+          "original": "Jonas Brothers pay emotional tribute to Frankie Valli - Music-News.com",
+          "fonte": "Music-News.com",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWG5WQlZTY0RKdnpOdUpKaTJwMHo5MGtuZnZnSHh1UWZNS3FRRlRHVzE0WkJTN1BTSEdrQTMyV1hCNEYyTzVScUVidktoejZ5NUQzWndSckcybkg3YUxkdVE3bVU4TmNmT0RXTk1vTExmSlpEYThaZXVNQjBGNjdvbEpkaWVEazh0VXZQMjFVQklKN3FLb29CVzR0UQ?oc=5",
+          "quando": "2026-12-23T08:14:52+00:00",
+          "evento": false,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
+        {
+          "titulo": "Jonas Brothers Pay Tribute to Frankie Valli With Live ‘Can’t Take My Eyes Off You’ Cover",
+          "original": null,
+          "fonte": "IMDb",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xdkNlZmtmQTVCaDRlTGM1N3VtbENGV3lNRG5VaHBTRlg2bmNpMkN3ZDg3QzYxN1VsMjRfdExyc1ZIRk9GeWx2VERaR0hQQVRDTUE?oc=5",
+          "quando": "2026-12-22T23:32:49+00:00",
+          "evento": false,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
+        {
+          "titulo": "Olivia Rodrigo, Jonas Brothers e Hilary Duff celebram o Natal com um especial musical. Veja aqui como assistir",
+          "original": "Olivia Rodrigo, Jonas Brothers and Hilary Duff celebrate Christmas with a musical special. Here’s how to watch",
+          "fonte": "https://latination.com/",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQjVsa0hwZmxDUEhGeHA2SlBYVWVGczlwcWZ6MDdjS0RzS3RjOU9OOC1JN2pGaVN3MEUwemg2dmYzUkFXX3RKSXJZMnM2aGc1SnBRT3ZmT0xVZlJrQ0xEV3p0TmRsWnYxQXpBYjN1ZHBab3BOeFJjcHphS3hnRFk3MmJfV3lEWmJXcGhsY1pEWQ?oc=5",
+          "quando": "2026-12-22T21:51:15+00:00",
+          "evento": false,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
+        {
+          "titulo": "Jonas Brothers homenageiam Frankie Valli com cover de \"Can't Take M...",
+          "original": null,
+          "fonte": "Alpha FM 101.7",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR1lCNWRoTllCaThQb2FKTTlRT1pnZ2dXQWNlLXRxV0Z0UG5vTGFOc01EUVlpcHlhM0FHX3hGUmZoeF82aGMzQ3EtSDJKWnd3MUprNHBTVmppUEhPUVpaT0s5NzlzLTBvQ2NVa3NrQ210dlNUZGxULTMwQW85UC1aekdUREEzeDlEdzFnUjgwd2xDU2VjZTV6b1RoTkdBWFcyY2dlcE84VnZoR29Pb1lJQg?oc=5",
+          "quando": "2026-12-22T19:32:35+00:00",
+          "evento": false,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
+        {
+          "titulo": "Os Jonas Brothers homenageiam Frankie Valli com um cover de \"Can't Take My Eyes Off You\", informa a People",
+          "original": "Jonas Brothers honor Frankie Valli with ‘Can’t Take My Eyes Off You’ cover, People reports",
+          "fonte": "Digg",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yS3NhTlhsM1FyVDNsN2pXazE0MGVLTVJYeU5aU2Y0STdpa2huQm9ETXplSTRpd0toTTVvSmNsSnI1aTVNcGhPRDE0S2MtZmh6?oc=5",
+          "quando": "2026-12-22T16:44:04+00:00",
+          "evento": false,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
+        {
+          "titulo": "Os Jonas Brothers prestam homenagem a Frankie Valli em Newark",
+          "original": "Jonas Brothers Pay Tribute to Frankie Valli in Newark",
+          "fonte": "KarloBag.eu",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYjRtV0phSVl0T0wxaFhqLWdTaUthdzZiNElsMmVsdWEwRzFfQkxVNG1lQVlCSVR6VG1OV3FMVDVsYzBud1ZmMEJBZ1NqZW5fNy1Ycm5VamxRX1lzUV9nWmRQc0ZLMlZuTmFSa3RXemI2RmJwbkdpMEwtSXN0SU5qcDY4aG42dnR2OURCa3psQ21rY1A1c1ZhNGFmcnJ6LVRtR0lNdE5BU2JfZTR0Slo3bnRuTkFTNEE?oc=5",
+          "quando": "2026-12-22T15:19:10+00:00",
+          "evento": false,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        }
+      ]
+    },
+    {
+      "nome": "Kevin Jonas",
+      "slug": "kevin",
+      "itens": [
+        {
+          "titulo": "Kevin Jonas fala sobre a \"tempestade estressante\" que atingiu o dia do seu casamento",
+          "original": "Kevin Jonas talks about ‘stressful storm’ that hit on wedding day",
+          "fonte": "The News International",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOR2xTWENldTRCYUFPR1RNQW4wNmtKYVYwaUtEb1IzVVhLWms3ZmQ0WUVzWUJhV2w2VHI4OERhVHByeHZVOWM0UDVIMnlFZDlEOTNkT0QtZlduYzJNNUstVzZxblB1cFlnaU1rREo5M3FGbWktZ3dWVVNFN085LW5rZkJtMFZ5MDFkTng0V2lVTURsQUhjRi1tZlpEZDNkRmhhQjdwSlpTcXjSAaQBQVVfeXFMTnVlamZiS3NzU1FIV3pMQklRam9faXBvLWlNX0lVT2wzakN6bExuX1VFY2Fpb1RtbHRxT0JZZXpzc1pBdHZWOXY0VFFKd3VLUUpxZVRxbkNGM1NVSVJqWjJCaFVMMWdIcGlzZ2h1YWtqVlBoTXBYdDdPZ3dpUXVrWUJXWUlTLV8wQ3kxaHhXbTlCNEdTQ09ObHk5OEJJNXludDYtVFk?oc=5",
+          "quando": "2026-12-23T01:33:56+00:00",
+          "evento": false,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        }
+      ]
+    },
+    {
+      "nome": "Joe Jonas",
+      "slug": "joe",
+      "itens": []
+    },
+    {
+      "nome": "Nick Jonas",
+      "slug": "nick",
+      "itens": []
+    },
+    {
+      "nome": "Joseph Quinn",
+      "slug": "joseph",
+      "itens": []
+    },
+    {
+      "nome": "Jamie Campbell Bower",
+      "slug": "jamie",
+      "itens": []
+    }
+  ]
+}
