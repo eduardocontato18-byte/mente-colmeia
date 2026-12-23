@@ -1,0 +1,13 @@
+{
+  "como_usar": "Agenda oficial da colmeia. Para adicionar, copie um evento do exemplo abaixo para dentro de 'eventos'. tipo pode ser: show, comic-con, estreia, lancamento ou outro. hora, onde e link são opcionais. Data no formato AAAA-MM-DD.",
+  "exemplo": {
+    "titulo": "Show do Harry em São Paulo",
+    "data": "2027-03-20",
+    "hora": "20:00",
+    "quem": "Harry Styles",
+    "onde": "Allianz Parque, São Paulo",
+    "tipo": "show",
+    "link": "https://exemplo.com/ingressos"
+  },
+  "eventos": []
+}

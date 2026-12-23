@@ -48,6 +48,31 @@ python3 monitor.py --teste         # busca e grava em docs/dados/, sem enviar na
 cd docs && python3 -m http.server  # abra http://localhost:8000
 ```
 
+## Novidades da versão 2.0
+
+| O quê | Onde mexer |
+|---|---|
+| **Filtro melhor:** só entra notícia com o nome no TÍTULO | `config.json` → `no_titulo` de cada famoso |
+| **Sites bloqueados / confiáveis** | `config.json` → `fontes_bloqueadas` e `fontes_confiaveis` |
+| **Rumor Control:** "Parece rumor", "Desmentido", "Anúncio" | `config.json` → `rumor` (listas de palavras) |
+| **Radar:** Comic Con, ingressos, turnê, América Latina | `config.json` → `radar` |
+| **Agenda oficial com contagem regressiva** | `docs/agenda.json` (copie o `exemplo` para dentro de `eventos`) |
+| Aniversários dos ídolos, temas, Now Playing, assinatura | começo do script em `docs/index.html` |
+
+O que é só dela fica **no celular dela**: salvos, notícias escondidas, eventos que ela adiciona, cores e aniversário.
+
+**Segredo:** 5 toques rápidos no hexágono do topo abrem o tema *Upside Down*. No dia 6/11 ele aparece sozinho.
+
+### Rumor Control: como funciona
+É por **palavras do título**: "teria", "segundo fontes", "reportedly" = parece rumor; "nega", "denies" = desmentido; "anuncia", "confirms" = anúncio.
+**Não é checagem de fatos.** Uma manchete pode dizer "confirmado" e estar errada. A ideia é só ajudar a separar.
+
+### Projetos (filmes e séries), opcional
+1. Crie uma conta grátis em themoviedb.org.
+2. Vá em *Settings → API*, peça uma chave de uso pessoal e copie o **API Read Access Token** (o token longo).
+3. No GitHub: *Settings → Secrets and variables → Actions → New repository secret*, com o nome `TMDB_TOKEN`.
+Sem isso, o app só esconde a aba Projetos.
+
 ## Tradução dos títulos
 O robô traduz para o português **só os títulos** que vierem em outra língua. A notícia no site original continua igual. O título original fica guardado, e no app dá para ver ele desligando "Mostrar em português" nos Ajustes.
 - Usa o Google Tradutor (endereço gratuito e **não oficial**) e, se ele falhar, o MyMemory (gratuito, com cerca de 5 mil caracteres por dia).

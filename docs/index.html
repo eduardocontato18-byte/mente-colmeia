@@ -26,26 +26,28 @@
     src: url(fontes/bricolage-ext.woff2) format("woff2-variations");
     unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+2C60-2C7F, U+A720-A7FF;
   }
-  :root {
-    /* O tema inteiro sai de 2 cores. Os Ajustes trocam só estas duas. */
-    --tinta:   #2B1747;   /* base escura: fundo da landing e texto */
-    --mel:     #F5A70F;   /* destaque: tem novidade */
 
-    /* o resto é misturado a partir delas */
-    --lavanda: color-mix(in oklab, var(--tinta) 9%, white);   /* fundo do app */
-    --cera:    color-mix(in oklab, var(--mel) 7%, white);     /* superfícies */
+  /* O tema inteiro sai de 2 cores (--tinta e --mel). O resto é misturado a partir delas.
+     .tema-local repete as misturas para um pedaço da página poder ter cores próprias
+     (é assim que cada ídolo ganha a sua identidade). */
+  :root { --tinta: #2B1747; --mel: #F5A70F; }
+  :root, .tema-local {
+    --lavanda: color-mix(in oklab, var(--tinta) 9%, white);
+    --cera:    color-mix(in oklab, var(--mel) 7%, white);
     --polen:   color-mix(in oklab, var(--tinta) 70%, white);
-    --apagado: color-mix(in oklab, var(--tinta) 24%, white);  /* hexágono sem novidade */
+    --apagado: color-mix(in oklab, var(--tinta) 24%, white);
     --linha:   color-mix(in oklab, var(--tinta) 15%, white);
-    --suave:   color-mix(in oklab, var(--tinta) 72%, white);  /* texto secundário no claro */
-    --suave-escuro: color-mix(in oklab, var(--tinta) 22%, white); /* texto secundário no escuro */
-    --hex-off: color-mix(in oklab, var(--tinta) 86%, white);  /* hexágono apagado no escuro */
+    --suave:   color-mix(in oklab, var(--tinta) 72%, white);
+    --suave-escuro: color-mix(in oklab, var(--tinta) 22%, white);
+    --hex-off: color-mix(in oklab, var(--tinta) 86%, white);
     --hex-off-txt: color-mix(in oklab, var(--tinta) 38%, white);
     --contorno: color-mix(in oklab, var(--tinta) 60%, white);
     --mel-hover: color-mix(in oklab, var(--mel) 82%, white);
-
+  }
+  :root {
     --fonte: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
     --hex-w: 92px;
+    --barra-h: 64px;
     color-scheme: light;
   }
   * { box-sizing: border-box; }
@@ -56,7 +58,7 @@
     font-variation-settings: "opsz" 16;
   }
   a { color: inherit; }
-  button { font: inherit; color: inherit; }
+  button, input, select { font: inherit; color: inherit; }
   :focus-visible { outline: 3px solid var(--mel); outline-offset: 3px; border-radius: 4px; }
   [hidden] { display: none !important; }
 
@@ -67,7 +69,7 @@
   .hex {
     width: var(--hex-w); height: calc(var(--hex-w) * 1.1547);
     clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%);
-    background: var(--apagado); border: 0; padding: 0; cursor: pointer;
+    background: var(--apagado); border: 0; padding: 0; cursor: pointer; text-decoration: none;
     display: grid; place-content: center; text-align: center;
     position: relative; transition: background .25s, transform .25s;
   }
@@ -104,6 +106,8 @@
   .btn-mel:hover { background: var(--mel-hover); }
   .btn-contorno { background: transparent; color: var(--cera); box-shadow: inset 0 0 0 2px var(--contorno); }
   .btn-contorno:hover { box-shadow: inset 0 0 0 2px var(--cera); }
+  .btn-tinta { background: var(--tinta); color: var(--cera); }
+  .btn-peq { padding: 9px 16px; font-size: 15px; }
   .dica-ios { margin-top: 14px; font-size: 15px; color: var(--suave-escuro); max-width: 40ch; }
 
   .hero-favo { --hex-w: clamp(78px, 9.5vw, 132px); justify-self: center; }
@@ -119,78 +123,163 @@
   .dedicatoria .frase { display: block; color: var(--mel); font-weight: 800; font-size: clamp(22px, 2.6vw, 30px); letter-spacing: -.01em; line-height: 1.1; font-variation-settings: "opsz" 96, "wdth" 85; }
   .dedicatoria .pra { font-size: 15px; color: var(--suave-escuro); }
   .dedicatoria a { color: var(--cera); font-weight: 600; text-underline-offset: 3px; }
+  .assinatura { font-style: italic; font-size: 15px; color: var(--suave-escuro); margin: 6px 0 0; }
   @media (max-width: 820px) { .dedicatoria { text-align: left; } .rodape-hero { margin-top: 40px; } }
   .resumo-hoje { color: var(--suave-escuro); font-size: 15px; display: flex; gap: 20px; flex-wrap: wrap; }
   .resumo-hoje b { color: var(--cera); font-weight: 700; }
   .legenda { display: inline-flex; align-items: center; gap: 8px; }
   .mini-hex { width: 12px; height: 14px; clip-path: polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%); background: var(--mel); display: inline-block; }
-
   @media (max-width: 820px) {
     .hero { grid-template-columns: 1fr; gap: 36px; padding-top: 28px; }
     .hero-favo { order: -1; justify-self: start; --hex-w: min(calc((100vw - 64px) / 4.6), 92px); }
     .hero p { margin: 20px 0 24px; }
   }
 
-  /* ---------- app ---------- */
-  .app { max-width: 760px; margin: 0 auto; padding: 0 20px 80px; }
+  /* ---------- estrutura do app ---------- */
+  .app { max-width: 760px; margin: 0 auto; padding: 0 20px calc(var(--barra-h) + 40px + env(safe-area-inset-bottom)); }
   .topo {
     position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--lavanda) 92%, transparent);
     backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
     display: flex; align-items: center; justify-content: space-between; gap: 12px;
-    padding: calc(14px + env(safe-area-inset-top)) 0 14px; margin-bottom: 8px;
+    padding: calc(12px + env(safe-area-inset-top)) 0 12px;
   }
-  .topo .marca { color: var(--tinta); text-decoration: none; }
-  .dias { display: flex; gap: 6px; align-items: center; }
-  .dia {
-    border: 0; background: transparent; padding: 8px 14px; border-radius: 999px; cursor: pointer; font-weight: 600; font-size: 15px;
+  .topo .marca { color: var(--tinta); }
+  .topo .marca a { text-decoration: none; }
+  .logo-btn { border: 0; background: none; padding: 0; cursor: pointer; display: grid; transition: transform .5s; }
+  .invertido .logo-btn { transform: rotate(180deg); }
+  .btn-icone { border: 0; background: transparent; cursor: pointer; width: 40px; height: 40px; border-radius: 999px; display: grid; place-items: center; flex: none; }
+  .btn-icone:hover { background: var(--linha); }
+  .btn-icone svg { width: 22px; height: 22px; }
+
+  .barra {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 6;
+    background: var(--cera); border-top: 1px solid var(--linha);
+    padding-bottom: env(safe-area-inset-bottom);
   }
-  .dia[aria-pressed="true"] { background: var(--tinta); color: var(--cera); }
-  .dia-select { appearance: none; border: 0; background: var(--cera); padding: 8px 14px; border-radius: 999px; font: inherit; font-weight: 600; font-size: 15px; color: var(--tinta); cursor: pointer; }
+  .barra ul { list-style: none; margin: 0 auto; padding: 0; max-width: 760px; display: grid; grid-template-columns: repeat(5, 1fr); }
+  .barra a {
+    height: var(--barra-h); display: grid; place-items: center; align-content: center; gap: 2px;
+    text-decoration: none; font-size: 13px; font-weight: 600; color: var(--suave); position: relative;
+  }
+  .barra svg { width: 24px; height: 24px; }
+  .barra a[aria-current="page"] { color: var(--tinta); font-weight: 750; }
+  .barra a[aria-current="page"]::before {
+    content: ""; position: absolute; top: 6px; width: 10px; height: 11.5px; background: var(--mel);
+    clip-path: polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%); transform: translateX(16px);
+  }
 
-  .cabeca-dia h2 { margin: 18px 0 4px; font-weight: 800; font-size: clamp(34px, 7vw, 52px); line-height: 1; letter-spacing: -.03em; font-variation-settings: "opsz" 96, "wdth" 85; }
-  .cabeca-dia p { margin: 0 0 22px; color: var(--suave); }
+  .titulo-tela { margin: 14px 0 4px; font-weight: 800; font-size: clamp(34px, 7vw, 52px); line-height: 1; letter-spacing: -.03em; font-variation-settings: "opsz" 96, "wdth" 85; }
+  .sub-tela { margin: 0 0 20px; color: var(--suave); }
+  .secao { margin-top: 34px; }
+  .secao > h3 { margin: 0 0 12px; font-size: 22px; font-weight: 750; letter-spacing: -.01em; display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+  .secao > h3 a { font-size: 15px; font-weight: 600; color: var(--suave); }
+  .cartao { background: var(--cera); border-radius: 18px; padding: 18px 20px; }
+  .cartao + .cartao { margin-top: 12px; }
 
-  .filtro { --hex-w: min(calc((100vw - 64px) / 4.6), 84px); margin-bottom: 18px; }
-  .so-eventos { display: inline-flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 600; margin: 4px 0 8px; }
-  .so-eventos input { width: 20px; height: 20px; accent-color: var(--tinta); }
+  /* dia especial (aniversário, Stranger Things Day) */
+  .especial { background: var(--tinta); color: var(--cera); border-radius: 22px; padding: 22px; margin: 8px 0 4px; display: grid; gap: 6px; }
+  .especial b { font-size: 24px; font-weight: 800; line-height: 1.15; font-variation-settings: "opsz" 96, "wdth" 85; }
+  .especial span { color: var(--suave-escuro); }
+  .especial .btn { justify-self: start; margin-top: 8px; }
 
-  .grupo { margin-top: 30px; }
+  /* contagem regressiva */
+  .contagem { display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; align-items: center; text-decoration: none; }
+  .contagem .num { grid-row: span 2; font-size: 46px; font-weight: 800; line-height: .9; font-variation-settings: "opsz" 96, "wdth" 75; min-width: 2ch; text-align: center; }
+  .contagem .num small { display: block; font-size: 14px; font-weight: 600; letter-spacing: 0; color: var(--suave); font-variation-settings: normal; }
+  .contagem .oque { font-weight: 700; font-size: 18px; line-height: 1.3; }
+  .contagem .onde { font-size: 14px; color: var(--suave); }
+
+  /* Now Playing */
+  .tocando { display: grid; grid-template-columns: 52px 1fr auto; gap: 14px; align-items: center; }
+  .disco { width: 52px; height: 52px; border-radius: 50%; background: radial-gradient(circle, var(--mel) 0 18%, var(--tinta) 19% 100%); }
+  @media (prefers-reduced-motion: no-preference) { .disco { animation: girar 6s linear infinite; } @keyframes girar { to { transform: rotate(1turn); } } }
+  .tocando .musica { font-weight: 700; line-height: 1.2; }
+  .tocando .artista { font-size: 14px; color: var(--suave); }
+
+  .filtro { --hex-w: min(calc((100vw - 64px) / 4.6), 84px); margin-bottom: 16px; }
+  .colmeia-inicio { --hex-w: min(calc((100vw - 64px) / 4.6), 92px); }
+  .colmeia-inicio .hex { color: var(--tinta); }
+  .checks { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 4px 0 8px; }
+  .check { display: inline-flex; align-items: center; gap: 10px; cursor: pointer; font-weight: 600; }
+  .check input { width: 20px; height: 20px; accent-color: var(--tinta); }
+
+  .dias { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; margin-bottom: 14px; }
+  .chip {
+    border: 0; background: var(--cera); padding: 8px 14px; border-radius: 999px; cursor: pointer; font-weight: 600; font-size: 15px; text-decoration: none;
+  }
+  .chip[aria-pressed="true"] { background: var(--tinta); color: var(--cera); }
+  .chip-select { appearance: none; border: 0; background: var(--cera); padding: 8px 14px; border-radius: 999px; font-weight: 600; font-size: 15px; cursor: pointer; }
+
+  /* ---------- notícias ---------- */
+  .grupo { margin-top: 28px; }
   .grupo h3 { display: flex; align-items: baseline; gap: 10px; margin: 0 0 6px; font-size: 22px; font-weight: 750; letter-spacing: -.01em; }
   .grupo h3 small { font-size: 15px; font-weight: 500; color: var(--suave); }
+  .grupo h3 a { text-decoration: none; }
   .noticias { list-style: none; margin: 0; padding: 0; }
-  .noticia { border-top: 1px solid var(--linha); }
-  .noticia a { display: block; padding: 14px 4px; text-decoration: none; }
-  .noticia a:hover .titulo { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  .noticia { border-top: 1px solid var(--linha); position: relative; }
+  .noticia > a { display: block; padding: 14px 92px 14px 4px; text-decoration: none; }
+  .noticia > a:hover .titulo { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
   .titulo { font-size: 18px; font-weight: 550; line-height: 1.35; display: block; max-width: 62ch; }
-  .meta { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; margin-top: 4px; font-size: 14px; color: var(--suave); }
+  .meta { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; margin-top: 6px; font-size: 14px; color: var(--suave); }
+  .quem { font-weight: 700; color: var(--tinta); }
   .selo { white-space: nowrap; background: var(--mel); color: var(--tinta); font-weight: 700; font-size: 13px; padding: 2px 9px; border-radius: 999px; }
+  .selo-radar { background: var(--tinta); color: var(--mel); }
+  .selo-rumor { background: transparent; color: var(--suave); box-shadow: inset 0 0 0 1.5px var(--contorno); border-radius: 6px; }
+  .selo-desmentido { background: transparent; color: var(--tinta); box-shadow: inset 0 0 0 1.5px var(--tinta); border-radius: 6px; }
+  .selo-anuncio { background: var(--linha); color: var(--tinta); }
+  .traduzido { font-style: italic; }
+  .acoes-item { position: absolute; right: 0; top: 50%; transform: translateY(-50%); display: flex; gap: 2px; }
+  .acoes-item button { border: 0; background: transparent; width: 40px; height: 40px; border-radius: 999px; cursor: pointer; display: grid; place-items: center; color: var(--suave); }
+  .acoes-item button:hover { background: var(--linha); color: var(--tinta); }
+  .acoes-item button[aria-pressed="true"] { color: var(--tinta); }
+  .acoes-item svg { width: 20px; height: 20px; }
+  .acoes-item button[aria-pressed="true"] svg path { fill: var(--mel); stroke: var(--tinta); }
 
   /* notícia de show ou estreia vira ingresso */
   .noticia.ingresso { border-top: 0; margin: 12px 0; }
-  .ingresso a {
+  .ingresso > a {
     display: grid; grid-template-columns: 64px 1fr; padding: 0; background: var(--cera); border-radius: 14px;
-    /* os dois "furinhos" do picote */
     -webkit-mask: radial-gradient(circle 9px at 64px 0, #0000 98%, #000) top/100% 51% no-repeat,
                   radial-gradient(circle 9px at 64px 100%, #0000 98%, #000) bottom/100% 51% no-repeat;
             mask: radial-gradient(circle 9px at 64px 0, #0000 98%, #000) top/100% 51% no-repeat,
                   radial-gradient(circle 9px at 64px 100%, #0000 98%, #000) bottom/100% 51% no-repeat;
   }
-  .canhoto {
-    background: var(--mel); display: grid; place-items: center; font-size: 26px;
-    border-right: 2px dashed var(--tinta);
-  }
-  .ingresso .corpo { padding: 14px 16px 14px 18px; }
+  .canhoto { background: var(--mel); display: grid; place-items: center; font-size: 26px; border-right: 2px dashed var(--tinta); }
+  .ingresso .corpo { padding: 14px 92px 14px 18px; }
   .ingresso .selo { background: var(--tinta); color: var(--mel); }
-  .topo-dir { display: flex; align-items: center; gap: 6px; }
-  .btn-ajustes { border: 0; background: transparent; cursor: pointer; width: 40px; height: 40px; border-radius: 999px; display: grid; place-items: center; }
-  .btn-ajustes:hover { background: var(--linha); }
-  .btn-ajustes svg { width: 22px; height: 22px; }
-  @media (max-width: 440px) { .topo .marca .nome { display: none; } }
+  .escondidas { margin: 18px 0 0; font-size: 15px; color: var(--suave); }
+  .btn-texto { border: 0; background: transparent; cursor: pointer; font-weight: 600; padding: 6px 2px; text-decoration: underline; text-underline-offset: 3px; }
 
-  .traduzido { font-style: italic; }
+  .vazio { background: var(--cera); border-radius: 18px; padding: 24px; margin-top: 20px; }
+  .vazio h3 { margin: 0 0 6px; font-size: 21px; }
+  .vazio p { margin: 0 0 14px; color: var(--suave); }
+  .vazio p:last-child { margin-bottom: 0; }
 
+  /* ---------- página do ídolo ---------- */
+  .idolo-topo { background: var(--tinta); color: var(--cera); border-radius: 24px; padding: 22px; margin-top: 8px; display: grid; grid-template-columns: 1fr auto; gap: 8px 16px; align-items: end; }
+  .idolo-topo .voltar { grid-column: 1 / -1; justify-self: start; color: var(--suave-escuro); font-weight: 600; font-size: 15px; }
+  .idolo-topo h2 { margin: 18px 0 0; font-size: clamp(40px, 10vw, 68px); line-height: .9; font-weight: 800; letter-spacing: -.02em; font-variation-settings: "opsz" 96, "wdth" 75; }
+  .idolo-topo p { margin: 6px 0 0; color: var(--suave-escuro); grid-column: 1; }
+  .idolo-topo .hex { --hex-w: 76px; background: var(--mel); color: var(--tinta); cursor: default; grid-row: 2 / span 2; grid-column: 2; }
+  .idolo-topo .hex:hover { transform: none; }
+  .abas { display: flex; gap: 6px; flex-wrap: wrap; margin: 18px 0 6px; }
+  .creditos { font-size: 13px; color: var(--suave); margin-top: 18px; }
+  .projeto { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; padding: 12px 4px; border-top: 1px solid var(--linha); text-decoration: none; }
+  .projeto b { font-weight: 650; }
+  .projeto span { font-size: 14px; color: var(--suave); }
+  .projeto .ano { grid-row: span 2; align-self: center; font-weight: 700; color: var(--tinta); font-size: 15px; }
+
+  /* ---------- agenda ---------- */
+  .form-evento { display: grid; gap: 12px; }
+  .form-evento label { display: grid; gap: 4px; font-weight: 600; font-size: 15px; }
+  .form-evento input, .form-evento select { width: 100%; min-width: 0; border: 0; border-radius: 12px; padding: 12px 14px; background: white; box-shadow: inset 0 0 0 1.5px var(--linha); }
+  .form-evento .duas { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 12px; }
+  .form-evento .btn { justify-content: center; }
+  .apagar { border: 0; background: none; color: var(--suave); cursor: pointer; font-size: 14px; text-decoration: underline; padding: 0; justify-self: start; }
+
+  /* ---------- ajustes ---------- */
   dialog.ajustes {
-    border: 0; padding: 0; border-radius: 22px; width: min(440px, calc(100vw - 24px)); max-height: calc(100svh - 24px);
+    border: 0; padding: 0; border-radius: 22px; width: min(460px, calc(100vw - 24px)); max-height: calc(100svh - 24px);
     background: var(--cera); color: var(--tinta); box-shadow: 0 20px 60px color-mix(in oklab, var(--tinta) 45%, transparent);
   }
   dialog.ajustes::backdrop { background: color-mix(in oklab, var(--tinta) 55%, transparent); }
@@ -198,25 +287,36 @@
   .ajustes h2 { margin: 0 0 18px; font-size: 30px; font-weight: 800; letter-spacing: -.02em; font-variation-settings: "opsz" 96, "wdth" 85; }
   .ajustes fieldset { border: 0; margin: 0 0 22px; padding: 0; }
   .ajustes legend { font-weight: 700; font-size: 18px; margin-bottom: 10px; padding: 0; }
-  .temas { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 10px; }
-  .tema { border: 0; background: transparent; cursor: pointer; padding: 8px 4px; border-radius: 14px; display: grid; justify-items: center; gap: 6px; font-size: 14px; font-weight: 600; }
+  .temas { display: grid; grid-template-columns: repeat(auto-fill, minmax(84px, 1fr)); gap: 8px; }
+  .tema { border: 0; background: transparent; cursor: pointer; padding: 8px 4px; border-radius: 14px; display: grid; justify-items: center; gap: 6px; font-size: 14px; font-weight: 600; line-height: 1.2; text-align: center; }
   .tema[aria-pressed="true"] { background: var(--lavanda); box-shadow: inset 0 0 0 2px var(--tinta); }
   .tema .amostra { width: 46px; height: 53px; clip-path: polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%); display: grid; place-items: center; }
   .tema .amostra i { width: 22px; height: 25px; clip-path: polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%); display: block; }
   .minhas { display: flex; gap: 16px; flex-wrap: wrap; }
   .minhas label { display: flex; align-items: center; gap: 10px; font-weight: 600; cursor: pointer; }
   .minhas input[type=color] { width: 44px; height: 44px; border: 0; padding: 0; background: none; cursor: pointer; border-radius: 12px; }
-  .aviso-cor { font-size: 14px; color: var(--suave); margin: 10px 0 0; }
+  .ajustes input[type=date] { border: 0; border-radius: 12px; padding: 10px 12px; background: white; box-shadow: inset 0 0 0 1.5px var(--linha); }
+  .aviso-cor, .ajuda { font-size: 14px; color: var(--suave); margin: 8px 0 0; }
   .ajustes .linha-check { display: flex; gap: 10px; align-items: flex-start; cursor: pointer; font-weight: 600; }
+  .ajustes .linha-check + .linha-check { margin-top: 12px; }
   .ajustes .linha-check input { width: 20px; height: 20px; margin-top: 3px; accent-color: var(--tinta); }
   .ajustes .linha-check small { display: block; font-weight: 400; color: var(--suave); font-size: 14px; }
   .ajustes .botoes { display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
-  .btn-texto { border: 0; background: transparent; cursor: pointer; font-weight: 600; padding: 14px 4px; text-decoration: underline; text-underline-offset: 3px; }
-  .vazio { background: var(--cera); border-radius: 18px; padding: 28px; margin-top: 24px; }
-  .vazio h3 { margin: 0 0 6px; font-size: 22px; }
-  .vazio p { margin: 0 0 16px; color: var(--suave); }
-  .btn-tinta { background: var(--tinta); color: var(--cera); }
+
+  .aviso-toast {
+    position: fixed; left: 50%; bottom: calc(var(--barra-h) + 20px + env(safe-area-inset-bottom)); transform: translateX(-50%);
+    background: var(--tinta); color: var(--cera); padding: 12px 18px; border-radius: 14px; font-weight: 600; z-index: 10;
+    max-width: calc(100vw - 32px); box-shadow: 0 10px 30px color-mix(in oklab, var(--tinta) 40%, transparent);
+  }
   .rodape { margin-top: 56px; font-size: 14px; color: var(--suave); }
+  .rodape p { margin: 0 0 6px; }
+  .rodape .assinatura { color: var(--suave); }
+
+  /* Mundo Invertido: um piscar de luzes, uma vez só */
+  @media (prefers-reduced-motion: no-preference) {
+    .piscar { animation: piscar 1.2s steps(1) 1; }
+    @keyframes piscar { 0%, 30%, 60% { filter: brightness(.25); } 15%, 45%, 100% { filter: none; } }
+  }
 </style>
 </head>
 <body>
@@ -231,12 +331,12 @@
   <div class="hero">
     <div>
       <h1>Mente <span>Colmeia</span></h1>
-      <p id="saudacao-hero">Oi, Paty. Notícias, shows e estreias do Harry, dos Jonas, do Joseph e do Jamie, separadas todo dia às 8h pra quem é cronicamente online.</p>
+      <p>Oi, Paty. Notícias, shows e estreias do Harry, dos Jonas, do Joseph e do Jamie, separadas todo dia às 8h pra quem é cronicamente online.</p>
       <div class="acoes">
-        <a class="btn btn-mel" href="#app">Ver as notícias de hoje</a>
+        <a class="btn btn-mel" href="#app">Abrir a colmeia</a>
         <button class="btn btn-contorno" id="btn-instalar" type="button">Instalar no celular</button>
       </div>
-      <p class="dica-ios" id="dica-ios" hidden>No iPhone: toque em <b>Compartilhar</b> no Safari e depois em <b>Adicionar à Tela de Início</b>.</p>
+      <p class="dica-ios" id="dica-ios" hidden></p>
     </div>
     <div class="favo hero-favo" id="favo-hero" aria-hidden="true"></div>
   </div>
@@ -245,38 +345,46 @@
     <div class="resumo-hoje" id="resumo-hoje">
       <span class="legenda"><i class="mini-hex"></i> aceso = tem novidade hoje</span>
     </div>
-    <p class="dedicatoria" id="dedicatoria"></p>
+    <div>
+      <p class="dedicatoria" id="dedicatoria"></p>
+      <p class="assinatura dedicatoria" id="assinatura-landing"></p>
+    </div>
   </div>
 </section>
 
 <!-- ===================== APP ===================== -->
 <main class="app" id="tela-app" hidden>
   <header class="topo">
-    <a class="marca" href="#">
-      <svg viewBox="0 0 26 30" aria-hidden="true"><polygon points="13,0 26,7.5 26,22.5 13,30 0,22.5 0,7.5" style="fill: var(--mel)"/></svg>
-      <span class="nome">Mente Colmeia</span>
-    </a>
-    <div class="topo-dir">
-      <nav class="dias" id="dias" aria-label="Escolher dia"></nav>
-      <button class="btn-ajustes" id="abrir-ajustes" type="button" aria-label="Ajustes" title="Ajustes">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+    <div class="marca">
+      <button class="logo-btn" id="logo" type="button" aria-label="Mente Colmeia">
+        <svg viewBox="0 0 26 30" aria-hidden="true"><polygon points="13,0 26,7.5 26,22.5 13,30 0,22.5 0,7.5" style="fill: var(--mel)"/></svg>
       </button>
+      <a href="#">Mente Colmeia</a>
     </div>
+    <button class="btn-icone" id="abrir-ajustes" type="button" aria-label="Ajustes" title="Ajustes">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+    </button>
   </header>
 
-  <div class="cabeca-dia">
-    <h2 id="titulo-dia">Hoje</h2>
-    <p id="sub-dia">Carregando…</p>
-  </div>
+  <div id="tela"></div>
 
-  <div class="favo filtro" id="favo-filtro" role="group" aria-label="Filtrar por famoso"></div>
-
-  <label class="so-eventos"><input type="checkbox" id="so-eventos"> Só shows, estreias e lançamentos</label>
-
-  <div id="lista"></div>
-
-  <p class="rodape" id="rodape"></p>
+  <footer class="rodape" id="rodape"></footer>
 </main>
+
+<nav class="barra" id="barra" aria-label="Seções" hidden>
+  <ul>
+    <li><a href="#app" data-rota="app">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 4.6v8.8L12 21l-8-4.6V7.6z"/><path d="M9.5 13.5h5"/></svg>Início</a></li>
+    <li><a href="#feed" data-rota="feed">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>Feed</a></li>
+    <li><a href="#radar" data-rota="radar">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M12 12l5-5"/></svg>Radar</a></li>
+    <li><a href="#agenda" data-rota="agenda">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Agenda</a></li>
+    <li><a href="#salvos" data-rota="salvos">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>Salvos</a></li>
+  </ul>
+</nav>
 
 <dialog class="ajustes" id="ajustes" aria-labelledby="titulo-ajustes">
   <form method="dialog">
@@ -297,10 +405,19 @@
     </fieldset>
 
     <fieldset>
-      <legend>Títulos</legend>
+      <legend>Notícias</legend>
       <label class="linha-check"><input type="checkbox" id="traduzir">
         <span>Mostrar em português<small>Títulos em inglês aparecem traduzidos. Desligue para ver o original.</small></span>
       </label>
+      <label class="linha-check"><input type="checkbox" id="sem-rumor">
+        <span>Esconder o que parece rumor<small>O app lê as palavras do título ("teria", "segundo fontes", "reportedly"). Isso não é checagem de fatos.</small></span>
+      </label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Seu aniversário</legend>
+      <input type="date" id="aniversario" aria-label="Data do seu aniversário">
+      <p class="ajuda">Só o dia e o mês importam. No dia, a colmeia tem uma surpresa.</p>
     </fieldset>
 
     <div class="botoes">
@@ -310,339 +427,589 @@
   </form>
 </dialog>
 
+<div class="aviso-toast" id="toast" role="status" hidden></div>
+
 <script>
 /* =============================================================
-   Mente Colmeia — lê os arquivos em dados/ que o robô gera todo dia
+   Mente Colmeia 2.0
+   Lê os arquivos que o robô gera todo dia em dados/ e a agenda em agenda.json.
+   O que é só dela (salvos, escondidas, eventos, cores) fica guardado no celular.
    ============================================================= */
+
 /* ---------- personalize aqui ---------- */
 const PARA = "Paty";
 const DEDICATORIA = "We'll be Alright";
 const PERFIL = "paty.archive";   // @ do Instagram dela
+const ASSINATURA = "Made with love by Du, for Paty and all her hyperfixations. 🤍";
+const ANIVERSARIO_PADRAO = "";   // "MM-DD", ex.: "07-14". Ela também pode pôr nos Ajustes.
 
-const INICIAIS = {
-  "Harry Styles": "HS", "Jonas Brothers": "JB", "Kevin Jonas": "KJ", "Joe Jonas": "JJ",
-  "Nick Jonas": "NJ", "Joseph Quinn": "JQ", "Jamie Campbell Bower": "JCB",
-};
-const iniciais = n => INICIAIS[n] || n.split(" ").map(p => p[0]).join("").slice(0, 3);
-const primeiroNome = n => n === "Jonas Brothers" ? "Jonas Brothers" : n.split(" ")[0];
+/* Cada ídolo: nome igual ao do config.json, aniversário (MM-DD) e a sua identidade de cores */
+const IDOLOS = [
+  { nome: "Harry Styles",         slug: "harry",          ini: "HS",  curto: "Harry",  aniversario: "02-01", estilo: "Fine Line",       base: "#35285A", destaque: "#F7B6D2" },
+  { nome: "Jonas Brothers",       slug: "jonas-brothers", ini: "JB",  curto: "Jonas Brothers",                    estilo: "nostalgia",       base: "#1F2F4A", destaque: "#F2C14E" },
+  { nome: "Kevin Jonas",          slug: "kevin",          ini: "KJ",  curto: "Kevin",  aniversario: "11-05", estilo: "nostalgia",       base: "#1F2F4A", destaque: "#F2C14E" },
+  { nome: "Joe Jonas",            slug: "joe",            ini: "JJ",  curto: "Joe",    aniversario: "08-15", estilo: "nostalgia",       base: "#1F2F4A", destaque: "#F2C14E" },
+  { nome: "Nick Jonas",           slug: "nick",           ini: "NJ",  curto: "Nick",   aniversario: "09-16", estilo: "nostalgia",       base: "#1F2F4A", destaque: "#F2C14E" },
+  { nome: "Joseph Quinn",         slug: "joseph",         ini: "JQ",  curto: "Joseph", aniversario: "01-26", estilo: "cinematográfico", base: "#151515", destaque: "#E8C56A" },
+  { nome: "Jamie Campbell Bower", slug: "jamie",          ini: "JCB", curto: "Jamie",  aniversario: "11-22", estilo: "gótico",          base: "#200A12", destaque: "#D8D2E3" },
+];
+const idoloPorNome = n => IDOLOS.find(i => i.nome === n);
+const idoloPorSlug = s => IDOLOS.find(i => i.slug === s);
 
-const estado = { indice: null, dia: null, dados: null, filtro: "Todos", soEventos: false };
-const $ = id => document.getElementById(id);
+/* Now Playing: uma música por dia. Adicione as que quiser. */
+const MUSICAS = [
+  ["As It Was", "Harry Styles"], ["Sign of the Times", "Harry Styles"], ["Watermelon Sugar", "Harry Styles"],
+  ["Adore You", "Harry Styles"], ["Matilda", "Harry Styles"], ["Satellite", "Harry Styles"],
+  ["Falling", "Harry Styles"], ["Golden", "Harry Styles"], ["Sweet Creature", "Harry Styles"], ["Late Night Talking", "Harry Styles"],
+  ["Sucker", "Jonas Brothers"], ["Burnin' Up", "Jonas Brothers"], ["Lovebug", "Jonas Brothers"],
+  ["Only Human", "Jonas Brothers"], ["Year 3000", "Jonas Brothers"], ["Cool", "Jonas Brothers"],
+  ["What a Man Gotta Do", "Jonas Brothers"], ["Waffle House", "Jonas Brothers"],
+  ["Jealous", "Nick Jonas"], ["Cake by the Ocean", "DNCE"],
+];
 
-async function pegarJSON(url) {
-  const r = await fetch(url, { cache: "no-cache" });
-  if (!r.ok) throw new Error(r.status);
-  return r.json();
-}
-
-/* ---------- datas em português ---------- */
-function nomeDoDia(iso) {
-  const hoje = new Date(); hoje.setHours(0,0,0,0);
-  const d = new Date(iso + "T00:00:00");
-  const dif = Math.round((hoje - d) / 864e5);
-  if (dif === 0) return "Hoje";
-  if (dif === 1) return "Ontem";
-  return d.toLocaleDateString("pt-BR", { weekday: "short", day: "numeric", month: "short" }).replace(".", "");
-}
-function saudacao() {
-  const h = new Date().getHours();
-  return h < 5 ? "Boa madrugada" : h < 12 ? "Bom dia" : h < 18 ? "Boa tarde" : "Boa noite";
-}
-function dataLonga(iso) {
-  return new Date(iso + "T00:00:00").toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long" });
-}
-function haQuanto(iso) {
-  if (!iso) return "";
-  const min = Math.round((Date.now() - new Date(iso)) / 6e4);
-  if (min < 60) return `há ${Math.max(min, 1)} min`;
-  const h = Math.round(min / 60);
-  if (h < 24) return `há ${h} h`;
-  return new Date(iso).toLocaleDateString("pt-BR", { day: "numeric", month: "short" });
-}
-
-/* ---------- favo de hexágonos ---------- */
-function montarFavo(el, celulas, { clicavel }) {
-  // 4 em cima, o resto embaixo, encaixados como favo
-  const linhas = [celulas.slice(0, 4), celulas.slice(4)];
-  el.innerHTML = "";
-  let i = 0;
-  for (const linha of linhas) {
-    const div = document.createElement("div");
-    div.className = "favo-linha";
-    for (const c of linha) {
-      const b = document.createElement(clicavel ? "button" : "div");
-      b.className = "hex" + (c.qtd ? " tem" : "") + (c.ativo ? " ativo" : "");
-      b.style.setProperty("--i", i++);
-      b.innerHTML = `<span class="ini">${c.rotulo}</span>${c.qtd != null ? `<span class="qtd">${c.qtd}</span>` : ""}`;
-      if (clicavel) {
-        b.type = "button";
-        b.setAttribute("aria-pressed", c.ativo ? "true" : "false");
-        b.setAttribute("aria-label", `${c.nome}: ${c.qtd || 0} notícias`);
-        b.title = c.nome;
-        b.onclick = () => { estado.filtro = c.nome; desenharApp(); };
-      }
-      div.appendChild(b);
-    }
-    el.appendChild(div);
-  }
-}
-
-/* ---------- landing ---------- */
-function desenharLanding() {
-  const fams = estado.dados?.famosos || Object.keys(INICIAIS).map(nome => ({ nome, itens: [] }));
-  montarFavo($("favo-hero"), [
-    { nome: "Todos", rotulo: "🧿", qtd: null },
-    ...fams.map(f => ({ nome: f.nome, rotulo: iniciais(f.nome), qtd: f.itens.length || 0 })),
-  ].map(c => ({ ...c, qtd: c.nome === "Todos" ? null : c.qtd })), { clicavel: false });
-  // a célula "Todos" do hero acende se houver qualquer novidade
-  const total = fams.reduce((s, f) => s + f.itens.length, 0);
-  if (total) $("favo-hero").querySelector(".hex").classList.add("tem");
-
-  const eventos = fams.reduce((s, f) => s + f.itens.filter(i => i.evento).length, 0);
-  const quem = fams.filter(f => f.itens.length).length;
-  const r = $("resumo-hoje");
-  r.innerHTML = `<span class="legenda"><i class="mini-hex"></i> aceso = tem novidade hoje</span>`;
-  if (estado.dados && nomeDoDia(estado.dados.data) === "Hoje") {
-    r.innerHTML += `<span>Hoje: <b>${total} notícias</b>, <b>${eventos} sobre shows e estreias</b>, de ${quem} dos ${fams.length}.</span>`;
-  }
-}
-
-/* ---------- app ---------- */
-function desenharDias() {
-  const nav = $("dias"); nav.innerHTML = "";
-  const datas = estado.indice?.datas || [];
-  datas.slice(0, 2).forEach(d => {
-    const b = document.createElement("button");
-    b.className = "dia"; b.type = "button"; b.textContent = nomeDoDia(d);
-    b.setAttribute("aria-pressed", d === estado.dia);
-    b.onclick = () => abrirDia(d);
-    nav.appendChild(b);
-  });
-  if (datas.length > 2) {
-    const s = document.createElement("select");
-    s.className = "dia-select"; s.setAttribute("aria-label", "Dias anteriores");
-    s.innerHTML = `<option value="">Antes</option>` +
-      datas.slice(2).map(d => `<option value="${d}" ${d === estado.dia ? "selected" : ""}>${nomeDoDia(d)}</option>`).join("");
-    s.onchange = () => s.value && abrirDia(s.value);
-    nav.appendChild(s);
-  }
-}
-
-function desenharApp() {
-  const fams = estado.dados?.famosos || [];
-  const total = fams.reduce((s, f) => s + f.itens.length, 0);
-
-  $("titulo-dia").textContent = estado.dia ? nomeDoDia(estado.dia) : "Hoje";
-  $("sub-dia").textContent = estado.dia
-    ? `${saudacao()}, ${PARA}. ${dataLonga(estado.dia).replace(/^./, c => c.toUpperCase())}, ${total} ${total === 1 ? "notícia" : "notícias"}.`
-    : "";
-
-  montarFavo($("favo-filtro"), [
-    { nome: "Todos", rotulo: "Todos", qtd: total, ativo: estado.filtro === "Todos" },
-    ...fams.map(f => ({ nome: f.nome, rotulo: iniciais(f.nome), qtd: f.itens.length, ativo: estado.filtro === f.nome })),
-  ], { clicavel: true });
-  $("favo-filtro").querySelector(".hex .ini").style.fontSize = "calc(var(--hex-w) * .19)";
-
-  const lista = $("lista"); lista.innerHTML = "";
-  const visiveis = fams
-    .filter(f => estado.filtro === "Todos" || f.nome === estado.filtro)
-    .map(f => ({ ...f, itens: f.itens.filter(i => !estado.soEventos || i.evento) }))
-    .filter(f => f.itens.length);
-
-  if (!visiveis.length) {
-    const nomeFiltro = estado.filtro === "Todos" ? "" : ` sobre ${primeiroNome(estado.filtro)}`;
-    const ontem = estado.indice?.datas?.[estado.indice.datas.indexOf(estado.dia) + 1];
-    lista.innerHTML = `<div class="vazio">
-        <h3>Nada novo${nomeFiltro} ${estado.soEventos ? "em shows e estreias " : ""}neste dia</h3>
-        <p>Dia calmo na colmeia. A próxima busca é amanhã às 8h.</p>
-        ${ontem ? `<button class="btn btn-tinta" type="button" id="ver-anterior">Ver ${nomeDoDia(ontem).toLowerCase()}</button>` : ""}
-      </div>`;
-    if (ontem) $("ver-anterior").onclick = () => abrirDia(ontem);
-    return;
-  }
-
-  for (const f of visiveis) {
-    const sec = document.createElement("section");
-    sec.className = "grupo";
-    sec.innerHTML = `<h3>${f.nome} <small>${f.itens.length}</small></h3>`;
-    const ul = document.createElement("ul"); ul.className = "noticias";
-    for (const it of f.itens) {
-      const li = document.createElement("li"); li.className = "noticia" + (it.evento ? " ingresso" : "");
-      const a = document.createElement("a");
-      a.href = it.link; a.target = "_blank"; a.rel = "noopener";
-      const corpo = `<span class="titulo"></span><span class="meta">${it.evento ? '<span class="selo">Show ou estreia</span>' : ""}<span class="fonte"></span></span>`;
-      a.innerHTML = it.evento ? `<span class="canhoto" aria-hidden="true">🎫</span><span class="corpo">${corpo}</span>` : corpo;
-      const usarOriginal = !ajustes.traduzir && it.original;
-      a.querySelector(".titulo").textContent = usarOriginal ? it.original : it.titulo;   // textContent = seguro contra HTML malicioso
-      a.querySelector(".fonte").textContent = [it.fonte, haQuanto(it.quando)].filter(Boolean).join(", ");
-      if (it.original && !usarOriginal) {
-        const t = document.createElement("span"); t.className = "traduzido"; t.textContent = "traduzido";
-        a.querySelector(".meta").appendChild(t);
-      }
-      li.appendChild(a); ul.appendChild(li);
-    }
-    sec.appendChild(ul); lista.appendChild(sec);
-  }
-
-  if (estado.indice?.atualizado) {
-    const at = new Date(estado.indice.atualizado);
-    $("rodape").textContent = `Última busca: ${at.toLocaleString("pt-BR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })}. ${DEDICATORIA}, @${PERFIL} 🤍`;
-  }
-}
-
-async function abrirDia(dia) {
-  estado.dia = dia;
-  try { estado.dados = await pegarJSON(`dados/${dia}.json`); }
-  catch { estado.dados = { data: dia, famosos: [] }; }
-  desenharDias(); desenharApp();
-  window.scrollTo({ top: 0 });
-}
-
-/* ---------- navegação: # = início, #app = notícias ---------- */
-function rota() {
-  const noApp = location.hash === "#app";
-  $("tela-inicio").hidden = noApp;
-  $("tela-app").hidden = !noApp;
-  if (noApp) { desenharDias(); desenharApp(); }
-  window.scrollTo({ top: 0 });
-}
-window.addEventListener("hashchange", rota);
-$("so-eventos").onchange = e => { estado.soEventos = e.target.checked; desenharApp(); };
-
-/* ---------- instalar como app ---------- */
-let pedidoInstalar = null;
-window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); pedidoInstalar = e; });
-const ehIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
-const jaInstalado = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
-if (jaInstalado) $("btn-instalar").hidden = true;
-$("btn-instalar").onclick = async () => {
-  if (pedidoInstalar) { pedidoInstalar.prompt(); pedidoInstalar = null; }
-  else $("dica-ios").hidden = false,
-       $("dica-ios").innerHTML = ehIOS
-         ? "No iPhone: toque em <b>Compartilhar</b> no Safari e depois em <b>Adicionar à Tela de Início</b>."
-         : "No menu do navegador (⋮), toque em <b>Instalar app</b> ou <b>Adicionar à tela inicial</b>.";
-};
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
-
-// dedicatória: frase + @ dela com link para o perfil
-(() => {
-  const el = $("dedicatoria");
-  el.innerHTML = `<span class="frase"></span> <span class="pra">pra <a target="_blank" rel="noopener"></a> 🤍</span>`;
-  el.querySelector(".frase").textContent = DEDICATORIA;
-  const a = el.querySelector("a");
-  a.textContent = "@" + PERFIL;
-  a.href = "https://www.instagram.com/" + PERFIL + "/";
-})();
-
-/* =============================================================
-   Ajustes: cores e tradução (ficam salvos no próprio celular)
-   ============================================================= */
 const TEMAS = [
   { nome: "Colmeia",       base: "#2B1747", destaque: "#F5A70F" },
   { nome: "Olho grego",    base: "#0B2A6B", destaque: "#5EC8F2" },
   { nome: "Noite de show", base: "#16182E", destaque: "#FF5CA8" },
   { nome: "Cereja",        base: "#4A0E1F", destaque: "#FF8FA3" },
   { nome: "Menta",         base: "#0E3B34", destaque: "#7EE0B5" },
+  { nome: "Hellfire",      base: "#140606", destaque: "#FF3B3F" },
+  { nome: "Lovebug",       base: "#4A1030", destaque: "#FF9EC4" },
+  { nome: "Fine Line",     base: "#35285A", destaque: "#F7B6D2" },
+  { nome: "Flame On",      base: "#2A0D00", destaque: "#FF8A1F" },
 ];
-const PADRAO = { base: TEMAS[0].base, destaque: TEMAS[0].destaque, traduzir: true };
+const TEMA_SECRETO = { nome: "Upside Down", base: "#0A0D18", destaque: "#FF3A3F", secreto: true };
 
-function lerAjustes() {
-  try { return { ...PADRAO, ...JSON.parse(localStorage.getItem("colmeia-ajustes") || "{}") }; }
-  catch { return { ...PADRAO }; }
-}
-function guardarAjustes() {
-  try { localStorage.setItem("colmeia-ajustes", JSON.stringify(ajustes)); } catch {}
-}
-let ajustes = lerAjustes();
+/* =============================================================
+   utilidades
+   ============================================================= */
+const $ = id => document.getElementById(id);
 
-/* --- contas de contraste (regra WCAG) para nenhuma combinação ficar ilegível --- */
-const hexParaRgb = h => [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16));
+/* h("a", {href: "#", text: "oi"}, filho1, filho2): cria elementos sem usar innerHTML
+   com dados de fora. Assim nenhum título de notícia consegue injetar código na página. */
+function h(tag, props = {}, ...filhos) {
+  const el = document.createElement(tag);
+  for (const [k, v] of Object.entries(props || {})) {
+    if (v == null || v === false) continue;
+    if (k === "text") el.textContent = v;
+    else if (k === "html") el.innerHTML = v;              // só para HTML fixo, escrito aqui no código
+    else if (k === "class") el.className = v;
+    else if (k.startsWith("on")) el.addEventListener(k.slice(2), v);
+    else el.setAttribute(k, v === true ? "" : v);
+  }
+  for (const f of filhos.flat()) if (f != null && f !== false) el.append(f);
+  return el;
+}
+
+const guardado = (chave, padrao) => { try { return JSON.parse(localStorage.getItem(chave)) ?? padrao; } catch { return padrao; } };
+const guardar = (chave, valor) => { try { localStorage.setItem(chave, JSON.stringify(valor)); } catch {} };
+
+const cache = {};
+function dados(url) {
+  if (!(url in cache)) cache[url] = fetch(url, { cache: "no-cache" }).then(r => r.ok ? r.json() : null).catch(() => null);
+  return cache[url];
+}
+
+function toast(texto) {
+  const t = $("toast"); t.textContent = texto; t.hidden = false;
+  clearTimeout(toast.timer); toast.timer = setTimeout(() => t.hidden = true, 3200);
+}
+
+/* ---------- datas ---------- */
+const hojeISO = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; };
+const mmdd = iso => iso.slice(5, 10);
+function diasAte(iso) {
+  const a = new Date(hojeISO() + "T00:00:00"), b = new Date(iso.slice(0, 10) + "T00:00:00");
+  return Math.round((b - a) / 864e5);
+}
+function proximaData(mmddTxt) {          // aniversário: a próxima vez que esse dia acontece
+  const ano = new Date().getFullYear();
+  const esteAno = `${ano}-${mmddTxt}`;
+  return diasAte(esteAno) >= 0 ? esteAno : `${ano + 1}-${mmddTxt}`;
+}
+function nomeDoDia(iso) {
+  const dif = -diasAte(iso);
+  if (dif === 0) return "Hoje";
+  if (dif === 1) return "Ontem";
+  return new Date(iso + "T00:00:00").toLocaleDateString("pt-BR", { weekday: "short", day: "numeric", month: "short" }).replace(".", "");
+}
+const dataLonga = iso => new Date(iso.slice(0, 10) + "T00:00:00").toLocaleDateString("pt-BR", { weekday: "long", day: "numeric", month: "long" });
+const dataCurta = iso => new Date(iso.slice(0, 10) + "T00:00:00").toLocaleDateString("pt-BR", { day: "numeric", month: "short", year: diasAte(iso) > 300 ? "numeric" : undefined }).replace(".", "");
+const maiuscula = s => s.replace(/^./, c => c.toUpperCase());
+function saudacao() {
+  const h = new Date().getHours();
+  return h < 5 ? "Boa madrugada" : h < 12 ? "Bom dia" : h < 18 ? "Boa tarde" : "Boa noite";
+}
+function haQuanto(iso) {
+  if (!iso) return "";
+  const min = Math.round((Date.now() - new Date(iso)) / 6e4);
+  if (min < 60) return `há ${Math.max(min, 1)} min`;
+  const hh = Math.round(min / 60);
+  if (hh < 24) return `há ${hh} h`;
+  return new Date(iso).toLocaleDateString("pt-BR", { day: "numeric", month: "short" }).replace(".", "");
+}
+function faltam(n) {
+  if (n === 0) return { num: "Hoje", txt: "" };
+  if (n === 1) return { num: "1", txt: "dia" };
+  return { num: String(n), txt: "dias" };
+}
+
+/* =============================================================
+   o que é só dela (fica no celular)
+   ============================================================= */
+const PADRAO = { base: TEMAS[0].base, destaque: TEMAS[0].destaque, traduzir: true, semRumor: false, aniversario: "", secreto: false };
+let ajustes = { ...PADRAO, ...guardado("colmeia-ajustes", {}) };
+let salvos = guardado("colmeia-salvos", {});          // { link: notícia }
+let ocultas = new Set(guardado("colmeia-ocultas", [])); // links que ela não curtiu
+let eventosDela = guardado("colmeia-eventos", []);      // eventos que ela adicionou
+const salvarTudo = () => {
+  guardar("colmeia-ajustes", ajustes); guardar("colmeia-salvos", salvos);
+  guardar("colmeia-ocultas", [...ocultas]); guardar("colmeia-eventos", eventosDela);
+};
+
+/* =============================================================
+   dados do robô
+   ============================================================= */
+const estado = { dia: null, filtro: "Todos", soEventos: false, radarFiltro: "Todos", aba: "noticias" };
+
+async function indice() { return (await dados("dados/indice.json")) || { datas: [] }; }
+async function doDia(dia) {
+  const d = await dados(`dados/${dia}.json`);
+  return (d?.famosos || []).map(f => ({ ...f, itens: f.itens.map(i => ({ ...i, nome: f.nome })) }));
+}
+async function todosOsDias() {                   // últimos 30 dias, para a página de cada ídolo
+  const { datas } = await indice();
+  const dias = await Promise.all(datas.map(doDia));
+  const vistos = new Set(), itens = [];
+  for (const fams of dias) for (const f of fams) for (const it of f.itens)
+    if (!vistos.has(it.link)) { vistos.add(it.link); itens.push(it); }
+  return itens;
+}
+async function agendaCompleta() {
+  const oficial = (await dados("agenda.json"))?.eventos || [];
+  const lista = [
+    ...oficial.map(e => ({ ...e, origem: "colmeia" })),
+    ...eventosDela.map(e => ({ ...e, origem: "dela" })),
+    ...IDOLOS.filter(i => i.aniversario).map(i => ({
+      titulo: `Aniversário do ${i.curto}`, data: proximaData(i.aniversario), quem: i.nome, tipo: "aniversario", origem: "auto" })),
+    { titulo: "Stranger Things Day", data: proximaData("11-06"), tipo: "outro", origem: "auto", onde: "O dia em que o Will sumiu" },
+  ];
+  const niver = ajustes.aniversario || ANIVERSARIO_PADRAO;
+  if (niver) lista.push({ titulo: `Aniversário da ${PARA} 🎂`, data: proximaData(niver.length > 5 ? mmdd(niver) : niver), tipo: "aniversario", origem: "auto" });
+  return lista.filter(e => e.data && diasAte(e.data) >= 0).sort((a, b) => a.data.localeCompare(b.data));
+}
+
+/* Notícias que ela vê: sem as escondidas e, se ela quiser, sem rumores */
+const visivel = it => !ocultas.has(it.link) && !(ajustes.semRumor && it.rumor === "rumor");
+
+/* =============================================================
+   peças da interface
+   ============================================================= */
+const ICONE_SALVAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>';
+const ICONE_ESCONDER = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 12s3.5-6 9-6c1.6 0 3 .5 4.2 1.2M21 12s-3.5 6-9 6c-1.6 0-3-.5-4.2-1.2"/><path d="M4 4l16 16"/></svg>';
+
+function noticiaEl(it, { mostrarNome = false, aoMudar } = {}) {
+  const ehIngresso = it.evento || (it.radar && it.radar.length);
+  const usarOriginal = !ajustes.traduzir && it.original;
+  const meta = h("span", { class: "meta" },
+    mostrarNome && it.nome ? h("span", { class: "quem", text: idoloPorNome(it.nome)?.curto || it.nome }) : null,
+    it.radar?.length ? h("span", { class: "selo selo-radar", text: "Radar: " + it.radar.join(", ") })
+      : it.evento ? h("span", { class: "selo", text: "Show ou estreia" }) : null,
+    it.rumor === "rumor" ? h("span", { class: "selo selo-rumor", text: "Parece rumor", title: "Pelas palavras do título. Não é checagem de fatos." }) : null,
+    it.rumor === "desmentido" ? h("span", { class: "selo selo-desmentido", text: "Desmentido" }) : null,
+    it.rumor === "oficial" && !ehIngresso ? h("span", { class: "selo selo-anuncio", text: "Anúncio" }) : null,
+    h("span", { text: [it.fonte, haQuanto(it.quando)].filter(Boolean).join(", ") }),
+    it.original && !usarOriginal ? h("span", { class: "traduzido", text: "traduzido" }) : null,
+  );
+  const titulo = h("span", { class: "titulo", text: usarOriginal ? it.original : it.titulo });
+  const link = h("a", { href: it.link, target: "_blank", rel: "noopener" },
+    ehIngresso ? [h("span", { class: "canhoto", "aria-hidden": "true", text: it.radar?.length ? "📡" : "🎫" }), h("span", { class: "corpo" }, titulo, meta)]
+               : [titulo, meta]);
+
+  const estaSalvo = !!salvos[it.link];
+  const btnSalvar = h("button", { type: "button", "aria-pressed": String(estaSalvo), "aria-label": estaSalvo ? "Tirar dos salvos" : "Salvar", title: "Salvar", html: ICONE_SALVAR,
+    onclick: () => {
+      if (salvos[it.link]) { delete salvos[it.link]; toast("Tirei dos salvos."); }
+      else { salvos[it.link] = { ...it, salvoEm: new Date().toISOString() }; toast("Salvo! Está na aba Salvos."); }
+      salvarTudo(); aoMudar ? aoMudar() : desenhar();
+    } });
+  const btnEsconder = h("button", { type: "button", "aria-label": "Não curti, esconder", title: "Não curti", html: ICONE_ESCONDER,
+    onclick: () => { ocultas.add(it.link); salvarTudo(); toast("Escondida. Dá para desfazer no fim da lista."); aoMudar ? aoMudar() : desenhar(); } });
+
+  return h("li", { class: "noticia" + (ehIngresso ? " ingresso" : "") }, link, h("div", { class: "acoes-item" }, btnSalvar, btnEsconder));
+}
+
+function listaDeNoticias(itens, opcoes) {
+  return h("ul", { class: "noticias" }, itens.map(it => noticiaEl(it, opcoes)));
+}
+
+/* favo de hexágonos: 4 em cima e o resto embaixo, encaixados */
+function favo(celulas, { classe = "", clicavel = true } = {}) {
+  const el = h("div", { class: "favo " + classe });
+  [celulas.slice(0, 4), celulas.slice(4)].forEach(linha => {
+    el.append(h("div", { class: "favo-linha" }, linha.map((c, i) => {
+      const props = { class: "hex" + (c.qtd ? " tem" : "") + (c.ativo ? " ativo" : ""), title: c.nome, style: `--i:${i}` };
+      const filhos = [h("span", { class: "ini", text: c.rotulo }), c.qtd != null ? h("span", { class: "qtd", text: String(c.qtd) }) : null];
+      if (!clicavel) return h("div", props, filhos);
+      if (c.href) return h("a", { ...props, href: c.href, "aria-label": `${c.nome}: ${c.qtd || 0} novidades` }, filhos);
+      return h("button", { ...props, type: "button", "aria-pressed": String(!!c.ativo), "aria-label": `${c.nome}: ${c.qtd || 0} notícias`, onclick: c.onclick }, filhos);
+    })));
+  });
+  return el;
+}
+
+function contagemEl(e) {
+  const f = faltam(diasAte(e.data));
+  const quem = e.quem ? (idoloPorNome(e.quem)?.curto || e.quem) : "";
+  const onde = [dataCurta(e.data) + (e.hora ? `, ${e.hora}` : ""), e.onde, quem && e.tipo !== "aniversario" ? quem : ""].filter(Boolean).join(", ");
+  const corpo = [h("span", { class: "num" }, f.num, f.txt ? h("small", { text: f.txt }) : null),
+                 h("span", { class: "oque", text: e.titulo }), h("span", { class: "onde", text: onde })];
+  return e.link ? h("a", { class: "cartao contagem", href: e.link, target: "_blank", rel: "noopener" }, corpo)
+                : h("div", { class: "cartao contagem" }, corpo);
+}
+
+function vazio(titulo, texto, ...extras) {
+  return h("div", { class: "vazio" }, h("h3", { text: titulo }), h("p", { text: texto }), ...extras);
+}
+
+/* dias especiais: aniversário dela, dos ídolos e Stranger Things Day */
+function diasEspeciais() {
+  const hoje = mmdd(hojeISO()), lista = [];
+  const niver = ajustes.aniversario ? mmdd(ajustes.aniversario) : ANIVERSARIO_PADRAO;
+  if (niver && niver === hoje) lista.push({ titulo: `Feliz aniversário, ${PARA}! 🎂`, texto: "Hoje a colmeia inteira é sua. Que esse ano venha cheio de shows, estreias e encontros." });
+  if (hoje === "11-06") lista.push({ titulo: "Feliz Stranger Things Day 🔦", texto: "6 de novembro, o dia em que o Will sumiu em Hawkins.", acao: ["Entrar no Mundo Invertido", () => ativarSecreto()] });
+  IDOLOS.filter(i => i.aniversario === hoje).forEach(i => lista.push({ titulo: `Hoje é aniversário do ${i.curto} 🎉`, texto: "Dia de reler as notícias dele com carinho.", acao: ["Abrir a página dele", () => location.hash = `#idolo/${i.slug}`] }));
+  return lista.map(e => h("div", { class: "especial" }, h("b", { text: e.titulo }), h("span", { text: e.texto }),
+    e.acao ? h("button", { class: "btn btn-mel btn-peq", type: "button", text: e.acao[0], onclick: e.acao[1] }) : null));
+}
+
+/* =============================================================
+   telas
+   ============================================================= */
+async function telaInicio() {
+  const idx = await indice();
+  const dia = idx.datas[0];
+  const fams = dia ? await doDia(dia) : [];
+  const qtd = nome => (fams.find(f => f.nome === nome)?.itens || []).filter(visivel).length;
+  const agenda = await agendaCompleta();
+  const radar = ((await dados("dados/radar.json"))?.itens || []).filter(visivel).filter(r => -diasAte(r.dia) <= 7);
+  const noRadar = new Set(radar.slice(0, 3).map(r => r.link));
+  const destaques = fams.flatMap(f => f.itens).filter(visivel).filter(i => !noRadar.has(i.link))
+    .sort((a, b) => (b.radar?.length ? 2 : 0) + (b.evento ? 1 : 0) - (a.radar?.length ? 2 : 0) - (a.evento ? 1 : 0)).slice(0, 4);
+  const idxMusica = Math.floor((new Date() - new Date(new Date().getFullYear(), 0, 0)) / 864e5) % MUSICAS.length;
+  const musica = MUSICAS[(idxMusica + (estado.pularMusica || 0)) % MUSICAS.length];
+  const total = fams.reduce((s, f) => s + f.itens.filter(visivel).length, 0);
+
+  return [
+    h("h2", { class: "titulo-tela", text: `${saudacao()}, ${PARA}.` }),
+    h("p", { class: "sub-tela", text: dia ? `${maiuscula(dataLonga(dia))}. ${total ? `${total} ${total === 1 ? "novidade" : "novidades"} na colmeia.` : "Dia calmo na colmeia."}` : "A primeira busca ainda não rodou. Ela acontece todo dia às 8h." }),
+    ...diasEspeciais(),
+    agenda[0] ? h("section", { class: "secao" }, h("h3", {}, "Contagem regressiva", h("a", { href: "#agenda", text: "Agenda" })), contagemEl(agenda[0])) : null,
+    h("section", { class: "secao" }, h("h3", { text: "Sua colmeia" }),
+      favo(IDOLOS.map(i => ({ nome: i.nome, rotulo: i.ini, qtd: qtd(i.nome), href: `#idolo/${i.slug}` })), { classe: "colmeia-inicio" })),
+    radar.length ? h("section", { class: "secao" }, h("h3", {}, "No radar esta semana", h("a", { href: "#radar", text: "Ver tudo" })),
+      listaDeNoticias(radar.slice(0, 3), { mostrarNome: true })) : null,
+    h("section", { class: "secao" }, h("h3", { text: "Now Playing" }),
+      h("div", { class: "cartao tocando" }, h("span", { class: "disco", "aria-hidden": "true" }),
+        h("span", {}, h("span", { class: "musica", text: musica[0] }), h("br"), h("span", { class: "artista", text: musica[1] })),
+        h("span", { class: "acoes" },
+          h("a", { class: "btn btn-tinta btn-peq", href: `https://open.spotify.com/search/${encodeURIComponent(musica[0] + " " + musica[1])}`, target: "_blank", rel: "noopener", text: "Ouvir" }),
+          h("button", { class: "btn-icone", type: "button", "aria-label": "Outra música", title: "Outra música",
+            html: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h11l-3-3M20 17H9l3 3"/></svg>',
+            onclick: () => { estado.pularMusica = (estado.pularMusica || 0) + 1; desenhar(); } })))),
+    destaques.length ? h("section", { class: "secao" }, h("h3", {}, "Destaques de hoje", h("a", { href: "#feed", text: "Abrir o feed" })),
+      listaDeNoticias(destaques, { mostrarNome: true })) : null,
+  ];
+}
+
+async function telaFeed() {
+  const idx = await indice();
+  if (!estado.dia || !idx.datas.includes(estado.dia)) estado.dia = idx.datas[0];
+  if (!estado.dia) return [h("h2", { class: "titulo-tela", text: "Feed" }), vazio("Ainda não tem notícias", "A primeira busca acontece todo dia às 8h.")];
+  const fams = await doDia(estado.dia);
+  const visiveisDe = f => f.itens.filter(visivel).filter(i => !estado.soEventos || i.evento || i.radar?.length);
+  const total = fams.reduce((s, f) => s + f.itens.filter(visivel).length, 0);
+  const escondidasHoje = fams.flatMap(f => f.itens).filter(i => ocultas.has(i.link));
+
+  const dias = h("div", { class: "dias", role: "group", "aria-label": "Escolher dia" },
+    idx.datas.slice(0, 2).map(d => h("button", { class: "chip", type: "button", "aria-pressed": String(d === estado.dia), text: nomeDoDia(d), onclick: () => { estado.dia = d; desenhar(); } })),
+    idx.datas.length > 2 ? h("select", { class: "chip-select", "aria-label": "Dias anteriores", onchange: e => { if (e.target.value) { estado.dia = e.target.value; desenhar(); } } },
+      h("option", { value: "", text: "Antes" }), idx.datas.slice(2).map(d => h("option", { value: d, selected: d === estado.dia, text: nomeDoDia(d) }))) : null);
+
+  const filtro = favo([
+    { nome: "Todos", rotulo: "Todos", qtd: total, ativo: estado.filtro === "Todos", onclick: () => { estado.filtro = "Todos"; desenhar(); } },
+    ...IDOLOS.map(i => {
+      const f = fams.find(x => x.nome === i.nome) || { itens: [] };
+      return { nome: i.nome, rotulo: i.ini, qtd: f.itens.filter(visivel).length, ativo: estado.filtro === i.nome, onclick: () => { estado.filtro = i.nome; desenhar(); } };
+    }),
+  ], { classe: "filtro" });
+  filtro.querySelector(".hex .ini").style.fontSize = "calc(var(--hex-w) * .19)";
+
+  const grupos = IDOLOS.map(i => ({ i, f: fams.find(x => x.nome === i.nome) })).filter(({ f }) => f)
+    .filter(({ i }) => estado.filtro === "Todos" || estado.filtro === i.nome)
+    .map(({ i, f }) => ({ i, itens: visiveisDe(f) })).filter(g => g.itens.length);
+
+  return [
+    h("h2", { class: "titulo-tela", text: nomeDoDia(estado.dia) }),
+    h("p", { class: "sub-tela", text: `${maiuscula(dataLonga(estado.dia))}, ${total} ${total === 1 ? "notícia" : "notícias"}.` }),
+    dias, filtro,
+    h("div", { class: "checks" },
+      h("label", { class: "check" }, h("input", { type: "checkbox", checked: estado.soEventos, onchange: e => { estado.soEventos = e.target.checked; desenhar(); } }), "Só shows, estreias e radar"),
+      h("label", { class: "check" }, h("input", { type: "checkbox", checked: ajustes.semRumor, onchange: e => { ajustes.semRumor = e.target.checked; salvarTudo(); desenhar(); } }), "Esconder rumores")),
+    grupos.length
+      ? grupos.map(({ i, itens }) => h("section", { class: "grupo" },
+          h("h3", {}, h("a", { href: `#idolo/${i.slug}`, text: i.nome }), h("small", { text: String(itens.length) })), listaDeNoticias(itens)))
+      : vazio(`Nada novo${estado.filtro === "Todos" ? "" : " sobre " + (idoloPorNome(estado.filtro)?.curto || "")} neste dia`, "A próxima busca é amanhã às 8h."),
+    escondidasHoje.length ? h("p", { class: "escondidas" }, `${escondidasHoje.length} ${escondidasHoje.length === 1 ? "notícia escondida" : "notícias escondidas"} neste dia. `,
+      h("button", { class: "btn-texto", type: "button", text: "Mostrar de novo", onclick: () => { escondidasHoje.forEach(i => ocultas.delete(i.link)); salvarTudo(); desenhar(); } })) : null,
+  ];
+}
+
+async function telaRadar() {
+  const itens = ((await dados("dados/radar.json"))?.itens || []).filter(visivel);
+  const agenda = (await agendaCompleta()).filter(e => ["show", "comic-con"].includes(e.tipo));
+  const CATS = ["Todos", "América Latina", "Comic Con", "Ingressos", "Turnê"];
+  const filtrados = itens.filter(i => estado.radarFiltro === "Todos" || i.radar.includes(estado.radarFiltro));
+  // América Latina primeiro: é o que mais interessa
+  filtrados.sort((a, b) => (b.radar.includes("América Latina") - a.radar.includes("América Latina")) || b.dia.localeCompare(a.dia));
+
+  return [
+    h("h2", { class: "titulo-tela", text: "Radar" }),
+    h("p", { class: "sub-tela", text: "Comic Cons, ingressos e turnês, com a América Latina primeiro. Alertas dos últimos 60 dias." }),
+    agenda.length ? h("section", { class: "secao" }, h("h3", {}, "Confirmados na agenda", h("a", { href: "#agenda", text: "Agenda" })), agenda.slice(0, 3).map(contagemEl)) : null,
+    h("section", { class: "secao" }, h("h3", { text: "Alertas" }),
+      h("div", { class: "dias", role: "group", "aria-label": "Filtrar alertas" },
+        CATS.map(c => h("button", { class: "chip", type: "button", "aria-pressed": String(estado.radarFiltro === c), text: c, onclick: () => { estado.radarFiltro = c; desenhar(); } }))),
+      filtrados.length ? listaDeNoticias(filtrados, { mostrarNome: true })
+        : vazio("Radar quieto por enquanto", "Quando sair notícia de Comic Con, pré-venda ou turnê de algum deles, ela aparece aqui.")),
+  ];
+}
+
+async function telaAgenda() {
+  const agenda = await agendaCompleta();
+  const form = h("form", { class: "form-evento cartao", onsubmit: e => {
+      e.preventDefault();
+      const d = new FormData(e.target);
+      eventosDela.push({ id: Date.now(), titulo: d.get("titulo").trim(), data: d.get("data"), hora: d.get("hora") || "", onde: d.get("onde").trim(), quem: d.get("quem") || "", tipo: d.get("tipo") });
+      salvarTudo(); toast("Evento na agenda!"); desenhar();
+    } },
+    h("label", {}, "O que é", h("input", { name: "titulo", required: true, maxlength: 80, placeholder: "Ex.: Show dos Jonas no Allianz" })),
+    h("div", { class: "duas" },
+      h("label", {}, "Dia", h("input", { name: "data", type: "date", required: true, min: hojeISO() })),
+      h("label", {}, "Hora", h("input", { name: "hora", type: "time" }))),
+    h("div", { class: "duas" },
+      h("label", {}, "Quem", h("select", { name: "quem" }, h("option", { value: "", text: "Ninguém em especial" }), IDOLOS.map(i => h("option", { value: i.nome, text: i.nome })))),
+      h("label", {}, "Tipo", h("select", { name: "tipo" }, [["show", "Show"], ["comic-con", "Comic Con"], ["estreia", "Estreia"], ["lancamento", "Lançamento"], ["outro", "Outro"]].map(([v, t]) => h("option", { value: v, text: t }))))),
+    h("label", {}, "Onde (opcional)", h("input", { name: "onde", maxlength: 80, placeholder: "Cidade ou local" })),
+    h("button", { class: "btn btn-tinta", type: "submit", text: "Adicionar à agenda" }));
+
+  return [
+    h("h2", { class: "titulo-tela", text: "Agenda" }),
+    h("p", { class: "sub-tela", text: "Shows, estreias e aniversários, com a contagem regressiva de cada um." }),
+    h("section", { class: "secao" }, agenda.map(e => e.origem === "dela"
+      ? h("div", {}, contagemEl(e), h("button", { class: "apagar", type: "button", text: "Apagar este evento", onclick: () => { eventosDela = eventosDela.filter(x => x.id !== e.id); salvarTudo(); desenhar(); } }))
+      : contagemEl(e))),
+    h("section", { class: "secao" }, h("h3", { text: "Adicionar um evento" }), form,
+      h("p", { class: "ajuda", text: "Os eventos que você adiciona ficam guardados neste celular." })),
+  ];
+}
+
+async function telaSalvos() {
+  const lista = Object.values(salvos).sort((a, b) => (b.salvoEm || "").localeCompare(a.salvoEm || ""));
+  return [
+    h("h2", { class: "titulo-tela", text: "Salvos" }),
+    h("p", { class: "sub-tela", text: lista.length ? `${lista.length} ${lista.length === 1 ? "notícia guardada" : "notícias guardadas"}.` : "" }),
+    lista.length ? listaDeNoticias(lista, { mostrarNome: true })
+      : vazio("Nada salvo ainda", "Toque no coração de qualquer notícia para guardar ela aqui. Os salvos ficam neste celular."),
+  ];
+}
+
+async function telaIdolo(slug) {
+  const i = idoloPorSlug(slug);
+  if (!i) { location.hash = "#app"; return []; }
+  const todas = (await todosOsDias()).filter(it => it.nome === i.nome);
+  const vis = todas.filter(visivel);
+  const radar = vis.filter(it => it.radar?.length);
+  const agenda = (await agendaCompleta()).filter(e => e.quem === i.nome);
+  const projetos = (await dados("dados/projetos.json"))?.famosos?.[i.nome];
+  const ABAS = [["noticias", "Notícias"], projetos ? ["projetos", "Projetos"] : null, ["radar", "Radar"], ["agenda", "Agenda"]].filter(Boolean);
+  if (!ABAS.some(([k]) => k === estado.aba)) estado.aba = "noticias";
+
+  let conteudo;
+  if (estado.aba === "noticias") conteudo = vis.length ? listaDeNoticias(vis) : vazio("Sem notícias nos últimos 30 dias", "Quando sair algo, aparece aqui.");
+  else if (estado.aba === "radar") conteudo = radar.length ? listaDeNoticias(radar) : vazio("Radar quieto", `Nenhum alerta de Comic Con, ingressos ou turnê do ${i.curto} nos últimos 30 dias.`);
+  else if (estado.aba === "agenda") conteudo = agenda.length ? agenda.map(contagemEl) : vazio("Nada na agenda", "Adicione um evento na aba Agenda e escolha o nome dele.", h("a", { class: "btn btn-tinta btn-peq", href: "#agenda", text: "Abrir a agenda" }));
+  else {
+    const proj = p => h("a", { class: "projeto", href: p.link, target: "_blank", rel: "noopener" },
+      h("b", { text: p.titulo }), h("span", { class: "ano", text: p.data ? p.data.slice(0, 4) : "Em breve" }),
+      h("span", { text: [p.tipo === "filme" ? "Filme" : "Série", p.personagem].filter(Boolean).join(", ") }));
+    conteudo = [
+      projetos.proximos.length ? h("section", { class: "secao" }, h("h3", { text: "Vem aí" }), projetos.proximos.map(proj)) : null,
+      projetos.recentes.length ? h("section", { class: "secao" }, h("h3", { text: "Mais recentes" }), projetos.recentes.map(proj)) : null,
+      h("p", { class: "creditos" }, "Filmes e séries vêm do ", h("a", { href: projetos.perfil, target: "_blank", rel: "noopener", text: "TMDB" }),
+        ". Este app usa a API do TMDB, mas não é endossado nem certificado pelo TMDB."),
+    ];
+  }
+
+  return [
+    h("div", { class: "idolo-topo tema-local", style: `--tinta:${i.base}; --mel:${i.destaque}` },
+      h("a", { class: "voltar", href: "#app", text: "Voltar para a colmeia" }),
+      h("h2", { text: i.nome }),
+      h("div", { class: "hex" }, h("span", { class: "ini", text: i.ini })),
+      h("p", { text: `${vis.length} ${vis.length === 1 ? "notícia" : "notícias"} nos últimos 30 dias${i.aniversario ? `. Aniversário em ${dataCurta(proximaData(i.aniversario)).replace(/ de \d{4}$/, "")}` : ""}.` })),
+    h("div", { class: "abas", role: "tablist" }, ABAS.map(([k, t]) =>
+      h("button", { class: "chip", type: "button", role: "tab", "aria-selected": String(estado.aba === k), "aria-pressed": String(estado.aba === k), text: t, onclick: () => { estado.aba = k; desenhar(); } }))),
+    conteudo,
+  ];
+}
+
+/* =============================================================
+   navegação
+   ============================================================= */
+let ultimaRota = "";
+async function desenhar() {
+  const hash = location.hash || "#";
+  const noApp = hash !== "#" && hash !== "";
+  $("tela-inicio").hidden = noApp;
+  $("tela-app").hidden = !noApp;
+  $("barra").hidden = !noApp;
+  if (!noApp) { await desenharLanding(); return; }
+
+  const [rota, param] = hash.slice(1).split("/");
+  if (rota === "idolo" && ultimaRota !== hash) estado.aba = "noticias";
+  const telas = { app: telaInicio, feed: telaFeed, radar: telaRadar, agenda: telaAgenda, salvos: telaSalvos, idolo: () => telaIdolo(param) };
+  const tela = telas[rota] || telaInicio;
+  const conteudo = await tela();
+  $("tela").replaceChildren(...[conteudo].flat(3).filter(Boolean));
+  document.querySelectorAll(".barra a").forEach(a => a.dataset.rota === (rota === "idolo" ? "app" : rota) ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
+  if (ultimaRota !== hash) window.scrollTo({ top: 0 });
+  ultimaRota = hash;
+  desenharRodape();
+}
+window.addEventListener("hashchange", desenhar);
+
+async function desenharRodape() {
+  const idx = await indice();
+  const at = idx.atualizado ? `Última busca: ${new Date(idx.atualizado).toLocaleString("pt-BR", { day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })}.` : "";
+  $("rodape").replaceChildren(h("p", { text: at }), h("p", { text: `${DEDICATORIA}, @${PERFIL}` }), h("p", { class: "assinatura", text: ASSINATURA }));
+}
+
+async function desenharLanding() {
+  const idx = await indice();
+  const fams = idx.datas[0] ? await doDia(idx.datas[0]) : [];
+  const qtd = nome => (fams.find(f => f.nome === nome)?.itens || []).filter(visivel).length;
+  const total = IDOLOS.reduce((s, i) => s + qtd(i.nome), 0);
+  const el = favo([{ nome: "Todos", rotulo: "🧿", qtd: null }, ...IDOLOS.map(i => ({ nome: i.nome, rotulo: i.ini, qtd: qtd(i.nome) }))], { clicavel: false });
+  if (total) el.querySelector(".hex").classList.add("tem");
+  $("favo-hero").replaceChildren(...el.childNodes);
+
+  const r = $("resumo-hoje");
+  r.replaceChildren(h("span", { class: "legenda" }, h("i", { class: "mini-hex" }), " aceso = tem novidade hoje"));
+  if (idx.datas[0] && nomeDoDia(idx.datas[0]) === "Hoje") {
+    const radar = fams.flatMap(f => f.itens).filter(i => i.radar?.length && visivel(i)).length;
+    r.append(h("span", {}, "Hoje: ", h("b", { text: `${total} novidades` }), radar ? [", ", h("b", { text: `${radar} no radar` })] : null, "."));
+  }
+}
+
+/* =============================================================
+   ajustes, temas e o segredo
+   ============================================================= */
+const hexParaRgb = x => [1, 3, 5].map(i => parseInt(x.slice(i, i + 2), 16));
 const rgbParaHex = c => "#" + c.map(v => Math.round(v).toString(16).padStart(2, "0")).join("");
 function luminancia(rgb) {
   const [r, g, b] = rgb.map(v => { v /= 255; return v <= .03928 ? v / 12.92 : ((v + .055) / 1.055) ** 2.4; });
   return .2126 * r + .7152 * g + .0722 * b;
 }
-function contraste(a, b) {
-  const [l1, l2] = [luminancia(a), luminancia(b)].sort((x, y) => y - x);
-  return (l1 + .05) / (l2 + .05);
-}
-/* o fundo precisa ser escuro (texto claro em cima); o destaque precisa aparecer sobre o fundo */
-/* escurece/clareia mexendo só na luminosidade (HSL), assim o rosa continua rosa */
+function contraste(a, b) { const [l1, l2] = [luminancia(a), luminancia(b)].sort((x, y) => y - x); return (l1 + .05) / (l2 + .05); }
+/* escurece/clareia mexendo só na luminosidade (HSL): o rosa continua rosa */
 function rgbParaHsl([r, g, b]) {
   r /= 255; g /= 255; b /= 255;
   const max = Math.max(r, g, b), min = Math.min(r, g, b), l = (max + min) / 2, d = max - min;
   if (!d) return [0, 0, l];
   const s = l > .5 ? d / (2 - max - min) : d / (max + min);
-  const h = max === r ? ((g - b) / d + (g < b ? 6 : 0)) : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
-  return [h / 6, s, l];
+  const hh = max === r ? ((g - b) / d + (g < b ? 6 : 0)) : max === g ? (b - r) / d + 2 : (r - g) / d + 4;
+  return [hh / 6, s, l];
 }
-function hslParaRgb([h, s, l]) {
-  const f = n => { const k = (n + h * 12) % 12, a = s * Math.min(l, 1 - l);
-    return 255 * (l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1))); };
+function hslParaRgb([hh, s, l]) {
+  const f = n => { const k = (n + hh * 12) % 12, a = s * Math.min(l, 1 - l); return 255 * (l - a * Math.max(-1, Math.min(k - 3, 9 - k, 1))); };
   return [f(0), f(8), f(4)];
 }
-function ajustarLuz(rgb, passo) { const [h, s, l] = rgbParaHsl(rgb); return hslParaRgb([h, s, Math.min(1, Math.max(0, l + passo))]); }
-
+const ajustarLuz = (rgb, passo) => { const [hh, s, l] = rgbParaHsl(rgb); return hslParaRgb([hh, s, Math.min(1, Math.max(0, l + passo))]); };
 function corrigirCores(baseHex, destaqueHex) {
   let base = hexParaRgb(baseHex), dest = hexParaRgb(destaqueHex), mudou = false;
   for (let i = 0; i < 40 && contraste(base, [255, 255, 255]) < 9; i++) { base = ajustarLuz(base, -.03); mudou = true; }
   for (let i = 0; i < 40 && contraste(dest, base) < 4.5; i++) { dest = ajustarLuz(dest, +.03); mudou = true; }
   return { base: rgbParaHex(base), destaque: rgbParaHex(dest), mudou };
 }
-
 function aplicarCores() {
   const { base, destaque, mudou } = corrigirCores(ajustes.base, ajustes.destaque);
   document.documentElement.style.setProperty("--tinta", base);
   document.documentElement.style.setProperty("--mel", destaque);
   document.querySelector('meta[name="theme-color"]').content = base;
-  const aviso = $("aviso-cor");
-  aviso.hidden = !mudou;
-  aviso.textContent = "Ajustei um pouco o tom para o texto continuar legível.";
+  $("aviso-cor").hidden = !mudou;
+  $("aviso-cor").textContent = "Ajustei um pouco o tom para o texto continuar legível.";
+  document.body.classList.toggle("invertido", ajustes.base === TEMA_SECRETO.base && ajustes.destaque === TEMA_SECRETO.destaque);
 }
-
 function desenharTemas() {
-  const box = $("temas"); box.innerHTML = "";
-  for (const t of TEMAS) {
-    const b = document.createElement("button");
-    b.type = "button"; b.className = "tema";
+  const lista = ajustes.secreto ? [...TEMAS, TEMA_SECRETO] : TEMAS;
+  $("temas").replaceChildren(...lista.map(t => {
     const ativo = t.base.toLowerCase() === ajustes.base.toLowerCase() && t.destaque.toLowerCase() === ajustes.destaque.toLowerCase();
-    b.setAttribute("aria-pressed", ativo);
-    b.innerHTML = `<span class="amostra" style="background:${t.base}"><i style="background:${t.destaque}"></i></span>${t.nome}`;
-    b.onclick = () => { ajustes.base = t.base; ajustes.destaque = t.destaque; mudarAjustes(); };
-    box.appendChild(b);
-  }
+    return h("button", { class: "tema", type: "button", "aria-pressed": String(ativo), onclick: () => { ajustes.base = t.base; ajustes.destaque = t.destaque; mudarAjustes(); } },
+      h("span", { class: "amostra", style: `background:${t.base}` }, h("i", { style: `background:${t.destaque}` })), t.secreto ? `🔓 ${t.nome}` : t.nome);
+  }));
   $("cor-base").value = ajustes.base;
   $("cor-destaque").value = ajustes.destaque;
   $("traduzir").checked = ajustes.traduzir;
+  $("sem-rumor").checked = ajustes.semRumor;
+  $("aniversario").value = ajustes.aniversario || "";
 }
-
-function mudarAjustes() {
-  guardarAjustes(); aplicarCores(); desenharTemas();
-  if (!$("tela-app").hidden) desenharApp();
-}
+function mudarAjustes() { salvarTudo(); aplicarCores(); desenharTemas(); desenhar(); }
 
 $("abrir-ajustes").onclick = () => { desenharTemas(); $("ajustes").showModal(); };
 $("cor-base").oninput = e => { ajustes.base = e.target.value; mudarAjustes(); };
 $("cor-destaque").oninput = e => { ajustes.destaque = e.target.value; mudarAjustes(); };
 $("traduzir").onchange = e => { ajustes.traduzir = e.target.checked; mudarAjustes(); };
-$("restaurar").onclick = () => { ajustes = { ...PADRAO }; mudarAjustes(); };
-aplicarCores();
+$("sem-rumor").onchange = e => { ajustes.semRumor = e.target.checked; mudarAjustes(); };
+$("aniversario").onchange = e => { ajustes.aniversario = e.target.value; mudarAjustes(); };
+$("restaurar").onclick = () => { ajustes = { ...PADRAO, secreto: ajustes.secreto, aniversario: ajustes.aniversario }; mudarAjustes(); };
 
-/* ---------- início ---------- */
-(async () => {
-  try {
-    estado.indice = await pegarJSON("dados/indice.json");
-    if (estado.indice.datas?.length) {
-      estado.dia = estado.indice.datas[0];
-      estado.dados = await pegarJSON(`dados/${estado.dia}.json`);
-    }
-  } catch {
-    estado.indice = { datas: [] };
-  }
-  if (!estado.dia) $("sub-dia").textContent = "A primeira busca ainda não rodou. Ela acontece todo dia às 8h.";
-  desenharLanding();
-  rota();
-})();
+/* O segredo: 5 toques rápidos no hexágono do topo abrem o Mundo Invertido */
+function ativarSecreto() {
+  const primeiraVez = !ajustes.secreto;
+  ajustes.secreto = true; ajustes.base = TEMA_SECRETO.base; ajustes.destaque = TEMA_SECRETO.destaque;
+  mudarAjustes();
+  document.body.classList.add("piscar"); setTimeout(() => document.body.classList.remove("piscar"), 1300);
+  toast(primeiraVez ? "Você achou o Mundo Invertido. O tema ficou guardado nos Ajustes 🔦" : "De volta ao Mundo Invertido 🔦");
+}
+let toques = [];
+$("logo").onclick = () => {
+  const agora = Date.now();
+  toques = [...toques.filter(t => agora - t < 2500), agora];
+  if (toques.length >= 5) { toques = []; ativarSecreto(); }
+};
+
+/* =============================================================
+   instalar como app, dedicatória e início
+   ============================================================= */
+let pedidoInstalar = null;
+window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); pedidoInstalar = e; });
+const ehIOS = /iphone|ipad|ipod/i.test(navigator.userAgent);
+if (matchMedia("(display-mode: standalone)").matches || navigator.standalone) $("btn-instalar").hidden = true;
+$("btn-instalar").onclick = () => {
+  if (pedidoInstalar) { pedidoInstalar.prompt(); pedidoInstalar = null; return; }
+  $("dica-ios").hidden = false;
+  $("dica-ios").innerHTML = ehIOS
+    ? "No iPhone: toque em <b>Compartilhar</b> no Safari e depois em <b>Adicionar à Tela de Início</b>."
+    : "No menu do navegador (⋮), toque em <b>Instalar app</b> ou <b>Adicionar à tela inicial</b>.";
+};
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+
+$("dedicatoria").replaceChildren(h("span", { class: "frase", text: DEDICATORIA }), " ",
+  h("span", { class: "pra" }, "pra ", h("a", { href: `https://www.instagram.com/${PERFIL}/`, target: "_blank", rel: "noopener", text: "@" + PERFIL }), " 🤍"));
+$("assinatura-landing").textContent = ASSINATURA;
+
+aplicarCores();
+desenhar();
 </script>
 </body>
 </html>
