@@ -1,6 +1,6 @@
 // Service worker: faz o app abrir rápido e funcionar sem internet
 // (mostra as últimas notícias que já foram baixadas).
-const CACHE = "colmeia-v2";
+const CACHE = "colmeia-v3";
 const BASE = ["./", "index.html", "manifest.webmanifest", "icones/icone.svg", "icones/icone-192.png", "fontes/bricolage.woff2"];
 
 self.addEventListener("install", e => {
