@@ -1,27 +1,330 @@
 {
   "janela_horas": 24,
-  "max_por_famoso": 8,
+  "max_por_famoso": 10,
   "traduzir_titulos": true,
-
   "edicoes": [
-    { "hl": "pt-BR", "gl": "BR", "ceid": "BR:pt-419" },
-    { "hl": "en-US", "gl": "US", "ceid": "US:en" }
+    {
+      "hl": "pt-BR",
+      "gl": "BR",
+      "ceid": "BR:pt-419"
+    },
+    {
+      "hl": "en-US",
+      "gl": "US",
+      "ceid": "US:en"
+    }
   ],
-
   "famosos": [
-    { "nome": "Harry Styles",         "busca": "\"Harry Styles\"" },
-    { "nome": "Jonas Brothers",       "busca": "\"Jonas Brothers\"" },
-    { "nome": "Kevin Jonas",          "busca": "\"Kevin Jonas\"" },
-    { "nome": "Joe Jonas",            "busca": "\"Joe Jonas\"" },
-    { "nome": "Nick Jonas",           "busca": "\"Nick Jonas\"" },
-    { "nome": "Joseph Quinn",         "busca": "\"Joseph Quinn\" (actor OR ator OR \"Stranger Things\" OR \"Fantastic Four\")" },
-    { "nome": "Jamie Campbell Bower", "busca": "\"Jamie Campbell Bower\"" }
+    {
+      "nome": "Harry Styles",
+      "slug": "harry",
+      "tmdb": true,
+      "busca": "\"Harry Styles\"",
+      "no_titulo": [
+        "Harry Styles"
+      ],
+      "tmdb_id": 1052109
+    },
+    {
+      "nome": "Jonas Brothers",
+      "slug": "jonas-brothers",
+      "tmdb": false,
+      "busca": "\"Jonas Brothers\"",
+      "no_titulo": [
+        "Jonas Brothers",
+        "Jonas Bros",
+        "JoBros"
+      ]
+    },
+    {
+      "nome": "Kevin Jonas",
+      "slug": "kevin",
+      "tmdb": true,
+      "busca": "\"Kevin Jonas\"",
+      "no_titulo": [
+        "Kevin Jonas"
+      ],
+      "tmdb_id": 130566
+    },
+    {
+      "nome": "Joe Jonas",
+      "slug": "joe",
+      "tmdb": true,
+      "busca": "\"Joe Jonas\"",
+      "no_titulo": [
+        "Joe Jonas"
+      ]
+    },
+    {
+      "nome": "Nick Jonas",
+      "slug": "nick",
+      "tmdb": true,
+      "busca": "\"Nick Jonas\"",
+      "no_titulo": [
+        "Nick Jonas"
+      ]
+    },
+    {
+      "nome": "Joseph Quinn",
+      "slug": "joseph",
+      "tmdb": true,
+      "busca": "\"Joseph Quinn\" (actor OR ator OR \"Stranger Things\" OR \"Fantastic Four\" OR Quarteto OR Gladiator)",
+      "no_titulo": [
+        "Joseph Quinn",
+        "Joe Quinn"
+      ],
+      "tmdb_id": 1597365
+    },
+    {
+      "nome": "Jamie Campbell Bower",
+      "slug": "jamie",
+      "tmdb": true,
+      "busca": "\"Jamie Campbell Bower\"",
+      "no_titulo": [
+        "Jamie Campbell Bower",
+        "Campbell Bower"
+      ],
+      "tmdb_id": 83356
+    }
   ],
-
+  "fontes_bloqueadas": [],
+  "fontes_confiaveis": [
+    "Variety",
+    "Billboard",
+    "Rolling Stone",
+    "Deadline",
+    "The Hollywood Reporter",
+    "People",
+    "NME",
+    "Pitchfork",
+    "Entertainment Weekly",
+    "BBC",
+    "The Guardian",
+    "g1",
+    "Folha",
+    "Estadão",
+    "Omelete",
+    "Terra",
+    "CNN Brasil",
+    "Popline"
+  ],
   "palavras_evento": [
-    "show", "shows", "turnê", "turne", "tour", "concert", "concerto",
-    "festival", "ingresso", "ingressos", "tickets", "estreia", "premiere",
-    "lançamento", "release", "álbum", "album", "single", "filme", "série",
-    "premiação", "awards", "red carpet", "tapete vermelho", "data", "dates"
-  ]
+    "show",
+    "shows",
+    "turnê",
+    "turne",
+    "tour",
+    "concert",
+    "concerto",
+    "festival",
+    "ingresso",
+    "ingressos",
+    "tickets",
+    "estreia",
+    "premiere",
+    "lançamento",
+    "release",
+    "álbum",
+    "album",
+    "single",
+    "filme",
+    "série",
+    "premiação",
+    "awards",
+    "red carpet",
+    "tapete vermelho",
+    "comic con",
+    "ccxp"
+  ],
+  "rumor": {
+    "desmentido": [
+      "nega",
+      "negou",
+      "negam",
+      "desmente",
+      "desmentiu",
+      "denies",
+      "denied",
+      "debunk",
+      "debunks",
+      "fake news",
+      "não é verdade"
+    ],
+    "confirma_rumor": [
+      "confirma rumor",
+      "confirma rumores",
+      "confirms rumor",
+      "confirms rumors",
+      "confirms rumours"
+    ],
+    "rumor": [
+      "rumor",
+      "rumores",
+      "rumors",
+      "rumours",
+      "rumored",
+      "rumoured",
+      "boato",
+      "boatos",
+      "especula",
+      "especulação",
+      "especulações",
+      "speculation",
+      "speculate",
+      "teoria",
+      "teorias",
+      "theory",
+      "theories",
+      "fãs acreditam",
+      "fãs suspeitam",
+      "fans think",
+      "fans believe",
+      "fans suspect",
+      "fans are convinced",
+      "reportedly",
+      "supostamente",
+      "suposto",
+      "suposta",
+      "teria",
+      "teriam",
+      "estaria",
+      "estariam",
+      "segundo fontes",
+      "fonte diz",
+      "sources say",
+      "source says",
+      "insider",
+      "allegedly",
+      "alegadamente",
+      "pode estar",
+      "could be",
+      "may be",
+      "might be",
+      "hints",
+      "hint at",
+      "indícios",
+      "pistas",
+      "clues",
+      "leak",
+      "leaked",
+      "vaza",
+      "vazou",
+      "vazamento"
+    ],
+    "oficial": [
+      "anuncia",
+      "anunciou",
+      "anunciam",
+      "anunciado",
+      "anunciada",
+      "confirma",
+      "confirmou",
+      "confirmado",
+      "confirmada",
+      "oficial",
+      "oficialmente",
+      "announces",
+      "announced",
+      "confirms",
+      "confirmed",
+      "official",
+      "officially",
+      "revela",
+      "revelou",
+      "reveals",
+      "unveils",
+      "lança",
+      "lançou",
+      "lançam",
+      "releases",
+      "released",
+      "drops",
+      "divulga",
+      "divulgou",
+      "estreia",
+      "premieres",
+      "sets release"
+    ]
+  },
+  "radar": {
+    "dias": 60,
+    "busca_extra": "(\"Comic Con\" OR \"Comic-Con\" OR CCXP OR presale OR \"pré-venda\" OR ingressos OR \"tour dates\" OR turnê OR Brasil OR Argentina)",
+    "contam_como_radar": [
+      "Comic Con",
+      "Ingressos",
+      "Turnê"
+    ],
+    "categorias": {
+      "Comic Con": [
+        "comic con",
+        "comic-con",
+        "comiccon",
+        "ccxp",
+        "fan expo",
+        "convention",
+        "convenção",
+        "painel",
+        "panel",
+        "meet and greet",
+        "meet & greet",
+        "autógrafos",
+        "autographs",
+        "photo op"
+      ],
+      "Ingressos": [
+        "pré-venda",
+        "pre-venda",
+        "prevenda",
+        "presale",
+        "pre-sale",
+        "ingressos",
+        "tickets",
+        "venda geral",
+        "on sale",
+        "esgotado",
+        "esgotados",
+        "esgota",
+        "sold out"
+      ],
+      "Turnê": [
+        "tour",
+        "turnê",
+        "turne",
+        "world tour",
+        "tour dates",
+        "residency",
+        "residência",
+        "show no brasil",
+        "shows no brasil",
+        "show em são paulo",
+        "show no rio"
+      ],
+      "América Latina": [
+        "brasil",
+        "brazil",
+        "são paulo",
+        "rio de janeiro",
+        "curitiba",
+        "porto alegre",
+        "belo horizonte",
+        "brasília",
+        "argentina",
+        "buenos aires",
+        "chile",
+        "santiago",
+        "méxico",
+        "mexico",
+        "colômbia",
+        "colombia",
+        "bogotá",
+        "peru",
+        "lima",
+        "américa latina",
+        "latin america",
+        "latam",
+        "south america",
+        "américa do sul"
+      ]
+    }
+  }
 }
