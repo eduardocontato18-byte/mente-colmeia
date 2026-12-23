@@ -59,6 +59,8 @@
   }
   a { color: inherit; }
   button, input, select { font: inherit; color: inherit; }
+  /* toque duplo em botão/link não dá zoom (o zoom de pinça continua funcionando) */
+  a, button, input, select, label, .hex { touch-action: manipulation; }
   :focus-visible { outline: 3px solid var(--mel); outline-offset: 3px; border-radius: 4px; }
   [hidden] { display: none !important; }
 
@@ -219,8 +221,8 @@
   .noticia { border-top: 1px solid var(--linha); position: relative; }
   .noticia > a { display: block; padding: 14px 92px 14px 4px; text-decoration: none; }
   .noticia > a:hover .titulo { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
-  .titulo { font-size: 18px; font-weight: 550; line-height: 1.35; display: block; max-width: 62ch; }
-  .meta { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; margin-top: 6px; font-size: 14px; color: var(--suave); }
+  .titulo { font-size: 18px; font-weight: 550; line-height: 1.35; display: block; max-width: 62ch; overflow-wrap: anywhere; }
+  .meta { min-width: 0; overflow-wrap: anywhere; display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; margin-top: 6px; font-size: 14px; color: var(--suave); }
   .quem { font-weight: 700; color: var(--tinta); }
   .selo { white-space: nowrap; background: var(--mel); color: var(--tinta); font-weight: 700; font-size: 13px; padding: 2px 9px; border-radius: 999px; }
   .selo-radar { background: var(--tinta); color: var(--mel); }
@@ -238,7 +240,7 @@
   /* notícia de show ou estreia vira ingresso */
   .noticia.ingresso { border-top: 0; margin: 12px 0; }
   .ingresso > a {
-    display: grid; grid-template-columns: 64px 1fr; padding: 0; background: var(--cera); border-radius: 14px;
+    display: grid; grid-template-columns: 64px minmax(0, 1fr); padding: 0; background: var(--cera); border-radius: 14px;
     -webkit-mask: radial-gradient(circle 9px at 64px 0, #0000 98%, #000) top/100% 51% no-repeat,
                   radial-gradient(circle 9px at 64px 100%, #0000 98%, #000) bottom/100% 51% no-repeat;
             mask: radial-gradient(circle 9px at 64px 0, #0000 98%, #000) top/100% 51% no-repeat,
@@ -255,14 +257,84 @@
   .vazio p { margin: 0 0 14px; color: var(--suave); }
   .vazio p:last-child { margin-bottom: 0; }
 
+  /* hexágono com a foto que ela escolheu: colorido = tem novidade, cinza = não tem */
+  .hex.foto { background-color: var(--apagado); background-size: cover; background-position: center 20%; align-content: end; padding-bottom: 14%; }
+  .hex.foto .ini { display: none; }
+  .hex.foto .qtd { background: var(--mel); color: var(--tinta); opacity: 1; font-weight: 750; padding: 0 7px; border-radius: 999px; }
+  .hex.foto:not(.tem) { filter: grayscale(1) opacity(.65); }
+  .hex.foto.ativo { box-shadow: none; outline: none; filter: none; }
+  .hex.foto.ativo::after { content: ""; position: absolute; inset: 0; background: color-mix(in oklab, var(--tinta) 35%, transparent); }
+  .hex.foto.ativo .qtd { position: relative; z-index: 1; background: var(--tinta); color: var(--mel); }
+
   /* ---------- página do ídolo ---------- */
-  .idolo-topo { background: var(--tinta); color: var(--cera); border-radius: 24px; padding: 22px; margin-top: 8px; display: grid; grid-template-columns: 1fr auto; gap: 8px 16px; align-items: end; }
-  .idolo-topo .voltar { grid-column: 1 / -1; justify-self: start; color: var(--suave-escuro); font-weight: 600; font-size: 15px; }
-  .idolo-topo h2 { margin: 18px 0 0; font-size: clamp(40px, 10vw, 68px); line-height: .9; font-weight: 800; letter-spacing: -.02em; font-variation-settings: "opsz" 96, "wdth" 75; }
-  .idolo-topo p { margin: 6px 0 0; color: var(--suave-escuro); grid-column: 1; }
-  .idolo-topo .hex { --hex-w: 76px; background: var(--mel); color: var(--tinta); cursor: default; grid-row: 2 / span 2; grid-column: 2; }
-  .idolo-topo .hex:hover { transform: none; }
+  .trocar-idolo { display: flex; gap: 10px; overflow-x: auto; padding: 4px 2px 10px; margin: 4px -2px 6px; scrollbar-width: none; }
+  .trocar-idolo::-webkit-scrollbar { display: none; }
+  .avatar { flex: none; display: grid; justify-items: center; gap: 4px; text-decoration: none; font-size: 13px; font-weight: 600; color: var(--suave); width: 58px; }
+  .avatar .rosto {
+    width: 50px; height: 57.7px; clip-path: polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);
+    background: var(--apagado) center 20% / cover no-repeat; display: grid; place-items: center; font-weight: 800; font-size: 14px; color: var(--tinta);
+    font-variation-settings: "opsz" 96, "wdth" 80;
+  }
+  .avatar[aria-current="page"] { color: var(--tinta); font-weight: 750; }
+  .avatar[aria-current="page"] .rosto { background-color: var(--mel); }
+  .avatar:not([aria-current="page"]) .rosto.com-foto { filter: grayscale(.7); }
+
+  .idolo-hero {
+    position: relative; isolation: isolate; overflow: hidden; margin-top: 4px;
+    min-height: 250px; padding: 24px; border-radius: 24px; display: grid; align-content: end; gap: 6px;
+    background: var(--tinta); color: var(--cera);
+  }
+  .idolo-hero h2 { margin: 0; font-size: clamp(44px, 12vw, 76px); line-height: .88; font-weight: 800; letter-spacing: -.02em; font-variation-settings: "opsz" 96, "wdth" 75; max-width: 11ch; }
+  .idolo-hero p { margin: 4px 0 0; color: var(--suave-escuro); max-width: 36ch; }
+  .idolo-hero .hero-acoes { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-top: 12px; }
+  .idolo-hero .btn-texto { color: inherit; }
+  .idolo-hero .hex-deco { position: absolute; z-index: -1; right: 22px; top: 22px; --hex-w: 92px; background: var(--mel); color: var(--tinta); cursor: default; }
+  .idolo-hero .hex-deco .ini { font-size: 26px; }
+  .idolo-hero.sem-foto { padding-top: 150px; }
+  .v-cinema.sem-foto .hex-deco { top: 46px; }
+  .idolo-hero .hex-deco:hover { transform: none; }
+  .idolo-hero .deco { position: absolute; pointer-events: none; }
+  .idolo-hero.com-foto { min-height: 440px; background: var(--tinta) var(--foto) center 18% / cover no-repeat; }
+  .idolo-hero.com-foto::before {
+    content: ""; position: absolute; inset: 0; z-index: -1;
+    background: linear-gradient(to top, color-mix(in oklab, var(--tinta) 94%, transparent) 0%, color-mix(in oklab, var(--tinta) 60%, transparent) 38%, transparent 68%);
+  }
+  .idolo-hero.com-foto p { color: color-mix(in oklab, var(--cera) 88%, transparent); }
+
+  /* Harry: Fine Line, pastel e redondo */
+  .v-fineline { border-radius: 44px; color: var(--tinta); background: linear-gradient(140deg, #F9C9DD 0%, #DCCDF6 55%, #FFE6B3 100%); }
+  .v-fineline h2 { font-weight: 650; font-variation-settings: "opsz" 96, "wdth" 100; letter-spacing: -.04em; }
+  .v-fineline p { color: color-mix(in oklab, var(--tinta) 80%, white); }
+  .v-fineline .hex-deco { background: rgba(255,255,255,.55); color: var(--tinta); }
+  .v-fineline .deco-1 { width: 220px; height: 220px; border-radius: 50%; left: -60px; top: -70px; background: rgba(255,255,255,.35); }
+  .v-fineline .deco-2 { width: 120px; height: 120px; border-radius: 50%; right: 30%; bottom: -50px; background: rgba(255,255,255,.3); }
+  .v-fineline.com-foto { color: var(--tinta); }
+  .v-fineline.com-foto::before { background: linear-gradient(to top, rgba(249,201,221,.97) 0%, rgba(220,205,246,.72) 34%, transparent 66%); }
+  .v-fineline.com-foto p { color: color-mix(in oklab, var(--tinta) 80%, white); }
+  .v-fineline .btn-mel { background: var(--tinta); color: #FCE4EE; }
+
+  /* Jonas: nostalgia, listras retrô */
+  .v-retro { border-radius: 14px; padding-bottom: 48px; }
+  .v-retro h2 { transform: skewX(-7deg); transform-origin: left bottom; }
+  .v-retro .deco-1 { left: 0; right: 0; bottom: 0; height: 26px; background: linear-gradient(to bottom, var(--mel) 0 33%, #E9724C 33% 66%, #F4E9D8 66%); }
+
+  /* Joseph: cinema, película com furinhos */
+  .v-cinema { border-radius: 6px; padding: 54px 24px 52px; background-color: #0C0C0C; }
+  .v-cinema h2 { color: var(--mel); font-weight: 500; letter-spacing: .02em; font-variation-settings: "opsz" 96, "wdth" 100; font-size: clamp(38px, 10vw, 64px); }
+  .v-cinema .deco-1, .v-cinema .deco-2 { left: 0; right: 0; height: 30px; background: #0C0C0C radial-gradient(circle, #EFE6CF 0 3.5px, transparent 4px) 6px 50% / 22px 100% repeat-x; }
+  .v-cinema .deco-1 { top: 0; } .v-cinema .deco-2 { bottom: 0; }
+  .v-cinema .hex-deco { opacity: .9; }
+
+  /* Jamie: gótico, moldura dupla prateada */
+  .v-gotico { border-radius: 4px; background: radial-gradient(ellipse at 50% -10%, #5A1A2C, var(--tinta) 55%, #070204); }
+  .v-gotico h2 { font-weight: 300; letter-spacing: .03em; font-variation-settings: "opsz" 96, "wdth" 75; color: #EDE9F2; }
+  .v-gotico .deco-1 { inset: 10px; border: 1px solid color-mix(in oklab, var(--mel) 70%, transparent); }
+  .v-gotico .deco-2 { inset: 16px; border: 1px solid color-mix(in oklab, var(--mel) 35%, transparent); }
+  .v-gotico .hex-deco { background: transparent; color: var(--mel); box-shadow: none; outline: 1px solid var(--mel); }
+
   .abas { display: flex; gap: 6px; flex-wrap: wrap; margin: 18px 0 6px; }
+  .filtros-idolo { display: flex; gap: 6px; overflow-x: auto; margin: 4px 0 8px; padding-bottom: 4px; scrollbar-width: none; }
+  .filtros-idolo .chip { flex: none; font-size: 14px; padding: 6px 12px; }
   .creditos { font-size: 13px; color: var(--suave); margin-top: 18px; }
   .projeto { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; padding: 12px 4px; border-top: 1px solid var(--linha); text-decoration: none; }
   .projeto b { font-weight: 650; }
@@ -445,13 +517,13 @@ const ANIVERSARIO_PADRAO = "";   // "MM-DD", ex.: "07-14". Ela também pode pôr
 
 /* Cada ídolo: nome igual ao do config.json, aniversário (MM-DD) e a sua identidade de cores */
 const IDOLOS = [
-  { nome: "Harry Styles",         slug: "harry",          ini: "HS",  curto: "Harry",  aniversario: "02-01", estilo: "Fine Line",       base: "#35285A", destaque: "#F7B6D2" },
-  { nome: "Jonas Brothers",       slug: "jonas-brothers", ini: "JB",  curto: "Jonas Brothers",                    estilo: "nostalgia",       base: "#1F2F4A", destaque: "#F2C14E" },
-  { nome: "Kevin Jonas",          slug: "kevin",          ini: "KJ",  curto: "Kevin",  aniversario: "11-05", estilo: "nostalgia",       base: "#1F2F4A", destaque: "#F2C14E" },
-  { nome: "Joe Jonas",            slug: "joe",            ini: "JJ",  curto: "Joe",    aniversario: "08-15", estilo: "nostalgia",       base: "#1F2F4A", destaque: "#F2C14E" },
-  { nome: "Nick Jonas",           slug: "nick",           ini: "NJ",  curto: "Nick",   aniversario: "09-16", estilo: "nostalgia",       base: "#1F2F4A", destaque: "#F2C14E" },
-  { nome: "Joseph Quinn",         slug: "joseph",         ini: "JQ",  curto: "Joseph", aniversario: "01-26", estilo: "cinematográfico", base: "#151515", destaque: "#E8C56A" },
-  { nome: "Jamie Campbell Bower", slug: "jamie",          ini: "JCB", curto: "Jamie",  aniversario: "11-22", estilo: "gótico",          base: "#200A12", destaque: "#D8D2E3" },
+  { nome: "Harry Styles",         slug: "harry", visual: "fineline",          ini: "HS",  curto: "Harry",  aniversario: "02-01", estilo: "Fine Line",       base: "#35285A", destaque: "#F7B6D2" },
+  { nome: "Jonas Brothers",       slug: "jonas-brothers", visual: "retro", ini: "JB",  curto: "Jonas Brothers",                    estilo: "nostalgia",       base: "#1F2F4A", destaque: "#F2C14E" },
+  { nome: "Kevin Jonas",          slug: "kevin", visual: "retro",          ini: "KJ",  curto: "Kevin",  aniversario: "11-05", estilo: "nostalgia",       base: "#1F2F4A", destaque: "#F2C14E" },
+  { nome: "Joe Jonas",            slug: "joe", visual: "retro",            ini: "JJ",  curto: "Joe",    aniversario: "08-15", estilo: "nostalgia",       base: "#1F2F4A", destaque: "#F2C14E" },
+  { nome: "Nick Jonas",           slug: "nick", visual: "retro",           ini: "NJ",  curto: "Nick",   aniversario: "09-16", estilo: "nostalgia",       base: "#1F2F4A", destaque: "#F2C14E" },
+  { nome: "Joseph Quinn",         slug: "joseph", visual: "cinema",         ini: "JQ",  curto: "Joseph", aniversario: "01-26", estilo: "cinematográfico", base: "#151515", destaque: "#E8C56A" },
+  { nome: "Jamie Campbell Bower", slug: "jamie", visual: "gotico",          ini: "JCB", curto: "Jamie",  aniversario: "11-22", estilo: "gótico",          base: "#200A12", destaque: "#D8D2E3" },
 ];
 const idoloPorNome = n => IDOLOS.find(i => i.nome === n);
 const idoloPorSlug = s => IDOLOS.find(i => i.slug === s);
@@ -562,6 +634,37 @@ let ajustes = { ...PADRAO, ...guardado("colmeia-ajustes", {}) };
 let salvos = guardado("colmeia-salvos", {});          // { link: notícia }
 let ocultas = new Set(guardado("colmeia-ocultas", [])); // links que ela não curtiu
 let eventosDela = guardado("colmeia-eventos", []);      // eventos que ela adicionou
+let fotos = guardado("colmeia-fotos", {});              // { slug: foto escolhida da galeria dela }
+
+/* A foto vem da galeria dela e fica SÓ neste celular (nunca vai para o site público).
+   Antes de guardar, diminuo para no máximo 900px, para caber no armazenamento do navegador. */
+async function lerFoto(arquivo) {
+  const url = URL.createObjectURL(arquivo);
+  try {
+    const img = new Image(); img.src = url; await img.decode();
+    const escala = Math.min(1, 900 / Math.max(img.width, img.height));
+    const c = document.createElement("canvas");
+    c.width = Math.round(img.width * escala); c.height = Math.round(img.height * escala);
+    c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+    return c.toDataURL("image/jpeg", 0.82);
+  } finally { URL.revokeObjectURL(url); }
+}
+function escolherFoto(slug) {
+  const entrada = h("input", { type: "file", accept: "image/*" });
+  entrada.onchange = async () => {
+    const arquivo = entrada.files[0];
+    if (!arquivo) return;
+    try {
+      const foto = await lerFoto(arquivo);
+      const novas = { ...fotos, [slug]: foto };
+      localStorage.setItem("colmeia-fotos", JSON.stringify(novas));   // pode falhar se o celular estiver sem espaço
+      fotos = novas; toast("Foto colocada! Ela fica só neste celular."); desenhar();
+    } catch { toast("Não consegui usar essa foto. Tente outra ou uma menor."); }
+  };
+  entrada.click();
+}
+function tirarFoto(slug) { delete fotos[slug]; guardar("colmeia-fotos", fotos); toast("Foto removida."); desenhar(); }
+const urlFoto = slug => fotos[slug] ? `url("${fotos[slug]}")` : null;
 const salvarTudo = () => {
   guardar("colmeia-ajustes", ajustes); guardar("colmeia-salvos", salvos);
   guardar("colmeia-ocultas", [...ocultas]); guardar("colmeia-eventos", eventosDela);
@@ -570,7 +673,7 @@ const salvarTudo = () => {
 /* =============================================================
    dados do robô
    ============================================================= */
-const estado = { dia: null, filtro: "Todos", soEventos: false, radarFiltro: "Todos", aba: "noticias" };
+const estado = { dia: null, filtro: "Todos", soEventos: false, radarFiltro: "Todos", aba: "noticias", filtroIdolo: "tudo" };
 
 async function indice() { return (await dados("dados/indice.json")) || { datas: [] }; }
 async function doDia(dia) {
@@ -648,7 +751,9 @@ function favo(celulas, { classe = "", clicavel = true } = {}) {
   const el = h("div", { class: "favo " + classe });
   [celulas.slice(0, 4), celulas.slice(4)].forEach(linha => {
     el.append(h("div", { class: "favo-linha" }, linha.map((c, i) => {
-      const props = { class: "hex" + (c.qtd ? " tem" : "") + (c.ativo ? " ativo" : ""), title: c.nome, style: `--i:${i}` };
+      const foto = c.slug && urlFoto(c.slug);
+      const props = { class: "hex" + (c.qtd ? " tem" : "") + (c.ativo ? " ativo" : "") + (foto ? " foto" : ""), title: c.nome,
+                      style: `--i:${i}` + (foto ? `; background-image:${foto}` : "") };
       const filhos = [h("span", { class: "ini", text: c.rotulo }), c.qtd != null ? h("span", { class: "qtd", text: String(c.qtd) }) : null];
       if (!clicavel) return h("div", props, filhos);
       if (c.href) return h("a", { ...props, href: c.href, "aria-label": `${c.nome}: ${c.qtd || 0} novidades` }, filhos);
@@ -706,7 +811,7 @@ async function telaInicio() {
     ...diasEspeciais(),
     agenda[0] ? h("section", { class: "secao" }, h("h3", {}, "Contagem regressiva", h("a", { href: "#agenda", text: "Agenda" })), contagemEl(agenda[0])) : null,
     h("section", { class: "secao" }, h("h3", { text: "Sua colmeia" }),
-      favo(IDOLOS.map(i => ({ nome: i.nome, rotulo: i.ini, qtd: qtd(i.nome), href: `#idolo/${i.slug}` })), { classe: "colmeia-inicio" })),
+      favo(IDOLOS.map(i => ({ nome: i.nome, slug: i.slug, rotulo: i.ini, qtd: qtd(i.nome), href: `#idolo/${i.slug}` })), { classe: "colmeia-inicio" })),
     radar.length ? h("section", { class: "secao" }, h("h3", {}, "No radar esta semana", h("a", { href: "#radar", text: "Ver tudo" })),
       listaDeNoticias(radar.slice(0, 3), { mostrarNome: true })) : null,
     h("section", { class: "secao" }, h("h3", { text: "Now Playing" }),
@@ -740,7 +845,7 @@ async function telaFeed() {
     { nome: "Todos", rotulo: "Todos", qtd: total, ativo: estado.filtro === "Todos", onclick: () => { estado.filtro = "Todos"; desenhar(); } },
     ...IDOLOS.map(i => {
       const f = fams.find(x => x.nome === i.nome) || { itens: [] };
-      return { nome: i.nome, rotulo: i.ini, qtd: f.itens.filter(visivel).length, ativo: estado.filtro === i.nome, onclick: () => { estado.filtro = i.nome; desenhar(); } };
+      return { nome: i.nome, slug: i.slug, rotulo: i.ini, qtd: f.itens.filter(visivel).length, ativo: estado.filtro === i.nome, onclick: () => { estado.filtro = i.nome; desenhar(); } };
     }),
   ], { classe: "filtro" });
   filtro.querySelector(".hex .ini").style.fontSize = "calc(var(--hex-w) * .19)";
@@ -834,9 +939,46 @@ async function telaIdolo(slug) {
   const projetos = (await dados("dados/projetos.json"))?.famosos?.[i.nome];
   const ABAS = [["noticias", "Notícias"], projetos ? ["projetos", "Projetos"] : null, ["radar", "Radar"], ["agenda", "Agenda"]].filter(Boolean);
   if (!ABAS.some(([k]) => k === estado.aba)) estado.aba = "noticias";
+  const foto = urlFoto(i.slug);
+
+  /* trocar de ídolo sem voltar para o Início */
+  const trocar = h("nav", { class: "trocar-idolo", "aria-label": "Trocar de ídolo" }, IDOLOS.map(x =>
+    h("a", { class: "avatar", href: `#idolo/${x.slug}`, "aria-current": x.slug === i.slug ? "page" : null, title: x.nome },
+      h("span", { class: "rosto" + (fotos[x.slug] ? " com-foto" : ""), style: fotos[x.slug] ? `background-image:${urlFoto(x.slug)}` : null }, fotos[x.slug] ? null : x.ini),
+      h("span", { text: x.curto === "Jonas Brothers" ? "Jonas" : x.curto }))));
+
+  const resumo = `${vis.length} ${vis.length === 1 ? "notícia" : "notícias"} nos últimos 30 dias` +
+    (radar.length ? `, ${radar.length} no radar` : "") +
+    (i.aniversario ? `. Aniversário em ${dataCurta(proximaData(i.aniversario)).replace(/ de \d{4}$/, "")}` : "") + ".";
+  const hero = h("section", { class: `idolo-hero v-${i.visual}` + (foto ? " com-foto" : " sem-foto"), style: foto ? `--foto:${foto}` : null },
+    h("span", { class: "deco deco-1", "aria-hidden": "true" }), h("span", { class: "deco deco-2", "aria-hidden": "true" }),
+    foto ? null : h("div", { class: "hex hex-deco", "aria-hidden": "true" }, h("span", { class: "ini", text: i.ini })),
+    h("h2", { text: i.nome }),
+    h("p", { text: resumo }),
+    h("div", { class: "hero-acoes" },
+      h("button", { class: "btn btn-mel btn-peq", type: "button", text: foto ? "Trocar a foto" : "Escolher uma foto", onclick: () => escolherFoto(i.slug) }),
+      foto ? h("button", { class: "btn-texto", type: "button", text: "Tirar a foto", onclick: () => tirarFoto(i.slug) }) : null));
+
+  /* filtros dentro das notícias */
+  const FILTROS = [["tudo", "Tudo", () => true], ["hoje", "Hoje", it => it.quando && -diasAte(new Date(it.quando).toISOString().slice(0, 10)) <= 1],
+    ["eventos", "Shows e estreias", it => it.evento || it.radar?.length], ["anuncios", "Anúncios", it => it.rumor === "oficial"],
+    ["rumores", "Rumores", it => it.rumor === "rumor" || it.rumor === "desmentido"]];
+  if (!FILTROS.some(([k]) => k === estado.filtroIdolo)) estado.filtroIdolo = "tudo";
 
   let conteudo;
-  if (estado.aba === "noticias") conteudo = vis.length ? listaDeNoticias(vis) : vazio("Sem notícias nos últimos 30 dias", "Quando sair algo, aparece aqui.");
+  if (estado.aba === "noticias") {
+    const regra = FILTROS.find(([k]) => k === estado.filtroIdolo)[2];
+    // aqui os rumores aparecem mesmo se ela esconde rumores no Feed, quando ela escolhe o filtro "Rumores"
+    const base = estado.filtroIdolo === "rumores" ? todas.filter(it => !ocultas.has(it.link)) : vis;
+    const lista = base.filter(regra);
+    conteudo = [
+      h("div", { class: "filtros-idolo", role: "group", "aria-label": "Filtrar notícias" }, FILTROS.map(([k, t, r]) => {
+        const n = (k === "rumores" ? todas.filter(it => !ocultas.has(it.link)) : vis).filter(r).length;
+        return h("button", { class: "chip", type: "button", "aria-pressed": String(estado.filtroIdolo === k), text: `${t} ${n}`, onclick: () => { estado.filtroIdolo = k; desenhar(); } });
+      })),
+      lista.length ? listaDeNoticias(lista) : vazio("Nada por aqui", "Tente outro filtro. As notícias dos últimos 30 dias aparecem aqui."),
+    ];
+  }
   else if (estado.aba === "radar") conteudo = radar.length ? listaDeNoticias(radar) : vazio("Radar quieto", `Nenhum alerta de Comic Con, ingressos ou turnê do ${i.curto} nos últimos 30 dias.`);
   else if (estado.aba === "agenda") conteudo = agenda.length ? agenda.map(contagemEl) : vazio("Nada na agenda", "Adicione um evento na aba Agenda e escolha o nome dele.", h("a", { class: "btn btn-tinta btn-peq", href: "#agenda", text: "Abrir a agenda" }));
   else {
@@ -852,11 +994,7 @@ async function telaIdolo(slug) {
   }
 
   return [
-    h("div", { class: "idolo-topo tema-local", style: `--tinta:${i.base}; --mel:${i.destaque}` },
-      h("a", { class: "voltar", href: "#app", text: "Voltar para a colmeia" }),
-      h("h2", { text: i.nome }),
-      h("div", { class: "hex" }, h("span", { class: "ini", text: i.ini })),
-      h("p", { text: `${vis.length} ${vis.length === 1 ? "notícia" : "notícias"} nos últimos 30 dias${i.aniversario ? `. Aniversário em ${dataCurta(proximaData(i.aniversario)).replace(/ de \d{4}$/, "")}` : ""}.` })),
+    trocar, hero,
     h("div", { class: "abas", role: "tablist" }, ABAS.map(([k, t]) =>
       h("button", { class: "chip", type: "button", role: "tab", "aria-selected": String(estado.aba === k), "aria-pressed": String(estado.aba === k), text: t, onclick: () => { estado.aba = k; desenhar(); } }))),
     conteudo,
@@ -876,7 +1014,10 @@ async function desenhar() {
   if (!noApp) { await desenharLanding(); return; }
 
   const [rota, param] = hash.slice(1).split("/");
-  if (rota === "idolo" && ultimaRota !== hash) estado.aba = "noticias";
+  if (rota === "idolo" && ultimaRota !== hash) { estado.aba = "noticias"; estado.filtroIdolo = "tudo"; }
+  const idoloAberto = rota === "idolo" && idoloPorSlug(param);
+  if (idoloAberto) pintar(idoloAberto.base, idoloAberto.destaque);   // cada ídolo com as cores dele
+  else aplicarCores();                                                // o resto do app com o tema dela
   const telas = { app: telaInicio, feed: telaFeed, radar: telaRadar, agenda: telaAgenda, salvos: telaSalvos, idolo: () => telaIdolo(param) };
   const tela = telas[rota] || telaInicio;
   const conteudo = await tela();
@@ -899,7 +1040,7 @@ async function desenharLanding() {
   const fams = idx.datas[0] ? await doDia(idx.datas[0]) : [];
   const qtd = nome => (fams.find(f => f.nome === nome)?.itens || []).filter(visivel).length;
   const total = IDOLOS.reduce((s, i) => s + qtd(i.nome), 0);
-  const el = favo([{ nome: "Todos", rotulo: "🧿", qtd: null }, ...IDOLOS.map(i => ({ nome: i.nome, rotulo: i.ini, qtd: qtd(i.nome) }))], { clicavel: false });
+  const el = favo([{ nome: "Todos", rotulo: "🧿", qtd: null }, ...IDOLOS.map(i => ({ nome: i.nome, slug: i.slug, rotulo: i.ini, qtd: qtd(i.nome) }))], { clicavel: false });
   if (total) el.querySelector(".hex").classList.add("tem");
   $("favo-hero").replaceChildren(...el.childNodes);
 
@@ -941,11 +1082,15 @@ function corrigirCores(baseHex, destaqueHex) {
   for (let i = 0; i < 40 && contraste(dest, base) < 4.5; i++) { dest = ajustarLuz(dest, +.03); mudou = true; }
   return { base: rgbParaHex(base), destaque: rgbParaHex(dest), mudou };
 }
+function pintar(baseHex, destaqueHex) {
+  const r = corrigirCores(baseHex, destaqueHex);
+  document.documentElement.style.setProperty("--tinta", r.base);
+  document.documentElement.style.setProperty("--mel", r.destaque);
+  document.querySelector('meta[name="theme-color"]').content = r.base;
+  return r;
+}
 function aplicarCores() {
-  const { base, destaque, mudou } = corrigirCores(ajustes.base, ajustes.destaque);
-  document.documentElement.style.setProperty("--tinta", base);
-  document.documentElement.style.setProperty("--mel", destaque);
-  document.querySelector('meta[name="theme-color"]').content = base;
+  const { mudou } = pintar(ajustes.base, ajustes.destaque);
   $("aviso-cor").hidden = !mudou;
   $("aviso-cor").textContent = "Ajustei um pouco o tom para o texto continuar legível.";
   document.body.classList.toggle("invertido", ajustes.base === TEMA_SECRETO.base && ajustes.destaque === TEMA_SECRETO.destaque);
