@@ -3,7 +3,76 @@
   "famosos": [
     {
       "nome": "Harry Styles",
+      "slug": "harry",
       "itens": [
+        {
+          "titulo": "Harry Styles Together, Together: fim da temporada",
+          "original": "Harry Styles Together, Together Residency Ends",
+          "fonte": "The Hype Magazine",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQWlzdkFJX0M0SGhBSTBXY3VNLTNvRVpEZy1OdlZGVU42dTJaaVhETDladmdDWk5mUVRnS09rb1JtTjNwUlZhbnV5UkhzeWc4MDEyLW9idEtDa09mdW9jZXRveTUxcWhvcnJjSkM0b0RtTkxQYW5FeUM0VDZoS0FSSXByNmFPRFBiTDd6R2tNZkpwdWM?oc=5",
+          "quando": "2026-12-22T17:23:18+00:00",
+          "evento": false,
+          "rumor": null,
+          "radar": [
+            "Turnê"
+          ],
+          "confiavel": false
+        },
+        {
+          "titulo": "As 20 melhores músicas de 2026 classificadas — de Harry Styles aos Rolling Stones",
+          "original": "The 20 best songs of 2026 ranked — from Harry Styles to the Rolling Stones",
+          "fonte": "The Times",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNmZWMFprUWxBS0JGU1FoemtBWC1Nek41bDlHc2pob3BSSGxpRjhmLXQ5UnMwc2Q5N3FXempaa3NkeHZiVk11cktqQTdEeXNxTFpkZTMwSVFFTW1aaWtHclVkODB0OEYyMWtZd1J6Y241S0pienBMQi0yMzhuRnJyS1duMDVhbjJmWDFJYmh6cDhudVdXaVZhaG81elpNUFhiOGY5QS1yb0FmX1Bxbndid1dvZExfeVNVUmJOOXhEb0gwbkdDQVE?oc=5",
+          "quando": "2026-12-22T22:00:00+00:00",
+          "evento": false,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
+        {
+          "titulo": "Newcastle \"preparado para\" shows de Harry Styles e Taylor Swift no novo superestádio do United com capacidade para 66 mil pessoas",
+          "original": "Newcastle 'set for' Harry Styles and Taylor Swift gigs in United's new 66,000 super stadium",
+          "fonte": "Chronicle Live",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaWRJWGpFOEpIdUt3Rm5Rb2wwaDI5Sy1MRjdjY01ySndMdjIzXzUwZ3JQSjFsRGtBWlZXb180NllXNWNhV2lKRE9JMjZLejgtSlhKRHpkRXhQajIwSXdiNVZQQ29ONzVtbU5SM2tWRENfN2lzTzVQdm9Sbkw1eHFTMUdKejRRanJya1BWMU9HbUxFT1B3MnF2NE4yeUlpN0M4THRz0gGoAUFVX3lxTFBSQ0pRdWZLdmI4NEJNeFBNU1paQmdlcTk1SGdCSTYtV3c2dG9NXzZZc2dyQ1F6cFByWGhqZlQ3Rjl4aVh5d01pZ2h3SXp3alBuQkxkZDdMVzJ1WTliQlFPMWNXTUd2TFJQRjlPR2hFcW5TTDVMYW1KWUkydk10ZllhT0t4aFMzaDNxLUNiTFczbGVDNzd1VF9xbGxKc3gzSFJ4eVdDdV9rZA?oc=5",
+          "quando": "2026-12-22T13:40:20+00:00",
+          "evento": false,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
+        {
+          "titulo": "Videoclipe: Harry Styles – \"Coming Up Roses\"",
+          "original": "Music Video: Harry Styles – ‘Coming Up Roses’",
+          "fonte": "Renowned For Sound",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YTDBrSExfV01mX3RNSHhRTEFsR1JmTFF5OXZTZ1RLckNjRjc1OUtKT1MySkUxeUY2TV9iZFkzaVBNZFk3eEtEUkR0UHJxdUJ5Z05FYkRDRm1PM0E0endqa1VfT3d0YXo5MmlENDhRSjIwNUlVUFFHQUFB?oc=5",
+          "quando": "2026-12-22T12:29:16+00:00",
+          "evento": false,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
+        {
+          "titulo": "A ex de Harry Styles, Nadine Leopold, se torna mãe pela primeira vez",
+          "original": "Harry Styles’ ex Nadine Leopold becomes first-time mom",
+          "fonte": "Toowoomba Chronicle",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQb3BJRjZtX25IUHM2aUdwOFBxNmNqVUVmMTZoMmlHMWZhRFJOQVpUZGI3SWk1QllQbzBKYWJSWHZDYUtya1lsUVhIWk9MMEdlYURTTVdWVXFuaEtLV1dvLTRFbmNZX3B6eDVqZGJOOEh5OFhTZWZ2aEdPY1ExcW9BemFYUGxCM2RsR2sxQUlVb0RKdTZtWVhUU2labnNIanZ1ME9nUk5LQXNSZVJBZFhBOTdXMVhKN094QVpvckxDSC1Hc1JUaHZHZ19XRXlTTWRvb3BxZjlQZEFxcFJFSXAwTHlTVDd4N3c?oc=5",
+          "quando": "2026-12-22T06:21:43+00:00",
+          "evento": false,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
+        {
+          "titulo": "Felix Mallard, o ator de Ginny e Georgia que começou como um Harry Styles fictício",
+          "original": "Felix Mallard, the Ginny & Georgia actor who began as a fictional Harry Styles",
+          "fonte": "Martin Cid Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoVVVlVllQZXJQcGFiWnFpZmRucldoblNMVk54LWhMYmNObXNqZmF5bU44aHVnUldFcmNBMUtSSFJYaksyaFl4cEdMb21tLVpxSS14SHlYa0pyR2c?oc=5",
+          "quando": "2026-12-22T03:44:49+00:00",
+          "evento": false,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
         {
           "titulo": "Lost Weekend, de Phoebe Bridgers, é o álbum do ano da crítica musical em 2026",
           "original": "Phoebe Bridgers' Lost Weekend is the music critics' album of the year for 2026",
@@ -72,7 +141,118 @@
     },
     {
       "nome": "Jonas Brothers",
+      "slug": "jonas-brothers",
       "itens": [
+        {
+          "titulo": "Os Jonas Brothers homenageiam o falecido Frankie Valli com um cover de \"Can't Take My Eyes Off You\" em um show em Nova Jersey",
+          "original": "Jonas Brothers Pay Tribute to the Late Frankie Valli with ‘Can’t Take My Eyes Off You’ Cover at New Jersey Show",
+          "fonte": "People.com",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS1AwOUNRejFXT0t3a0d1UC00MG5XRm13WEtwLWJ1X2dmNVhkWHg1V3EyV0VkbEVJTEdYTFFSS0Fhbi1TWV9SZHB2aWU4N3lmTWlhMWZuNnNLeFlBZ3RPLTNGbnV5YURoaFd1LW1MWkVWX1NFZnhuRVhPWUQ4b1pFNGU1T0taYnp5ajl2SXRLeU52TjBYOW91VEZZdmxYSFJsRnktT0dR?oc=5",
+          "quando": "2026-12-22T16:39:27+00:00",
+          "evento": true,
+          "rumor": null,
+          "radar": [],
+          "confiavel": true
+        },
+        {
+          "titulo": "Jonas Brothers homenageiam Frankie Valli em show emocionante em Newark",
+          "original": null,
+          "fonte": "Terra",
+          "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZEl0TVdHYWVPbU51N1BJQkRnUjFzRlJ0cWdFaHROOXd3TmFpV1dyWEt6UTlTNzZWX0JBWld3dGdfQ3VrM20xbnFWLXljX1VoalN6OXV4NDRNcmI2Y0lyZXhVYWwtWVk1UnlLbHBPUWFsUk9ETWh1ME16SkdwYTNtVGZoZUQ4OGhfUmtHcnpuS0VnUnp6VlE2MzFVekptUTNYc0VSa0hvOGJ3VHJsS2taSWdZRmY4V0hzdzk2VlN1cllwS285ZVlscm9zaDM4NzJyTnZPLU9nRjdKQnlralJNZEtmN1VVTHV6TERXZQ?oc=5",
+          "quando": "2026-12-22T16:03:00+00:00",
+          "evento": true,
+          "rumor": null,
+          "radar": [],
+          "confiavel": true
+        },
+        {
+          "titulo": "Jonas Brothers prestam tributo a Frankie Valli com cover em show",
+          "original": null,
+          "fonte": "Agora Litoral",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNVZ0YVFTZUxqdmFjUVpURFF4Z21BeEtXVEtyZEtNZkpwZTU3Q3VzTWNkN1cxNlBySHhrclVCYURYdzdObnR2d1NleDUzeU9IeWJZSXUwY3J6Y2VqZk96LUEzQi1hQUhxM0UtNUk1M3FOeVVfSjRMS0N3eHdMUG9nbTV1RXYwdGkyTmIyY0F4NEpiWjFUaEFJWkFob2RpYUpqc1BaeUpBV2w3ZHA3cDZVWms0Z2ZSdUI5S294RFRzOWpZSGVJSFF5MVgxa3VmdUk?oc=5",
+          "quando": "2026-12-22T23:19:29+00:00",
+          "evento": true,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
+        {
+          "titulo": "Jaxson Dart e Cam Skattebo se divertem em um encontro duplo no show dos Jonas Brothers",
+          "original": "Jaxson Dart, Cam Skattebo have fun double date at Jonas Brothers concert",
+          "fonte": "New York Post",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOemJPeFJleHk0YXUyNG11QWlzVU9nVndxUktQOHRtaW5fdTBpSlh0UnZCMDlwTUMzdnkyeXVzT3JCYmFSZmhGYjJtUGU0Ym9MNFU1X0xrQ3ZoYlh4WHczVFFycVRfUV9jdGpwRGJLZW9PXzNjRnF0OWxRNmtkRkwtejR5SFRwVlYxNjNKcUFFZldNRWgtNEZkTmIxMjJYekJBQTBDU0hTZWwwNGVxQ0E?oc=5",
+          "quando": "2026-12-22T19:13:00+00:00",
+          "evento": true,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
+        {
+          "titulo": "Os Jonas Brothers homenageiam Frankie Valli durante show em Nova Jersey - Music-News.com",
+          "original": "Jonas Brothers pay tribute to Frankie Valli during New Jersey concert - Music-News.com",
+          "fonte": "Music-News.com",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSlJRMFVMb0VveEhSTHRzcWZaN21pcGpOSVc3eHMyMFVyRmxDejNaclZxNnQwREZTSUo4UnRWQjcwX1ZBZk1sN3RTSDctNTdqSnVDb2p1RENRZ1cxSGU5MmhoaFJoUllDNmN5OVNZNzNQTUtkNDZ5czBOQldUank1dWlOOThXMWxNSkZtNGJZeEltdXFqMy1xc0tFSTAtZkVEWEZQVUpJeDdIY0tHekNDeA?oc=5",
+          "quando": "2026-12-22T16:18:14+00:00",
+          "evento": true,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
+        {
+          "titulo": "Os Jonas Brothers homenageiam Frankie Valli em Newark com um tributo comovente em um grande show de retorno | Crítica",
+          "original": "Jonas Brothers honor Frankie Valli in Newark with touching tribute at huge homecoming concert | Review",
+          "fonte": "NJ.com",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZjRjVGdOdHc1dDlMb1VmeU5WWGU2NlBnS2RuX3VmSnZoT1RQM3hwLVBIalNsbk5hR0k0ZkE3amp4alg2emFsUTFxLVp3MHZSeW1KUnJyeElrYWV1SFpWZ1NqVktPeHZXSFp4ODlwbVNSSTVLUGYteWVOTFJseElGaDVMT0EzNExqeE93UXdQX2l6Tnc5OE1YVnBHZTdYYVg5R2N0NURUN1ZWT25mVzcycno2Z201eVJVbTExbElhWHg2YTBwMUx0Z1lUZXlWZWR6aWJhbU1EQTRkR1N0anBB?oc=5",
+          "quando": "2026-12-22T14:26:00+00:00",
+          "evento": true,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
+        {
+          "titulo": "Jumanji: Um assunto de família para Dwayne Johnson e os Jonas Brothers no tapete vermelho",
+          "original": "Jumanji: A Family Affair for Dwayne Johnson and the Jonas Brothers on the red carpet",
+          "fonte": "Hollywood PQ",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTlBLdGljcDI5a2h2VXBYaGNpaTNBS2I2Vk5WelZ5VXRXTm5MbUYtNEpvMmN4YkpXdVJGLUVCSkZISGRLWTdidXpYMXZ6RG9TU0RwUDVxRHQ2eUpaY2MxbHJHc3Zzdzd0Z2VzTzl6aU1Sc2RIUlNNRUpRU2xnNnhoUlhmelRhTlFvRjJxYUFSN2RGMzNrU0EtcVFZWkVxN19IREEteTFOMk1FQmxJcEkwTg?oc=5",
+          "quando": "2026-12-22T10:03:00+00:00",
+          "evento": true,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
+        {
+          "titulo": "Frankie Valli foi lembrado com carinho no show dos Jonas Brothers em Newark esta noite. ❤️ #frankievalliandthefourseasons #frankievalli #jerseyboys",
+          "original": "Frankie Valli was fondly remembered at tonight’s Jonas Brothers show in Newark. ❤️ #frankievalliandthefourseasons #frankievalli #jerseyboys",
+          "fonte": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNW1HVGNuRVRsdFhKVUlQa3FDTTRkOER1aTAxbWNac1BFRWYwZjBNMmRtQ1k5aGRpNktYRm5NSm5oRC1TbTZ3b1M5c3Z1d05RQlVYM09qM291Zk5lSlNIUHNqQWpta3BwZmJlcWZlZlpodWVqcnd3bjlZYkhlVW9lcjdKSTRhTTZmaVpxLWE0OS1qZnRiRDk4QUlrMm8teTFDeW1fZmtpUklGRzJYTndLcHJRYkY0VEw1aml5U3c4Q3dOeWpqS3JpelcwUFN1aXd3RURvNEJXbE9XLXFIZDVMVkcwMkdleWVmME10aENuemp5Y1ZPdU1PejdsMzBtRG94MDg0aWJUaFFNdEJxbXFTMHpLZ2I?oc=5",
+          "quando": "2026-12-22T03:50:17+00:00",
+          "evento": true,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
+        {
+          "titulo": "Jonas Brothers homenageiam Frankie Valli com cover de 'Can't Take My Eyes Off You' em Nova Jersey",
+          "original": null,
+          "fonte": "Rolling Stone Brasil",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNejM0dEQ0SDhRdGxOQWFRbDZYYVl5eUxFVmo1Nm9QX1BIZUtrdWx0UGoxWGxkN0dDRmxZN0oxYU80NlZBSXVDMmNMOG1kYTVzcHNFMGhENnFOSXRDMU9VTkV3NE14bTNlMVR3Nkw3UFhQNFFEUzY1dG9rYmhxNUFBbDVnOXlCMWx2VTJWVE1PN1pRN2tYQXJuamV6Qlp3RHh0bkFmdDNRWmh5SnJTQ1loOTl2WVJTalllTG9ldzB3SndjUTA1clR3eVRn?oc=5",
+          "quando": "2026-12-22T18:41:42+00:00",
+          "evento": false,
+          "rumor": null,
+          "radar": [],
+          "confiavel": true
+        },
+        {
+          "titulo": "Os Jonas Brothers homenageiam Frankie Valli com um cover de \"Can't Take My Eyes Off You\" em Nova Jersey",
+          "original": "Jonas Brothers Honor Frankie Valli With ‘Can’t Take My Eyes Off You’ Cover in New Jersey",
+          "fonte": "Rolling Stone",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTkZVRkJINnVQVDBLUy1maUhkZ1M3Zl95dnBGcjZ0WGFnVUVQOWtlSVBJUnhqRUlpUHEyZ3hkc2QxUTdaNkJHTkpkZGstN2tZd29NSDhTZUt1Y0c2a2EwTkxsU082MlB4WkpxUmhnMmQ1WEpEQnpfenlZQkhjM2lwNS1oSTN5X0hSb216STRFV28wSTZuQ0F2MTc4aUV6VjZmNmxEdlpUOGg5Zw?oc=5",
+          "quando": "2026-12-22T15:36:11+00:00",
+          "evento": false,
+          "rumor": null,
+          "radar": [],
+          "confiavel": true
+        },
         {
           "titulo": "Kevin Jonas canta para sua esposa no meio do show no 17º aniversário",
           "original": "Kevin Jonas Sings to His Wife Mid-Concert on 17th Anniversary",
@@ -141,7 +321,19 @@
     },
     {
       "nome": "Kevin Jonas",
+      "slug": "kevin",
       "itens": [
+        {
+          "titulo": "Kevin Jonas faz uma doce serenata para a esposa, Danielle, para comemorar o 17º aniversário de casamento",
+          "original": "Kevin Jonas Sweetly Serenades Wife Danielle To Celebrate 17th Wedding Anniversary",
+          "fonte": "NewsBreak: Local News & Alerts",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaE5TbkxBdVpFNUwtTy1kQ2xpdWNxS1UxbWRBc3VhWjd0MmdUNm5ReVl3bC1kTy1yaWFrNlAwVUFWSDNlYzJ2OC00aGM4ZWVsYmZpR0IzSUZjZ3NIcmF4RFprNi05aTZ1SUJsdU5BM0hNejBNTmZmelc0SjZ2eTV5aFRJX2tHS29aRW9XMExaYjU4emtYaXY1YlA0N3RYZGRyS3l2SXNrUHhuVUZ6UmZtZUFMRVh1aTFydHZ5NnprQ0ZpS1Js?oc=5",
+          "quando": "2026-12-22T08:32:32+00:00",
+          "evento": false,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
         {
           "titulo": "Kevin Jonas canta para sua esposa no meio do show no 17º aniversário",
           "original": "Kevin Jonas Sings to His Wife Mid-Concert on 17th Anniversary",
@@ -210,7 +402,41 @@
     },
     {
       "nome": "Joe Jonas",
+      "slug": "joe",
       "itens": [
+        {
+          "titulo": "Joe Jonas exibe seu corpo musculoso em um adorável filme de férias",
+          "original": "Joe Jonas shows off his ripped body in adorable holiday film",
+          "fonte": "Out Magazine",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OcnYtWjdHNnpIRUNPamVCakh6OV8tUDlhZFdOWkw3MHdCMlhVY2hzTkh5Q3l1MGllTU5HbVhCRFlvdU9FRVRkNURTVU0ydi1kN28ySlMzSW5kWjE1UUR3RmZxdTFfNG8?oc=5",
+          "quando": "2026-12-22T15:47:26+00:00",
+          "evento": true,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
+        {
+          "titulo": "Nick e Joe Jonas compartilham a maior música para cantar junto de Frankie Valli com sua cidade natal",
+          "original": "Nick and Joe Jonas Share Frankie Valli’s Biggest Singalong With His Hometown",
+          "fonte": "Music Times",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzBUb2JBSy1IVFRROFhfZlR5dHNZakdiY2FNN2MzaXQ2UUNUanR3V0dtMF91V0hDdHdERF9DYzFXQVZFdzVZS3Q4QW43QmZKa2FuUEpvdmI1YmR1ZVZWa0htd0YtSk5BdWh1Rl9XTjN4cWR2NWdCZUpWZDlWSVJXQjA0UU9hQ2ZmUmJmVTZDUWwzSUhmbExsem9xSlIwSW1fVWdqLTNOb3FCQWNSS09DQWVrX0ltWEU1eVJlRzlYMA?oc=5",
+          "quando": "2026-12-22T16:48:54+00:00",
+          "evento": false,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
+        {
+          "titulo": "O nome da filha de Sophie Turner e Joe Jonas foi revelado 14 meses após o nascimento",
+          "original": "Sophie Turner and Joe Jonas’s baby name revealed fourteen months after birth",
+          "fonte": "rollercoaster.ie",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbmpWelYtc1dYUnI5ZXVfQ0U3YkhHSkhIeWsya1pLbThkbTZHZXo3SW5aOTlCbm44bXE4WnhRSHRrVjktTjByQ3dYWFdyejZDdC1sOXVEcUlTMHpWLXFXVUFfcmNBSG81Zkk0MEdjNlBubF9naXdheE1LYWljdzV1R0J4Z3hnMkVPeFUyVl9Ddi1nekpFRThZMFJPQ2xTRnFaVHAzckJ6b3d4eFRXY1lnbw?oc=5",
+          "quando": "2026-12-22T10:33:53+00:00",
+          "evento": false,
+          "rumor": null,
+          "radar": [],
+          "confiavel": false
+        },
         {
           "titulo": "Os Jonas Brothers prestam homenagem a Frankie Valli em show em Newark (ASSISTA O VÍDEO)",
           "original": "The Jonas Brothers pay tribute to Frankie Valli at Newark concert (WATCH VIDEO)",
@@ -279,6 +505,7 @@
     },
     {
       "nome": "Nick Jonas",
+      "slug": "nick",
       "itens": [
         {
           "titulo": "Os Jonas Brothers prestam homenagem a Frankie Valli em show em Newark (ASSISTA O VÍDEO)",
@@ -348,6 +575,7 @@
     },
     {
       "nome": "Joseph Quinn",
+      "slug": "joseph",
       "itens": [
         {
           "titulo": "O filme secreto da Marvel que Chris Evans recusou antes de voltar em 'Vingadores: Doutor Destino'",
@@ -409,6 +637,7 @@
     },
     {
       "nome": "Jamie Campbell Bower",
+      "slug": "jamie",
       "itens": [
         {
           "titulo": "A estrela de 'Emily em Paris', Lily Collins, mostra os créditos por sua mudança para a Europa",
