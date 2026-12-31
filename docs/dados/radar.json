@@ -1,6 +1,22 @@
 {
-  "atualizado": "2026-12-30T23:14:01.800969+00:00",
+  "atualizado": "2026-12-31T18:35:48.810588+00:00",
   "itens": [
+    {
+      "titulo": "Harry Styles inicia turnê mundial em Amsterdã",
+      "original": "Harry Styles kicks off world tour in Amsterdam",
+      "fonte": "Manila Standard",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSlBxSmNZRHF2WDU2ZmFzM0NPc251X0dNV0hfSDdPcEh1bVpGdDVRZTZoejl0SXlTTWZ0dW0zb3lWVFFoWUR6ZU5vSDBPOEtyRHdrR280a1RxOXRydnNudkhpLWs3NExNd3IwNVFEdmFieUExcTVjdWxTUjB1a29SNG1PNFhlUTVp?oc=5",
+      "quando": "2026-12-31T07:38:03+00:00",
+      "evento": true,
+      "rumor": null,
+      "radar": [
+        "Turnê"
+      ],
+      "confiavel": false,
+      "nome": "Harry Styles",
+      "slug": "harry",
+      "dia": "2026-12-31"
+    },
     {
       "titulo": "Harry Styles se lembra de ter vivido de 'maneira bastante isolada' depois da turnê de amor no novo filme 'Berlim, Berlim'",
       "original": "Harry Styles Recalls Living in 'Quite an Isolated Way' After Love on Tour in New 'Berlin, Berlin' Film",
