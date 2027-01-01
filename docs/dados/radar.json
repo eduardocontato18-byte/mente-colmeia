@@ -1,6 +1,23 @@
 {
-  "atualizado": "2026-12-31T18:35:48.810588+00:00",
+  "atualizado": "2027-01-01T18:49:08.013104+00:00",
   "itens": [
+    {
+      "titulo": "Shakira e Harry Styles escancaram os impasses que cancelaram shows no Brasil",
+      "original": null,
+      "fonte": "Band",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQWk15MTJNNzYzeTFPMnZHbVNTbTdDRUhpOEk4YVIwaHpyTzNJX3FHWUJKek5QRjZnc2dtaFAxdWZoR09WQnVsOC1ub0JuSnJPeG8xOE1zcHJkaElFanJSakxVa3NqVkJmSTZtS0xCNTlPT1o5ZDlsQ1BBY19VSHRKclNsQ3ZqNGFPVHB6M01SZFN2RDBCYmFOUzd3empsOG9hWXBSNmNWdklaSEFXQllSNHlHT2pNbE03M2VlQmN2TQ?oc=5",
+      "quando": "2026-12-31T21:00:00+00:00",
+      "evento": true,
+      "rumor": null,
+      "radar": [
+        "Turnê",
+        "América Latina"
+      ],
+      "confiavel": false,
+      "nome": "Harry Styles",
+      "slug": "harry",
+      "dia": "2027-01-01"
+    },
     {
       "titulo": "Harry Styles inicia turnê mundial em Amsterdã",
       "original": "Harry Styles kicks off world tour in Amsterdam",
